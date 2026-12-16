@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Investment outlooks | Research library</title>
+<meta name="description" content="Compare investment outlooks from banks, hedge funds, asset managers and economic institutions. Search by theme, build a reading list and download the catalogue.">
+<meta name="theme-color" content="#102e43">
+<meta property="og:title" content="Investment outlooks | Research library">
+<meta property="og:description" content="One searchable catalogue for annual market forecasts, private markets research and economic projections.">
+<link rel="stylesheet" href="library.css"></head>
+<body><svg class="iconset" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="s-book" viewBox="0 0 24 24"><path d="M4 4v16M8 4v16M2 7h8M2 17h8M14 4l4-1 4 16-4 1zM15 8l4-1"/></symbol>
+<symbol id="s-mark" viewBox="0 0 24 24"><path d="M5 4c0-1 .6-1.6 1.5-1.6h11c.9 0 1.5.6 1.5 1.6v17.4L12 17l-7 4.4Z"/></symbol>
+<symbol id="s-find" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15.4 15.4 6 6"/></symbol>
+<symbol id="s-out" viewBox="0 0 24 24"><path d="M6 18 19 5M6 5h13v13"/></symbol>
+<symbol id="s-list" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h11"/></symbol>
+<symbol id="s-down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="s-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+</defs></svg>
+<header><div class="topline frame"><label>Edition <select id="year" aria-label="Outlook year"><option value="2027">2027</option></select></label><div><a id="sheet" hidden download><svg><use href="#s-down"/></svg> Excel</a><a href="https://github.com/BoyanGirginov/investment-outlooks/issues/new?title=Suggest%20a%20report%20%E2%80%94%20&amp;body=Publisher%3A%20%0A%0ATitle%3A%20%0A%0AOutlook%20year%3A%20%0A%0AOriginal%20URL%3A%20%0A" target="_blank" rel="noopener noreferrer">Suggest a report <svg><use href="#s-out"/></svg></a><a class="source" href="https://github.com/BoyanGirginov/investment-outlooks" target="_blank" rel="noopener noreferrer">GitHub <svg><use href="#s-out"/></svg></a></div></div>
+<div class="frame hero"><div class="heading">
+<p class="titleline"><svg><use href="#s-book"/></svg> Research library</p>
+<h1 id="heading">Investment outlooks</h1>
+<p id="edition" aria-live="polite">Loading the catalogue…</p>
+</div><div class="books" aria-hidden="true"><i style="--h:105px;--w:22px;--b:#1e6670;--f:#fff4d2"></i><i style="--h:133px;--w:17px;--b:#b4dfcf;--f:#224659"></i><i style="--h:110px;--w:32px;--b:#e9dfc3;--f:#224659"></i><i style="--h:150px;--w:18px;--b:#639eab;--f:#fff4d2"></i><i style="--h:119px;--w:25px;--b:#edba77;--f:#224659"></i><i style="--h:125px;--w:16px;--b:#447395;--f:#fff4d2"></i><i style="--h:99px;--w:34px;--b:#639eab;--f:#fff4d2"></i><i style="--h:130px;--w:30px;--b:#1e6670;--f:#fff4d2"><em>2</em></i><i style="--h:133px;--w:30px;--b:#b4dfcf;--f:#224659"><em>0</em></i><i style="--h:136px;--w:30px;--b:#1e6670;--f:#fff4d2"><em>2</em></i><i style="--h:139px;--w:30px;--b:#b4dfcf;--f:#224659"><em>7</em></i><i style="--h:101px;--w:14px;--b:#edba77;--f:#224659"></i><i style="--h:116px;--w:19px;--b:#639eab;--f:#fff4d2"></i><i style="--h:98px;--w:23px;--b:#e9dfc3;--f:#224659"></i><i style="--h:120px;--w:17px;--b:#1e6670;--f:#fff4d2"></i><i style="--h:143px;--w:25px;--b:#447395;--f:#fff4d2"></i><i style="--h:136px;--w:17px;--b:#b4dfcf;--f:#224659"></i><i style="--h:118px;--w:24px;--b:#e9dfc3;--f:#224659"></i></div></div></header>
+<div class="frame shell">
+<aside><h2>Catalogues</h2><nav aria-label="Catalogues"><div id="scopes"></div><div id="collections"></div></nav>
+<div class="sideEnd"><button class="navline" id="notes"><span>Coverage notes</span><span>+</span></button></div>
+<p class="note">Select the bookmark beside any title to keep it on this browser’s shelf.</p></aside>
+<main><div class="toolbar" role="search">
+<label class="search"><svg><use href="#s-find"/></svg><input type="search" id="q" placeholder="Search firms, titles or keywords" aria-label="Search firms, titles or keywords"></label>
+<select id="mobileCat" aria-label="Catalogue"></select>
+<select id="topic" aria-label="Topic"><option value="">All topics</option></select>
+<select id="kind" aria-label="Publication type"><option value="">All types</option><option>Outlook</option><option>Thematic</option><option>Brief</option><option>Projection</option><option>Related</option></select>
+<label class="pdfOnly"><input type="checkbox" id="pdf">PDF only</label></div>
+<button class="plain" id="mobileHelp">Coverage notes</button>
+<section id="guide" class="info" hidden><p><strong>What’s included</strong> &nbsp; The library groups publications by subject or investment team. A single firm may appear in several catalogues. Start here collects suggested readings across disciplines.</p>
+<p><strong>Publication types</strong> &nbsp; Outlook covers a broad annual view or series. Thematic focuses on one market or industry. Brief covers a summary or conversation. Projection includes annual figures from a periodic release. Related identifies narrower notes and interviews outside the annual series.</p>
+<p><strong>Access</strong> &nbsp; PDF links open documents directly. A preview may require registration or a subscription for the full text. Indexed means the publisher’s search excerpt was available, but the page could not be reopened during compilation. Some sites ask for a region or investor type. Links to rolling outlook pages may change.</p>
+<p><strong>Scope</strong> &nbsp; The 2027 catalogue includes an interview with Blackstone’s Jon Gray. Standalone public annual outlooks from Blackstone and Citadel could not be verified. See <a href="https://www.blackstone.com/insights/" target="_blank" rel="noopener noreferrer">Blackstone’s research</a> and <a href="https://www.citadel.com/news/in-the-media/" target="_blank" rel="noopener noreferrer">Citadel’s media page</a>. Citadel Securities is a separate market maker. The hedge fund catalogue also includes research about the industry.</p>
+<p><strong>My shelf</strong> &nbsp; Bookmarks stay in this browser when local storage is available. Export the current results to keep a separate copy.</p></section>
+<div id="storage" hidden>Browser storage is unavailable. Use Export to keep your selections before closing this page.</div>
+<div class="results"><h2 id="title">All publications</h2><div class="actions"><span id="count" aria-live="polite"></span><button id="reset" hidden>Reset filters</button><button id="share">Copy link</button><button id="export"><svg><use href="#s-down"/></svg> Export CSV</button></div></div>
+<div id="notice" role="status" hidden></div><div id="context" class="info" hidden></div>
+<noscript>Enable JavaScript to search, or <a href="downloads/Outlooks-2027.xlsx">download the Excel directory</a>.</noscript>
+<ul id="catalogue"></ul>
+<div id="empty" hidden><h2>No matches</h2><p></p><button class="plain" id="clear">Show all publications</button></div>
+<footer><span>Publication links open on the original sites. Some editions require registration.</span><button class="plain" id="back">Back to top</button></footer>
+</main></div>
+<script src="library.js"></script>
+</body></html>
