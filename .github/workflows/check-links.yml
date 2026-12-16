@@ -1,0 +1,25 @@
+name: Check library links
+on:
+  schedule:
+    - cron: '27 6 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'data/*.json'
+      - 'check-links.mjs'
+      - '.github/workflows/check-links.yml'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node check-links.mjs --validate
+      - if: github.event_name != 'push'
+        run: node check-links.mjs
+
