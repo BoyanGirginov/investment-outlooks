@@ -4,6 +4,20 @@
 
 An annual reading list for comparing market forecasts from investment banks, hedge funds, private market investors, ETF issuers, independent researchers and economic institutions. The 2027 edition opened on 16 December 2026 with 134 entries.
 
+## Browse the 2027 catalogues
+
+| Investment teams | Markets and research | Other collections |
+| --- | --- | --- |
+| [Banks and wealth managers](https://boyangirginov.github.io/investment-outlooks/?year=2027&catalogue=banks-wealth) | [Venture and technology](https://boyangirginov.github.io/investment-outlooks/?year=2027&catalogue=venture-technology) | [Public forecasts](https://boyangirginov.github.io/investment-outlooks/?year=2027&catalogue=public-forecasts) |
+| [Hedge funds](https://boyangirginov.github.io/investment-outlooks/?year=2027&catalogue=hedge-funds) | [ETF issuers](https://boyangirginov.github.io/investment-outlooks/?year=2027&catalogue=etf-issuers) | [Research and ratings](https://boyangirginov.github.io/investment-outlooks/?year=2027&catalogue=research-ratings) |
+| [Private markets](https://boyangirginov.github.io/investment-outlooks/?year=2027&catalogue=private-markets) | [Asset managers](https://boyangirginov.github.io/investment-outlooks/?year=2027&catalogue=asset-managers) | [Commodities and property](https://boyangirginov.github.io/investment-outlooks/?year=2027&catalogue=commodities-property) |
+
+[Latest additions](https://boyangirginov.github.io/investment-outlooks/?year=2027&catalogue=new) · [Direct PDFs](https://boyangirginov.github.io/investment-outlooks/?year=2027&pdf=1) · [Weekly link checks](https://github.com/BoyanGirginov/investment-outlooks/actions/workflows/check-links.yml)
+
+### Coverage notes
+
+Some entries cover individual topics or interviews. For example, the Blackstone entry is a conversation with Jon Gray. Citadel Securities contributes two market notes and is distinct from the Citadel hedge fund. The directory does not attribute a standalone public 2027 outlook to either Blackstone or Citadel.
+
 ## Using the library
 
 - Pick a catalogue or search for a publisher, topic or title. Select **PDF only** for direct document links.
