@@ -1,0 +1,2482 @@
+{
+  "year": 2027,
+  "updated": "2026-12-16",
+  "workbook": "downloads/Outlooks-2027.xlsx",
+  "entries": [
+    {
+      "publisher": "Goldman Sachs Research",
+      "title": "Growing Pains",
+      "catalogue": "Banks & wealth",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "FX"
+      ],
+      "summary": "Goldman explores a more mature market cycle and a more cyclical dollar. The full report opens on a separate research site.",
+      "format": "Web",
+      "url": "https://www.goldmansachs.com/insights/goldman-sachs-research/global-markets-outlook-growing-pains/",
+      "label": "Overview",
+      "additional": {
+        "label": "All outlooks",
+        "url": "https://www.goldmansachs.com/insights/outlooks/2027-outlooks"
+      },
+      "shortlist": true,
+      "added": "2026-12-16",
+      "sequence": 2
+    },
+    {
+      "publisher": "Morgan Stanley Research",
+      "title": "The Year to Embrace Risk",
+      "catalogue": "Banks & wealth",
+      "type": "Brief",
+      "topics": [
+        "Multi-asset",
+        "Equities"
+      ],
+      "summary": "The research team makes the case for owning more stocks as valuations fall, with an emphasis on high-quality companies.",
+      "format": "Web",
+      "url": "https://www.morganstanley.com/insights/articles/stock-market-investment-outlook-2027",
+      "label": "Web",
+      "additional": {
+        "label": "All outlooks",
+        "url": "https://www.morganstanley.com/Themes/outlooks"
+      },
+      "shortlist": true,
+      "added": "2026-12-16",
+      "sequence": 4
+    },
+    {
+      "publisher": "J.P. Morgan Global Research",
+      "title": "Resilient markets, evolving risks",
+      "catalogue": "Banks & wealth",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "FX",
+        "Commodities"
+      ],
+      "summary": "J.P. Morgan’s 54-minute research discussion covers equities, bonds, currencies and commodities. The second link collects forecasts across the firm.",
+      "format": "Web",
+      "url": "https://www.jpmorgan.com/insights/global-research/outlook/market-outlook",
+      "label": "Web",
+      "additional": {
+        "label": "All outlooks",
+        "url": "https://www.jpmorgan.com/insights/markets-and-economy/outlook/predictions-and-forecasts"
+      },
+      "shortlist": true,
+      "added": "2026-12-16",
+      "sequence": 3
+    },
+    {
+      "publisher": "Citi Markets",
+      "title": "Navigating 2027",
+      "catalogue": "Banks & wealth",
+      "type": "Brief",
+      "topics": [
+        "Macro",
+        "Rates",
+        "Equities"
+      ],
+      "summary": "Citi’s macro strategists see more downside than upside surprises and prefer longer-dated bonds to equities.",
+      "format": "Web",
+      "url": "https://www.citigroup.com/global/insights/citi-markets-edition-crosscurrents-navigating-2027",
+      "label": "Web",
+      "shortlist": true,
+      "added": "2026-12-16",
+      "sequence": 1
+    },
+    {
+      "publisher": "Man Group",
+      "title": "A Harder Balancing Act for Markets",
+      "catalogue": "Hedge funds",
+      "type": "Outlook",
+      "topics": [
+        "Macro",
+        "Hedge funds",
+        "AI"
+      ],
+      "summary": "Man’s central case pairs slower US growth with persistent inflation. It sees more resilience in parts of Asia and among oil exporters.",
+      "format": "Web",
+      "url": "https://www.man.com/insights/a-harder-balancing-act-for-markets",
+      "label": "Web",
+      "shortlist": true,
+      "added": "2026-12-16",
+      "sequence": 33
+    },
+    {
+      "publisher": "Capital Fund Management (CFM)",
+      "title": "The Good, the Bad and the Ugly",
+      "catalogue": "Hedge funds",
+      "type": "Outlook",
+      "topics": [
+        "Hedge funds",
+        "AI",
+        "Credit"
+      ],
+      "summary": "A quantitative manager looks back at 2026 and explains how debt-funded AI investment connects stocks and credit in 2027.",
+      "format": "Web",
+      "url": "https://www.cfm.com/the-good-the-bad-and-the-ugly-2026-review-and-2027-outlook/",
+      "label": "Web",
+      "shortlist": true,
+      "added": "2026-12-16",
+      "sequence": 32
+    },
+    {
+      "publisher": "KKR",
+      "title": "From Escalator to Staircase",
+      "catalogue": "Private markets",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "Private markets",
+        "Macro"
+      ],
+      "summary": "Henry McVey separates the case for continued economic growth from the tougher conditions investors face as financing costs rise.",
+      "format": "PDF",
+      "url": "https://www.kkr.com/content/dam/kkr/insights/pdf/2027-outlook-escalator-to-staircase.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Overview",
+        "url": "https://www.kkr.com/wealth/insights/outlook"
+      },
+      "shortlist": true,
+      "added": "2026-12-16",
+      "sequence": 45
+    },
+    {
+      "publisher": "Apollo",
+      "title": "The Year Ahead in 13 Sparks",
+      "catalogue": "Private markets",
+      "type": "Outlook",
+      "topics": [
+        "Macro",
+        "AI",
+        "Rates"
+      ],
+      "summary": "Torsten Sløk examines how long rates stay high and whether AI spending generates enough productivity to justify its cost.",
+      "format": "PDF",
+      "url": "https://www.apollo.com/content/dam/apolloaem/documents/insights/macro-outlook-the-year-ahead-in-13-sparks.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Overview",
+        "url": "https://www.apollo.com/insights-news/insights/2026/12/2027-outlook-from-apollo-chief-economist"
+      },
+      "shortlist": true,
+      "added": "2026-12-16",
+      "sequence": 42
+    },
+    {
+      "publisher": "Brookfield & Oaktree",
+      "title": "Where Demand Meets Opportunity",
+      "catalogue": "Private markets",
+      "type": "Outlook",
+      "topics": [
+        "Private markets",
+        "Real assets",
+        "Credit"
+      ],
+      "summary": "The joint report covers infrastructure, power, property, buyouts and credit. Oaktree links to the same publication.",
+      "format": "PDF",
+      "url": "https://www.brookfield.com/sites/default/files/documents/2027%20Investment%20Outlook.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Oaktree",
+        "url": "https://www.oaktreecapital.com/insights/insight-commentary/market-commentary/2027-investment-outlook"
+      },
+      "shortlist": true,
+      "added": "2026-12-16",
+      "sequence": 44
+    },
+    {
+      "publisher": "Blackstone",
+      "title": "Jon Gray on the 2027 economy",
+      "catalogue": "Private markets",
+      "type": "Related",
+      "topics": [
+        "Private markets",
+        "AI",
+        "Macro"
+      ],
+      "summary": "On 9 December, Gray discussed portfolio-company sales, AI investment and weak housing demand. Stock Analysis hosts the transcript.",
+      "format": "Webcast",
+      "url": "https://ir.blackstone.com/events/event-details/2026/Goldman-Sachs-2026-US-Financial-Services-Conference/default.aspx",
+      "label": "Webcast",
+      "additional": {
+        "label": "Transcript",
+        "url": "https://stockanalysis.com/stocks/bx/transcripts/804893-goldman-sachs-2026-u-s-financial-services-conference/"
+      },
+      "shortlist": true,
+      "added": "2026-12-16",
+      "sequence": 43
+    },
+    {
+      "publisher": "Andreessen Horowitz (a16z)",
+      "title": "Big Ideas 2027, Parts 1 and 2",
+      "catalogue": "Venture & technology",
+      "type": "Thematic",
+      "topics": [
+        "Venture",
+        "AI",
+        "Technology"
+      ],
+      "summary": "Part 1 looks at hardware and scientific discovery. Part 2 covers software, AI security and specialist startups.",
+      "format": "Web",
+      "url": "https://a16z.com/newsletter/big-ideas-2027-part-1/",
+      "label": "Part 1",
+      "additional": {
+        "label": "Part 2",
+        "url": "https://a16z.com/newsletter/big-ideas-2027-part-2/"
+      },
+      "shortlist": true,
+      "added": "2026-12-16",
+      "sequence": 63
+    },
+    {
+      "publisher": "PitchBook",
+      "title": "US Venture Capital Outlook 2027",
+      "catalogue": "Venture & technology",
+      "type": "Thematic",
+      "topics": [
+        "Venture",
+        "AI",
+        "US"
+      ],
+      "summary": "Can public markets support private AI valuations? PitchBook also examines fundraising concentration and IPO prospects.",
+      "format": "Web",
+      "url": "https://pitchbook.com/news/reports/2027-us-venture-capital-outlook-a-market-split-in-two-with-ai-facing-its-public-test",
+      "label": "Preview",
+      "additional": {
+        "label": "All outlooks",
+        "url": "https://pitchbook.com/news/reports/outlooks"
+      },
+      "shortlist": true,
+      "added": "2026-12-16",
+      "sequence": 64
+    },
+    {
+      "publisher": "BlackRock Investment Institute",
+      "title": "Bouncing between scarcity and abundance",
+      "catalogue": "ETF issuers",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "AI",
+        "Rates"
+      ],
+      "summary": "BlackRock shifts attention to companies using AI to grow earnings. It favors US stocks and short-term US Treasuries.",
+      "format": "PDF",
+      "url": "https://www.blackrock.com/us/individual/literature/whitepaper/bii-global-outlook-2027.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Overview",
+        "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/outlook"
+      },
+      "shortlist": true,
+      "added": "2026-12-16",
+      "sequence": 71
+    },
+    {
+      "publisher": "Vanguard",
+      "title": "The AI boom’s critical next phase",
+      "catalogue": "ETF issuers",
+      "type": "Outlook",
+      "topics": [
+        "Macro",
+        "AI",
+        "Multi-asset"
+      ],
+      "summary": "Why strong US economic growth could coexist with uneven gains for investors around the world.",
+      "format": "PDF",
+      "url": "https://corporate.vanguard.com/content/dam/corp/research/pdf/isg_vemo_2027.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Overview",
+        "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/2027-outlook-ai-nearing-critical-phase.html"
+      },
+      "shortlist": true,
+      "added": "2026-12-16",
+      "sequence": 72
+    },
+    {
+      "publisher": "Goldman Sachs Asset Management",
+      "title": "Up and Over",
+      "catalogue": "Asset managers",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "Private markets",
+        "Hedge funds"
+      ],
+      "summary": "Compares risky investments with cash and government bonds. Page 33 addresses crowded hedge fund trades.",
+      "format": "PDF",
+      "url": "https://am.gs.com/cms-assets/gsam-app/documents/insights/en/evergreen/am-2027-outlook.pdf?view=true",
+      "label": "PDF",
+      "additional": {
+        "label": "Overview",
+        "url": "https://am.gs.com/en-int/advisors/insights/article/investment-outlook"
+      },
+      "shortlist": true,
+      "added": "2026-12-16",
+      "sequence": 80
+    },
+    {
+      "publisher": "PIMCO",
+      "title": "Charting the Year Ahead",
+      "catalogue": "Asset managers",
+      "type": "Outlook",
+      "topics": [
+        "Rates",
+        "Credit",
+        "Multi-asset"
+      ],
+      "summary": "How investors could use bonds and widening performance differences across markets to diversify.",
+      "format": "Web",
+      "url": "https://www.pimco.com/eu/en/insights/charting-the-year-ahead-investment-ideas-for-2027",
+      "label": "Web",
+      "shortlist": true,
+      "added": "2026-12-16",
+      "sequence": 81
+    },
+    {
+      "publisher": "Cambridge Associates",
+      "title": "Building Resilience Through Offense and Defense",
+      "catalogue": "Research & ratings",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "Hedge funds",
+        "AI"
+      ],
+      "summary": "An institutional investor’s approach to AI concentration and hedge funds with limited equity or interest rate exposure.",
+      "format": "PDF",
+      "url": "https://www.cambridgeassociates.com/wp-content/uploads/2026/12/Cambridge-Associates-2027-Outlook-Building-Resilience-Through-Offense-and-Defense-1.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "AI chapter",
+        "url": "https://www.cambridgeassociates.com/insight/2027-outlook-control-ai-concentration/"
+      },
+      "shortlist": true,
+      "added": "2026-12-16",
+      "sequence": 106
+    },
+    {
+      "publisher": "S&P Global Ratings",
+      "title": "Global Credit Outlook 2027",
+      "catalogue": "Research & ratings",
+      "type": "Thematic",
+      "topics": [
+        "Credit",
+        "Macro"
+      ],
+      "summary": "Economic stress scenarios and credit conditions facing borrowers across industries and regions.",
+      "format": "Web",
+      "url": "https://www.spglobal.com/ratings/en/research/global-credit-outlook",
+      "label": "Web",
+      "shortlist": true,
+      "added": "2026-12-16",
+      "sequence": 107
+    },
+    {
+      "publisher": "Federal Reserve",
+      "title": "Summary of Economic Projections, 9 December 2026",
+      "catalogue": "Public forecasts",
+      "type": "Projection",
+      "topics": [
+        "Macro",
+        "Rates",
+        "US"
+      ],
+      "summary": "Read participants’ 2027 projections for growth, inflation, unemployment and the policy rate. The dots are individual estimates.",
+      "format": "PDF",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20261209.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Tables",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+      },
+      "shortlist": true,
+      "added": "2026-12-16",
+      "sequence": 120
+    },
+    {
+      "publisher": "OECD",
+      "title": "Economic Outlook, December 2026",
+      "catalogue": "Public forecasts",
+      "type": "Projection",
+      "topics": [
+        "Macro",
+        "Global growth"
+      ],
+      "summary": "Country chapters and comparable forecasts through 2028. The second link opens the shorter presentation.",
+      "format": "PDF",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/7d1b78b8-en.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Slides",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/support-materials/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/EO120_PPT_WEB.pdf"
+      },
+      "shortlist": true,
+      "added": "2026-12-16",
+      "sequence": 121
+    },
+    {
+      "publisher": "Bank of America Global Research",
+      "title": "The year ahead in 10 questions",
+      "catalogue": "Banks & wealth",
+      "type": "Brief",
+      "topics": [
+        "Macro",
+        "Equities"
+      ],
+      "summary": "The bank’s official release via PR Newswire summarizes forecasts for growth, AI investment and equity markets.",
+      "format": "Web",
+      "url": "https://www.prnewswire.com/news-releases/bofa-global-research-sees-steady-global-economic-growth-in-2027-boosted-by-continued-strong-ai-capex-302954207.html",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 5
+    },
+    {
+      "publisher": "Bank of America Private Bank",
+      "title": "A decisive moment for markets",
+      "catalogue": "Banks & wealth",
+      "type": "Brief",
+      "topics": [
+        "Multi-asset",
+        "Equities"
+      ],
+      "summary": "The private bank and Global Research discuss earnings prospects and portfolio positioning.",
+      "format": "Webcast",
+      "url": "https://www.privatebank.bankofamerica.com/articles/outlook.html",
+      "label": "Webcast",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 6
+    },
+    {
+      "publisher": "Barclays Private Bank",
+      "title": "Outlook 2027",
+      "catalogue": "Banks & wealth",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "Macro"
+      ],
+      "summary": "The executive summary and linked chapters cover the largest economies, bonds, equities and alternatives.",
+      "format": "Web",
+      "url": "https://privatebank.barclays.com/insights/outlook-2027-11-2026/",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 7
+    },
+    {
+      "publisher": "BNP Paribas Global Markets",
+      "title": "Resilience, with a catch",
+      "catalogue": "Banks & wealth",
+      "type": "Brief",
+      "topics": [
+        "Macro",
+        "Rates"
+      ],
+      "summary": "Why AI investment and government spending may support growth while keeping yields high.",
+      "format": "Web",
+      "url": "https://globalmarkets.cib.bnpparibas/global-outlook-2027-resilience/",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 8
+    },
+    {
+      "publisher": "BNY Wealth",
+      "title": "Shifting Gears, Same Direction",
+      "catalogue": "Banks & wealth",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "US",
+        "Venture"
+      ],
+      "summary": "The investment implications of steady US consumer demand and AI’s expansion from infrastructure to applications.",
+      "format": "Web",
+      "url": "https://www.bny.com/wealth/global/en/insights/2027-outlook.html",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 9
+    },
+    {
+      "publisher": "Citi Markets",
+      "title": "European Road Ahead 2027",
+      "catalogue": "Banks & wealth",
+      "type": "Thematic",
+      "topics": [
+        "Europe",
+        "Macro"
+      ],
+      "summary": "A regional follow-up on European growth, monetary policy and asset prices.",
+      "format": "Web",
+      "url": "https://www.citigroup.com/global/insights/markets-edition-european-road-ahead-2027-shifting-gears-staying-on-course",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 10
+    },
+    {
+      "publisher": "DBS",
+      "title": "Core Strength",
+      "catalogue": "Banks & wealth",
+      "type": "Outlook",
+      "topics": [
+        "Asia",
+        "Macro",
+        "Credit"
+      ],
+      "summary": "A Singapore-based research team’s economic forecasts and markets strategy, including diversification away from AI credit risk.",
+      "format": "PDF",
+      "url": "https://www.dbs.com/insightsdirect/api/s3/dbs-buffer/article_attachment/20261201/08-21-52_261201_insights_annual_outlook.pdf",
+      "label": "PDF",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 11
+    },
+    {
+      "publisher": "Deutsche Bank Research",
+      "title": "Growth, AI and a world of risk",
+      "catalogue": "Banks & wealth",
+      "type": "Brief",
+      "topics": [
+        "Macro",
+        "AI"
+      ],
+      "summary": "An overview of the World Outlook, including household and corporate balance sheets and fiscal spending.",
+      "format": "Web",
+      "url": "https://flow.db.com/Topics/macro-and-markets/macro-outlook-2027-growth-ai-and-a-world-of-risk",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 12
+    },
+    {
+      "publisher": "Deutsche Bank Wealth Management",
+      "title": "Perspectives 2027",
+      "catalogue": "Banks & wealth",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "Private markets"
+      ],
+      "summary": "Annual CIO report covering growth, currencies, bonds, equities and private investments.",
+      "format": "PDF",
+      "url": "https://wealth.db.com/dam/deutschewealth/insights/investing-insights/economic-and-market-outlook/2027/perspectives-annual-outlook-2027.pdf",
+      "label": "PDF",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 13
+    },
+    {
+      "publisher": "Goldman Sachs Investment Banking",
+      "title": "Global M&A Outlook 2027",
+      "catalogue": "Banks & wealth",
+      "type": "Thematic",
+      "topics": [
+        "Private markets",
+        "Equities"
+      ],
+      "summary": "The investment bank’s deal forecast examines how sponsors can return capital when exits are difficult.",
+      "format": "PDF",
+      "url": "https://www.goldmansachs.com/what-we-do/investment-banking/insights/articles/2027-ma-outlook/goldman-sachs-2027-global-ma-outlook.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Overview",
+        "url": "https://www.goldmansachs.com/what-we-do/investment-banking/insights/articles/2027-ma-outlook"
+      },
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 14
+    },
+    {
+      "publisher": "Goldman Sachs Research",
+      "title": "Global GDP outlook for 2027",
+      "catalogue": "Banks & wealth",
+      "type": "Brief",
+      "topics": [
+        "Macro",
+        "Energy"
+      ],
+      "summary": "Goldman expects 2.8% world GDP growth. The economists explain how oil prices and AI spending affect that estimate.",
+      "format": "Web",
+      "url": "https://www.goldmansachs.com/insights/articles/the-global-economy-is-forecast-to-grow-2-point-8-percent-in-2027-as-oil-prices-decline/",
+      "label": "Web",
+      "additional": {
+        "label": "Podcast",
+        "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/steady-global-economic-growth-in2027-but-risks-tilted-to-downside"
+      },
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 15
+    },
+    {
+      "publisher": "Goldman Sachs Research",
+      "title": "Portfolio balance in 2027",
+      "catalogue": "Banks & wealth",
+      "type": "Thematic",
+      "topics": [
+        "Multi-asset",
+        "Hedge funds"
+      ],
+      "summary": "An interview on the prospects for a 60/40 portfolio as earnings growth peaks and inflation cools.",
+      "format": "Web",
+      "url": "https://www.goldmansachs.com/insights/articles/why-investors-should-seek-out-balance-in-their-portfolios-in-2027",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 16
+    },
+    {
+      "publisher": "Goldman Sachs Research",
+      "title": "Global stocks and the earnings slowdown",
+      "catalogue": "Banks & wealth",
+      "type": "Thematic",
+      "topics": [
+        "Equities",
+        "Energy"
+      ],
+      "summary": "Why Goldman expects a rally despite slower profit growth and which businesses could benefit from cheaper oil.",
+      "format": "Web",
+      "url": "https://www.goldmansachs.com/insights/articles/global-stocks-expected-to-rally-in-2027-as-earnings-growth-slows",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 17
+    },
+    {
+      "publisher": "HSBC Private Bank",
+      "title": "Artificial Intelligence, Real Returns",
+      "catalogue": "Banks & wealth",
+      "type": "Related",
+      "topics": [
+        "AI",
+        "Equities"
+      ],
+      "summary": "First-quarter 2027 edition. Compares companies building AI infrastructure with those using it to improve earnings.",
+      "format": "PDF",
+      "url": "https://www.privatebanking.hsbc.com/content/dam/privatebanking/gpb/wealth-insights/investment-insights/house-views/2027/2027-investment-outlook-artificial-intelligence-real-returns.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Overview",
+        "url": "https://www.privatebanking.hsbc.com/wih/investments-Insights/House-views/investment-outlook-q1-2027-artificial-intelligence/"
+      },
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 18
+    },
+    {
+      "publisher": "ING Research",
+      "title": "Power Play",
+      "catalogue": "Banks & wealth",
+      "type": "Outlook",
+      "topics": [
+        "Macro",
+        "FX",
+        "Rates"
+      ],
+      "summary": "Global and country forecasts with market implications. Useful for comparing economies side by side.",
+      "format": "Web",
+      "url": "https://think.ing.com/reports/ing-global-outlook-power-play-report",
+      "label": "Web",
+      "additional": {
+        "label": "PDF",
+        "url": "https://think.ing.com/downloads/pdf/report/ing-global-outlook-power-play-report"
+      },
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 19
+    },
+    {
+      "publisher": "J.P. Morgan Wealth Management",
+      "title": "The Price of Progress",
+      "catalogue": "Banks & wealth",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "Geopolitics",
+        "AI"
+      ],
+      "summary": "What more expensive capital means for investors facing inflation, fragmentation and large AI projects.",
+      "format": "PDF",
+      "url": "https://www.jpmorgan.com/content/dam/jpmorgan/documents/wealth-management/outlook-2027.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Private Bank",
+        "url": "https://privatebank.jpmorgan.com/content/dam/jpm-pb-aem/global/en/custom/outlook-2027/documents/2027-annual-outlook.pdf"
+      },
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 20
+    },
+    {
+      "publisher": "Lombard Odier",
+      "title": "The cycle has further to run",
+      "catalogue": "Banks & wealth",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "Rates"
+      ],
+      "summary": "Why dividends, bond income and earnings may have to do more of the work if valuations stop rising.",
+      "format": "Web",
+      "url": "https://www.lombardodier.com/contents/insights/2026/november/outlook-2027.html",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 21
+    },
+    {
+      "publisher": "Morgan Stanley Research",
+      "title": "Powered by AI, Tested by Oil",
+      "catalogue": "Banks & wealth",
+      "type": "Brief",
+      "topics": [
+        "Macro",
+        "Energy"
+      ],
+      "summary": "How AI investment and oil prices could affect global growth as central banks tighten policy.",
+      "format": "Web",
+      "url": "https://www.morganstanley.com/insights/articles/global-economic-outlook-2027",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 22
+    },
+    {
+      "publisher": "Nomura",
+      "title": "Navigating the Fogs of War and AI",
+      "catalogue": "Banks & wealth",
+      "type": "Outlook",
+      "topics": [
+        "Macro",
+        "AI",
+        "Energy"
+      ],
+      "summary": "Tests global growth and equity assumptions against energy disruption and the earnings outlook for big tech.",
+      "format": "Web",
+      "url": "https://www.nomuraconnects.com/focused-thinking-posts/global-macro-outlook-2027-navigating-the-fogs-of-war-and-ai/",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 23
+    },
+    {
+      "publisher": "RBC Brewin Dolphin",
+      "title": "Innovation and opportunity in a year of complexity",
+      "catalogue": "Banks & wealth",
+      "type": "Outlook",
+      "topics": [
+        "Macro",
+        "Multi-asset"
+      ],
+      "summary": "Global growth, tax policy and interest rates through a UK wealth manager’s lens.",
+      "format": "PDF",
+      "url": "https://www.rbcwealthmanagement.com/assets/wp-content/uploads/RBC-Brewin-Dolphin-Insight-Global-Outlook-2027.pdf",
+      "label": "PDF",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 24
+    },
+    {
+      "publisher": "RBC Wealth Management",
+      "title": "Global Insight on the United States",
+      "catalogue": "Banks & wealth",
+      "type": "Thematic",
+      "topics": [
+        "US",
+        "Equities"
+      ],
+      "summary": "Assumptions behind US earnings growth and the outlook for US fixed income.",
+      "format": "Web",
+      "url": "https://www.rbcwealthmanagement.com/en-ca/insights/global-insight-2027-outlook-united-states",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 25
+    },
+    {
+      "publisher": "RBC Wealth Management",
+      "title": "Global Insight on Europe",
+      "catalogue": "Banks & wealth",
+      "type": "Thematic",
+      "topics": [
+        "Europe",
+        "Rates"
+      ],
+      "summary": "How elections, fiscal pressure and an ECB leadership change could affect European securities.",
+      "format": "Web",
+      "url": "https://www.rbcwealthmanagement.com/en-uk/insights/global-insight-2027-outlook-europe",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 26
+    },
+    {
+      "publisher": "Santander Research",
+      "title": "The Year Ahead 2027",
+      "catalogue": "Banks & wealth",
+      "type": "Outlook",
+      "topics": [
+        "Macro",
+        "Latin America"
+      ],
+      "summary": "Detailed international forecasts with substantial Latin American coverage and country tables.",
+      "format": "PDF",
+      "url": "https://www.santander.com/content/dam/santander-com/es/contenido-paginas/sala-de-comunicacion/the-year-ahead-2027/the-year-ahead-2027-report.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Overview",
+        "url": "https://www.santander.com/en/press-room/the-year-ahead-2027"
+      },
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 27
+    },
+    {
+      "publisher": "Société Générale Private Banking",
+      "title": "Looking ahead to 2027",
+      "catalogue": "Banks & wealth",
+      "type": "Brief",
+      "topics": [
+        "Macro",
+        "Multi-asset"
+      ],
+      "summary": "December house views on economic resilience and the bank’s asset allocation for the coming year.",
+      "format": "Web",
+      "url": "https://www.privatebanking.societegenerale.com/en/insights/monthly-house-views-looking-ahead-to-2027-december-2026/",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 28
+    },
+    {
+      "publisher": "Standard Chartered",
+      "title": "Rebalancing for mid-cycle",
+      "catalogue": "Banks & wealth",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "Asia"
+      ],
+      "summary": "How the shift to a more mature expansion informs the bank’s preference for US and Asian stocks outside Japan.",
+      "format": "PDF",
+      "url": "https://www.sc.com/en/uploads/sites/66/content/docs/wm-outlook-2027-rebalancing-for-mid-cycle-priorityprivate-11-december-2026.pdf",
+      "label": "PDF",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 29
+    },
+    {
+      "publisher": "UBS Global Wealth Management",
+      "title": "Sustaining resilience",
+      "catalogue": "Banks & wealth",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "Equities"
+      ],
+      "summary": "How durable growth could support markets and what could disrupt the CIO’s base case.",
+      "format": "PDF",
+      "url": "https://www.ubs.com/us/en/wealth-management/insights/market-news/article/_jcr_content.503631324.file/PS9jb250ZW50L2RhbS9pbXBvcnRlZC9jaW9yZXNlYXJjaC9wZGYvNDAvMjUvMjcvNS80MDI1Mjc1L2VuLzQwMjUyNzUucGRm/4025275.pdf",
+      "label": "PDF",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 30
+    },
+    {
+      "publisher": "Wells Fargo Investment Institute",
+      "title": "2027 Outlook",
+      "catalogue": "Banks & wealth",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "US",
+        "Commodities"
+      ],
+      "summary": "Includes US equity targets, bond income and shortages of physical goods, with forecasts by asset class.",
+      "format": "Web",
+      "url": "https://www.wellsfargoadvisors.com/research-analysis/reports/outlook.htm",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 31
+    },
+    {
+      "publisher": "BlackRock",
+      "title": "Hedge Fund Outlook",
+      "catalogue": "Hedge funds",
+      "type": "Thematic",
+      "topics": [
+        "Hedge funds",
+        "Multi-asset"
+      ],
+      "summary": "How stock selection and volatility strategies could diversify returns as markets become less predictable.",
+      "format": "Web",
+      "url": "https://www.blackrock.com/uk/professionals/insights/hedge-fund-outlook",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 34
+    },
+    {
+      "publisher": "Bridgewater Associates",
+      "title": "The Macro Implications of the AI Capex Boom",
+      "catalogue": "Hedge funds",
+      "type": "Related",
+      "topics": [
+        "AI",
+        "US",
+        "Macro"
+      ],
+      "summary": "In January 2026, Bridgewater estimated how much AI spending could add to US GDP growth in 2027. This is an early forecast.",
+      "format": "Web",
+      "url": "https://www.bridgewater.com/research-and-insights/the-macro-implications-of-the-ai-capex-boom",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 35
+    },
+    {
+      "publisher": "Hedgeweek",
+      "title": "The Selective Year",
+      "catalogue": "Hedge funds",
+      "type": "Thematic",
+      "topics": [
+        "Hedge funds"
+      ],
+      "summary": "An industry perspective on how investors may negotiate fees and select managers in 2027.",
+      "format": "PDF",
+      "url": "https://assets.hedgeweek.com/Hedgeweek-The-Selective-Year-2026-4.pdf",
+      "label": "PDF",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 36
+    },
+    {
+      "publisher": "iConnections",
+      "title": "What Allocator Data Says About Demand Next Year",
+      "catalogue": "Hedge funds",
+      "type": "Thematic",
+      "topics": [
+        "Hedge funds"
+      ],
+      "summary": "Uses allocator survey results to estimate demand for each hedge fund strategy in 2027.",
+      "format": "Web",
+      "url": "https://iconnections.io/insights/perspectives/hedge-fund-outlook-2027/",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 37
+    },
+    {
+      "publisher": "Man Group",
+      "title": "Higher Yields Require a Higher Bar",
+      "catalogue": "Hedge funds",
+      "type": "Thematic",
+      "topics": [
+        "Credit",
+        "Hedge funds"
+      ],
+      "summary": "Which borrowers face refinancing pressure and where wider credit spreads may reward lenders.",
+      "format": "Web",
+      "url": "https://www.man.com/insights/2027-credit-outlook",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 38
+    },
+    {
+      "publisher": "Man Group",
+      "title": "Navigating the Macro Noise",
+      "catalogue": "Hedge funds",
+      "type": "Thematic",
+      "topics": [
+        "Commodities",
+        "Energy",
+        "Hedge funds"
+      ],
+      "summary": "Commodity specialists assess oil, natural gas and weather risks to food prices.",
+      "format": "Web",
+      "url": "https://www.man.com/insights/2027-commodities-outlook",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 39
+    },
+    {
+      "publisher": "Marex Prime Services",
+      "title": "Global hedge fund outlook and investor trends",
+      "catalogue": "Hedge funds",
+      "type": "Brief",
+      "topics": [
+        "Hedge funds"
+      ],
+      "summary": "Alternative Fund Insight interviews the team that connects hedge fund managers with investors.",
+      "format": "Podcast",
+      "url": "https://alternativefundinsight.com/ep-62-global-hedge-fund-outlook-2027-and-key-lp-trends-with-marex-prime-services-cap-intro-team/",
+      "label": "Podcast",
+      "additional": {
+        "label": "Listen",
+        "url": "https://shows.acast.com/alternative-fund-insight/episodes/ep-62-global-hedge-fund-outlook-2027-with-marex"
+      },
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 40
+    },
+    {
+      "publisher": "Morgan Stanley Investment Management",
+      "title": "Hedge Funds in 2027",
+      "catalogue": "Hedge funds",
+      "type": "Thematic",
+      "topics": [
+        "Hedge funds"
+      ],
+      "summary": "Morgan Stanley’s investment managers discuss the opportunities they see across hedge fund strategies in 2027.",
+      "format": "Web",
+      "url": "https://www.morganstanley.com/im/en-us/capital-seeker/about-us/news-and-insights/outlooks/hedge-funds-2027-outlook.html",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 41
+    },
+    {
+      "publisher": "BlackRock",
+      "title": "The new architecture of capital",
+      "catalogue": "Private markets",
+      "type": "Outlook",
+      "topics": [
+        "Private markets",
+        "Credit",
+        "Real assets"
+      ],
+      "summary": "A separate private markets report on how banks, public markets and private investors share financing needs.",
+      "format": "Web",
+      "url": "https://www.blackrock.com/institutions/en-global/institutional-insights/thought-leadership/private-markets-outlook",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 46
+    },
+    {
+      "publisher": "Carlyle",
+      "title": "Five themes for credit in 2027",
+      "catalogue": "Private markets",
+      "type": "Thematic",
+      "topics": [
+        "Private markets",
+        "Credit"
+      ],
+      "summary": "Mark Jenkins discusses borrower quality, recovery prospects and where credit managers face competing pressures.",
+      "format": "Web",
+      "url": "https://www.carlyle.com/global-insights/credit-in-2027",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 47
+    },
+    {
+      "publisher": "EY-Parthenon",
+      "title": "US M&A Outlook 2027",
+      "catalogue": "Private markets",
+      "type": "Thematic",
+      "topics": [
+        "Private markets",
+        "US"
+      ],
+      "summary": "Forecasts the volume of US transactions and examines what could prompt companies to pursue deals.",
+      "format": "Web",
+      "url": "https://www.ey.com/en_us/insights/mergers-acquisitions/m-and-a-outlook",
+      "label": "Web",
+      "additional": {
+        "label": "Release",
+        "url": "https://www.ey.com/en_us/newsroom/2026/11/ey-parthenon-forecasts-us-deal-volume-to-stabilize-at-historically-high-levels-in-2027"
+      },
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 48
+    },
+    {
+      "publisher": "Hamilton Lane",
+      "title": "A Bit Blurry",
+      "catalogue": "Private markets",
+      "type": "Related",
+      "topics": [
+        "Macro",
+        "Equities",
+        "AI"
+      ],
+      "summary": "Hamilton Lane’s December briefing compares 2027 growth forecasts and the role of technology in corporate earnings.",
+      "format": "Web",
+      "url": "https://www.hamiltonlane.com/en-us/insight/weekly-research-briefing/a-bit-blurry",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 49
+    },
+    {
+      "publisher": "Morgan Stanley Investment Management",
+      "title": "Private Equity in 2027",
+      "catalogue": "Private markets",
+      "type": "Thematic",
+      "topics": [
+        "Private markets",
+        "AI"
+      ],
+      "summary": "A private equity roundtable on where AI adoption could translate into operating gains at portfolio companies.",
+      "format": "Web",
+      "url": "https://www.morganstanley.com/im/en-us/capital-seeker/about-us/news-and-insights/outlooks/private-equity-2027-outlook.html",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 50
+    },
+    {
+      "publisher": "Morgan Stanley Investment Management",
+      "title": "Infrastructure in 2027",
+      "catalogue": "Private markets",
+      "type": "Thematic",
+      "topics": [
+        "Private markets",
+        "Real assets"
+      ],
+      "summary": "Infrastructure investors weigh long-term investment needs against risks in 2027.",
+      "format": "Web",
+      "url": "https://www.morganstanley.com/im/en-la/intermediary-investor/insights/outlooks/infrastructure-2027-outlook.html",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 51
+    },
+    {
+      "publisher": "Morgan Stanley Investment Management",
+      "title": "Real Estate in 2027",
+      "catalogue": "Private markets",
+      "type": "Thematic",
+      "topics": [
+        "Private markets",
+        "Real assets"
+      ],
+      "summary": "How demographics and supply chains affect the pace of recovery across property markets.",
+      "format": "Web",
+      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/outlooks/real-estate-2027-outlook.html",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 52
+    },
+    {
+      "publisher": "Morgan Stanley Investment Management",
+      "title": "Private Credit in 2027",
+      "catalogue": "Private markets",
+      "type": "Thematic",
+      "topics": [
+        "Private markets",
+        "Credit"
+      ],
+      "summary": "Why greater differences in borrower performance may create opportunities for direct lenders.",
+      "format": "Web",
+      "url": "https://www.morganstanley.com/im/en-gr/institutional-investor/insights/outlooks/private-credit-2027-outlook.html",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 53
+    },
+    {
+      "publisher": "Partners Group",
+      "title": "Pressure Creates Opportunity",
+      "catalogue": "Private markets",
+      "type": "Outlook",
+      "topics": [
+        "Private markets",
+        "Credit"
+      ],
+      "summary": "How refinancing deadlines and political calendars may affect the timing of buyout exits.",
+      "format": "Web",
+      "url": "https://www.partnersgroup.com/en/news-and-views/perspective/outlook-2027",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 54
+    },
+    {
+      "publisher": "PitchBook",
+      "title": "US Private Equity Outlook",
+      "catalogue": "Private markets",
+      "type": "Thematic",
+      "topics": [
+        "Private markets",
+        "US",
+        "Credit"
+      ],
+      "summary": "How the backlog of pandemic-era deals and tighter financing affect new buyouts and exit timing.",
+      "format": "Web",
+      "url": "https://pitchbook.com/news/reports/2027-us-private-equity-outlook-a-challenging-year-ahead-as-pes-bill-comes-due",
+      "label": "Preview",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 55
+    },
+    {
+      "publisher": "PitchBook",
+      "title": "Sector-by-Sector PE Outlook",
+      "catalogue": "Private markets",
+      "type": "Thematic",
+      "topics": [
+        "Private markets",
+        "Technology"
+      ],
+      "summary": "Which industries attract buyout interest and where valuations may already be stretched.",
+      "format": "Web",
+      "url": "https://pitchbook.com/news/reports/2027-sector-by-sector-pe-outlook",
+      "label": "Preview",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 56
+    },
+    {
+      "publisher": "PitchBook",
+      "title": "EMEA Private Capital Outlook",
+      "catalogue": "Private markets",
+      "type": "Thematic",
+      "topics": [
+        "Private markets",
+        "Europe",
+        "Venture"
+      ],
+      "summary": "Eight themes for private capital across Europe, the Middle East and Africa as funding concentrates among larger managers.",
+      "format": "Web",
+      "url": "https://pitchbook.com/news/reports/2027-emea-private-capital-outlook-capital-concentrates-at-the-top-as-divides-deepen",
+      "label": "Preview",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 57
+    },
+    {
+      "publisher": "PitchBook",
+      "title": "US Private Credit Outlook",
+      "catalogue": "Private markets",
+      "type": "Thematic",
+      "topics": [
+        "Private markets",
+        "Credit",
+        "US"
+      ],
+      "summary": "Default risk, a tentative return to software lending and private credit secondary transactions.",
+      "format": "Web",
+      "url": "https://pitchbook.com/news/articles/2027-us-private-credit-outlook-more-defaults-a-cautious-return-to-software",
+      "label": "Preview",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 58
+    },
+    {
+      "publisher": "PitchBook",
+      "title": "European Private Credit Outlook",
+      "catalogue": "Private markets",
+      "type": "Thematic",
+      "topics": [
+        "Private markets",
+        "Credit",
+        "Europe"
+      ],
+      "summary": "Where lenders see competition from public debt and how that may affect the terms they offer.",
+      "format": "Web",
+      "url": "https://pitchbook.com/news/articles/2027-european-private-credit-outlook-power-shift-ushers-in-new-market-phase",
+      "label": "Preview",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 59
+    },
+    {
+      "publisher": "PitchBook",
+      "title": "US Distressed Outlook",
+      "catalogue": "Private markets",
+      "type": "Thematic",
+      "topics": [
+        "Credit",
+        "US",
+        "Private markets"
+      ],
+      "summary": "What maturing loans and unsold private equity holdings mean for distressed investors.",
+      "format": "Web",
+      "url": "https://pitchbook.com/news/articles/2027-us-distressed-outlook-opportunity-set-grows-as-covid-era-deals-come-due",
+      "label": "Preview",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 60
+    },
+    {
+      "publisher": "PitchBook",
+      "title": "US Credit Market Outlook",
+      "catalogue": "Private markets",
+      "type": "Thematic",
+      "topics": [
+        "Credit",
+        "US"
+      ],
+      "summary": "Compares leveraged loans, collateralized loan obligations and corporate bonds across credit quality tiers.",
+      "format": "Web",
+      "url": "https://pitchbook.com/news/reports/2027-us-credit-market-outlook",
+      "label": "Preview",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 61
+    },
+    {
+      "publisher": "Preqin",
+      "title": "Global Reports 2027",
+      "catalogue": "Private markets",
+      "type": "Outlook",
+      "topics": [
+        "Private markets",
+        "Venture",
+        "Real assets"
+      ],
+      "summary": "Covers buyouts, venture, credit, infrastructure and property. The free highlights require a form. Subscribers get the full reports.",
+      "format": "Web",
+      "url": "https://www.preqin.com/global-report",
+      "label": "Sign-up",
+      "additional": {
+        "label": "Preview",
+        "url": "https://www.preqin.com/c/globals-2027-key-findings-snapshot"
+      },
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 62
+    },
+    {
+      "publisher": "Deloitte",
+      "title": "Technology, Media & Telecommunications Predictions",
+      "catalogue": "Venture & technology",
+      "type": "Thematic",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "summary": "Industry forecasts covering enterprise software acquisitions, AI adoption and digital advertising.",
+      "format": "Web",
+      "url": "https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions.html",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 65
+    },
+    {
+      "publisher": "Forrester",
+      "title": "Predictions 2027",
+      "catalogue": "Venture & technology",
+      "type": "Brief",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "summary": "A public introduction to technology spending forecasts, including the share of corporate budgets going to AI.",
+      "format": "Web",
+      "url": "https://www.forrester.com/blogs/predictions-2027-disruption-unleashed/",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 66
+    },
+    {
+      "publisher": "Gartner",
+      "title": "Top Strategic Technology Trends for 2027",
+      "catalogue": "Venture & technology",
+      "type": "Brief",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "summary": "The public announcement lists technology priorities for corporate buyers. The full report is for clients.",
+      "format": "Web",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-10-20-gartner-identifies-the-top-strategic-technology-trends-for-2027",
+      "label": "Preview",
+      "additional": {
+        "label": "Client report",
+        "url": "https://www.gartner.com/en/documents/8507477"
+      },
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 67
+    },
+    {
+      "publisher": "Grayscale",
+      "title": "The Future Will Be Tokenized",
+      "catalogue": "Venture & technology",
+      "type": "Thematic",
+      "topics": [
+        "Digital assets",
+        "Technology"
+      ],
+      "summary": "Digital asset market outlook covering tokenization, institutional demand and changes in crypto volatility.",
+      "format": "Web",
+      "url": "https://research.grayscale.com/reports/2027-digital-asset-outlook-the-future-will-be-tokenized",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 68
+    },
+    {
+      "publisher": "PitchBook",
+      "title": "Late-stage companies to watch in 2027",
+      "catalogue": "Venture & technology",
+      "type": "Thematic",
+      "topics": [
+        "Venture",
+        "Technology"
+      ],
+      "summary": "Ranks large private companies on business quality and momentum, with a view to potential listings.",
+      "format": "Web",
+      "url": "https://pitchbook.com/news/reports/2027-late-stage-outlook-who-replaces-spacex-and-anthropic",
+      "label": "Preview",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 69
+    },
+    {
+      "publisher": "Rothschild & Co",
+      "title": "Growth Equity Update, December 2026",
+      "catalogue": "Venture & technology",
+      "type": "Brief",
+      "topics": [
+        "Venture",
+        "Europe",
+        "US"
+      ],
+      "summary": "Compares expected US and European venture fundraising and surveys public market forecasts for 2027.",
+      "format": "Web",
+      "url": "https://www.rothschildandco.com/en/newsroom/insights/2026/12/ga_growth_equity_update_edition_57/",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 70
+    },
+    {
+      "publisher": "Amundi Investment Institute",
+      "title": "2027 Investment Outlook",
+      "catalogue": "ETF issuers",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "Rates",
+        "Commodities"
+      ],
+      "summary": "How inflation, monetary tightening and AI productivity shape the mix of equities, bonds and commodities.",
+      "format": "Web",
+      "url": "https://research-center.amundi.com/article/2027-investment-outlook",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 73
+    },
+    {
+      "publisher": "Charles Schwab",
+      "title": "Between Disruption and Equilibrium",
+      "catalogue": "ETF issuers",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "US"
+      ],
+      "summary": "Compare the US, international equity and bond teams’ views on economic resilience and the price of risk.",
+      "format": "Web",
+      "url": "https://www.schwab.com/learn/story/market-outlook",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 74
+    },
+    {
+      "publisher": "Fidelity Investments",
+      "title": "2027 economic and market outlook",
+      "catalogue": "ETF issuers",
+      "type": "Brief",
+      "topics": [
+        "US",
+        "Equities",
+        "Energy"
+      ],
+      "summary": "Five forces that could affect investors, including earnings sensitivity to interest rates and energy prices.",
+      "format": "Web",
+      "url": "https://www.fidelity.com/learning-center/trading-investing/2027-economic-market-outlook",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 75
+    },
+    {
+      "publisher": "Franklin Templeton",
+      "title": "Discernment and Diversification",
+      "catalogue": "ETF issuers",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "AI",
+        "Rates"
+      ],
+      "summary": "How higher real borrowing costs could slow growth as companies invest in AI.",
+      "format": "Web",
+      "url": "https://www.franklintempleton.com/corporate/articles/2026/institute/global-investment-outlook-2027-discernment-and-diversification",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 76
+    },
+    {
+      "publisher": "Global X ETFs",
+      "title": "Pragmatic Investment Themes for 2027",
+      "catalogue": "ETF issuers",
+      "type": "Outlook",
+      "topics": [
+        "Macro",
+        "Emerging markets",
+        "Commodities"
+      ],
+      "summary": "Two parts cover the global economy and the interaction between emerging markets and commodity prices.",
+      "format": "Web",
+      "url": "https://www.globalxetfs.com/outlook",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 77
+    },
+    {
+      "publisher": "Invesco",
+      "title": "Beyond concentration",
+      "catalogue": "ETF issuers",
+      "type": "Outlook",
+      "topics": [
+        "Equities",
+        "Rates",
+        "AI"
+      ],
+      "summary": "What might allow more stocks to join the rally and why higher bond income matters.",
+      "format": "Web",
+      "url": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 78
+    },
+    {
+      "publisher": "State Street Investment Management",
+      "title": "Uneven terrain, fresh horizons",
+      "catalogue": "ETF issuers",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "Macro"
+      ],
+      "summary": "The SPDR issuer’s global strategy team explains its economic outlook and implications for portfolios.",
+      "format": "Web",
+      "url": "https://www.ssga.com/us/en/individual/insights/global-market-outlook",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 79
+    },
+    {
+      "publisher": "Aberdeen Investments",
+      "title": "Risk but not recklessness in 2027",
+      "catalogue": "Asset managers",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "Equities"
+      ],
+      "summary": "The house view weighs corporate earnings strength against higher available bond yields.",
+      "format": "Web",
+      "url": "https://www.aberdeeninvestments.com/en-us/professional/insights-and-research/house-view-risk-but-not-recklessness-in-2027",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 82
+    },
+    {
+      "publisher": "Allianz Global Investors",
+      "title": "Outlook 2027 (summary)",
+      "catalogue": "Asset managers",
+      "type": "Brief",
+      "topics": [
+        "Macro",
+        "Equities",
+        "Rates"
+      ],
+      "summary": "Explores whether resilient households can sustain demand while inflation stays high.",
+      "format": "PDF",
+      "url": "https://sg.allianzgi.com/-/media/allianzgi/ap/singapore/documents/Marketreviewandoutlook/marketreviewandoutlook/2026/11/23/02/07/AllianzGI-Outlook-2027-Summary-SG",
+      "label": "PDF",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 83
+    },
+    {
+      "publisher": "Aviva Investors",
+      "title": "Five questions for fixed income investors",
+      "catalogue": "Asset managers",
+      "type": "Thematic",
+      "topics": [
+        "Rates",
+        "Credit"
+      ],
+      "summary": "How interest rates, geopolitics and AI spending could affect bond investors.",
+      "format": "Web",
+      "url": "https://www.avivainvestors.com/en-se/views/aiq-investment-thinking/2026/12/bond-voyage/",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 84
+    },
+    {
+      "publisher": "BNP Paribas Asset Management",
+      "title": "Testing Resilience",
+      "catalogue": "Asset managers",
+      "type": "Outlook",
+      "topics": [
+        "Macro",
+        "Multi-asset",
+        "Asia"
+      ],
+      "summary": "Examines how the US, Europe and China could diverge. The accompanying discussion summarizes the report.",
+      "format": "PDF",
+      "url": "https://docfinder.bnpparibas-am.com/api/files/a8287df0-58d8-4fb5-8306-80cc87d7cefd",
+      "label": "PDF",
+      "additional": {
+        "label": "Discussion",
+        "url": "https://www.bnpparibas-am.com/en-gb/portfolio-perspectives/talking-heads-investment-outlook-2027-resilience-tested-as-investors-navigate-diverging-opportunities/"
+      },
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 85
+    },
+    {
+      "publisher": "BNY Investments",
+      "title": "Global Outlook 2027",
+      "catalogue": "Asset managers",
+      "type": "Outlook",
+      "topics": [
+        "Macro",
+        "Multi-asset"
+      ],
+      "summary": "The investment team’s economic overview and implications of real and nominal yields for portfolios.",
+      "format": "Web",
+      "url": "https://www.bny.com/investments/global/en/global-outlook-2027.html",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 86
+    },
+    {
+      "publisher": "Capital Group",
+      "title": "AI and consumers power strong growth",
+      "catalogue": "Asset managers",
+      "type": "Brief",
+      "topics": [
+        "Macro",
+        "AI"
+      ],
+      "summary": "What business investment and consumer demand could mean for the strength of the expansion.",
+      "format": "Web",
+      "url": "https://www.capitalgroup.com/individual-investors/gb/en/insights/articles/economic-outlook-ai-and-consumers-power-strong-growth.html",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 87
+    },
+    {
+      "publisher": "Capital Group",
+      "title": "Five reasons to seek balance in 2027",
+      "catalogue": "Asset managers",
+      "type": "Thematic",
+      "topics": [
+        "Equities",
+        "US"
+      ],
+      "summary": "A US equity outlook for investors weighing market concentration after a sharp run-up.",
+      "format": "Web",
+      "url": "https://www.capitalgroup.com/advisor/ca/en/insights/articles/2027-stock-market-outlook.html",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 88
+    },
+    {
+      "publisher": "Columbia Threadneedle",
+      "title": "Global Investment Outlooks 2027",
+      "catalogue": "Asset managers",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "AI",
+        "Equities"
+      ],
+      "summary": "Linked essays explore industrial investment, AI adoption and the potential for earnings growth to broaden.",
+      "format": "Web",
+      "url": "https://www.columbiathreadneedle.com/en/gb/institutional/global-outlooks-2027/",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 89
+    },
+    {
+      "publisher": "Fidelity International",
+      "title": "Outlook 2027",
+      "catalogue": "Asset managers",
+      "type": "Outlook",
+      "topics": [
+        "Macro",
+        "Multi-asset",
+        "AI"
+      ],
+      "summary": "Scenario charts examine the economic impact of tighter policy and continued AI spending.",
+      "format": "PDF",
+      "url": "https://www.fidelityinternational.com/static/master/media/pdf/outlook/fidelity-outlook-2027.pdf",
+      "label": "PDF",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 90
+    },
+    {
+      "publisher": "HSBC Asset Management",
+      "title": "Tipping Points",
+      "catalogue": "Asset managers",
+      "type": "Outlook",
+      "topics": [
+        "Macro",
+        "Multi-asset"
+      ],
+      "summary": "How prolonged high rates and slower technology earnings growth change the investment outlook.",
+      "format": "Web",
+      "url": "https://fi.assetmanagement.hsbc.com/en/institutional-and-professional-investor/global-investment-outlook-2027",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 91
+    },
+    {
+      "publisher": "J.P. Morgan Asset Management",
+      "title": "Finding Balance in a Moderating Economic Environment",
+      "catalogue": "Asset managers",
+      "type": "Outlook",
+      "topics": [
+        "US",
+        "Multi-asset",
+        "Hedge funds"
+      ],
+      "summary": "The US edition covers Treasury yields, equity leadership and hedge fund opportunities as company performance diverges.",
+      "format": "PDF",
+      "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/americas/us/en/insights/market-insights/investment-outlooks/2027/2027%20Year-Ahead%20Investment%20Outlook.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Overview",
+        "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/investment-outlook/"
+      },
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 92
+    },
+    {
+      "publisher": "J.P. Morgan Asset Management",
+      "title": "Still up, but a bumpier path",
+      "catalogue": "Asset managers",
+      "type": "Outlook",
+      "topics": [
+        "Europe",
+        "Multi-asset",
+        "Private markets"
+      ],
+      "summary": "The EMEA edition examines public investment and the case for smaller buyouts and infrastructure.",
+      "format": "PDF",
+      "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/market-insights/investment-outlook-2027.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Overview",
+        "url": "https://am.jpmorgan.com/content/jpm-am-aem/global-institutional/gb/en/institutional/insights/market-insights/investment-outlook.html"
+      },
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 93
+    },
+    {
+      "publisher": "Janus Henderson",
+      "title": "Investment Outlook 2027",
+      "catalogue": "Asset managers",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset"
+      ],
+      "summary": "Portfolio managers discuss diversification and how to position portfolios across asset classes.",
+      "format": "Web",
+      "url": "https://www.janushenderson.com/en-us/advisor/insights/investment-outlook/",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 94
+    },
+    {
+      "publisher": "Lazard Asset Management",
+      "title": "Resilient Growth, Unsettled World",
+      "catalogue": "Asset managers",
+      "type": "Outlook",
+      "topics": [
+        "Macro",
+        "Geopolitics"
+      ],
+      "summary": "Ronald Temple evaluates how geopolitical developments could alter the economic outlook.",
+      "format": "Web",
+      "url": "https://www.lazardassetmanagement.com/ams/en_us/research-insights/investment-insights/investment-research/global-outlook-2027",
+      "label": "Web",
+      "additional": {
+        "label": "Convictions",
+        "url": "https://www.lazardassetmanagement.com/ams/en_us/research-insights/investment-insights/investment-research/global-outlook-2027/investment-implications"
+      },
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 95
+    },
+    {
+      "publisher": "Macquarie Asset Management",
+      "title": "Outlook 2027",
+      "catalogue": "Asset managers",
+      "type": "Outlook",
+      "topics": [
+        "Macro",
+        "Multi-asset"
+      ],
+      "summary": "Global economic assumptions and how investment teams think about the resilience of portfolios.",
+      "format": "PDF",
+      "url": "https://www.macquarie.com/assets/macq/about/company/macquarie-asset-management/global-outlook/2027/outlook-2027-report.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Overview",
+        "url": "https://www.macquarie.com/my/en/insights/2027-global-economic-and-market-outlook.html"
+      },
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 96
+    },
+    {
+      "publisher": "MFS Investment Management",
+      "title": "2027 Key Themes",
+      "catalogue": "Asset managers",
+      "type": "Outlook",
+      "topics": [
+        "Credit",
+        "Rates",
+        "Multi-asset"
+      ],
+      "summary": "How much extra risk investors need to take when bond yields already offer meaningful income.",
+      "format": "Web",
+      "url": "https://www.mfs.com/en-us/investment-professional/insights/market-insights/key-themes/2027-key-themes.html",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 97
+    },
+    {
+      "publisher": "Neuberger Berman",
+      "title": "Solving for 2027",
+      "catalogue": "Asset managers",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "Technology"
+      ],
+      "summary": "Five investment themes, including how faster disruption and higher capital costs affect diversification.",
+      "format": "Web",
+      "url": "https://www.nb.com/solving?tab=faster-disruption",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 98
+    },
+    {
+      "publisher": "PGIM",
+      "title": "Growth Without Goldilocks",
+      "catalogue": "Asset managers",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "Private markets"
+      ],
+      "summary": "A 12-month economic outlook with implications for both listed securities and private assets.",
+      "format": "Web",
+      "url": "https://www.pgim.com/us/en/individual/exp/2027-year-ahead",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 99
+    },
+    {
+      "publisher": "Pictet Asset Management",
+      "title": "Equities and bonds in 2027",
+      "catalogue": "Asset managers",
+      "type": "Outlook",
+      "topics": [
+        "Credit",
+        "Equities"
+      ],
+      "summary": "Makes the case for developed-market corporate bonds on a risk-adjusted basis.",
+      "format": "Web",
+      "url": "https://am.pictet.com/uk/en/individuals/investment-views/multi-asset/2027/annual-outlook-for-2027",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 100
+    },
+    {
+      "publisher": "Robeco",
+      "title": "The forces beneath the surface",
+      "catalogue": "Asset managers",
+      "type": "Brief",
+      "topics": [
+        "Macro",
+        "Geopolitics",
+        "AI"
+      ],
+      "summary": "Official summary of the one-year outlook on AI spending, public debt and strategic autonomy.",
+      "format": "Web",
+      "url": "https://www.robeco.com/en-int/media/press-release/robeco-s-one-year-outlook-2027-the-forces-beneath-the-surface",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 101
+    },
+    {
+      "publisher": "Russell Investments",
+      "title": "Global Market Outlook 2027",
+      "catalogue": "Asset managers",
+      "type": "Outlook",
+      "topics": [
+        "Macro",
+        "Equities",
+        "Multi-asset"
+      ],
+      "summary": "A regional comparison of earnings expectations, valuations and the economic cycle.",
+      "format": "Web",
+      "url": "https://russellinvestments.com/content/ri/us/en/insights/global-market-outlook.html",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 102
+    },
+    {
+      "publisher": "Schroders",
+      "title": "Wealth Management Outlook 2027",
+      "catalogue": "Asset managers",
+      "type": "Outlook",
+      "topics": [
+        "Macro",
+        "Multi-asset"
+      ],
+      "summary": "How competing demands for capital could widen the range of investment opportunities.",
+      "format": "Web",
+      "url": "https://www.schroders.com/en-us/us/wealth-management/wealth-management-outlook-2027/",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 103
+    },
+    {
+      "publisher": "T. Rowe Price",
+      "title": "The great scramble for capital",
+      "catalogue": "Asset managers",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "Emerging markets"
+      ],
+      "summary": "Includes a table of regional allocations and the team’s reasons for each position.",
+      "format": "PDF",
+      "url": "https://www.troweprice.com/content/dam/trp-ecl/global/en/ipc/assets/enterprise/2026/q4/gmo-the-great-scramble-for-capital/2027-global-market-outlook.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Release",
+        "url": "https://www.troweprice.com/en/ca/press/2026/press-release--t--rowe-price-experts-share-2027-outlook-for-glob"
+      },
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 104
+    },
+    {
+      "publisher": "Wellington Management",
+      "title": "Policy and nominal growth at an inflection point",
+      "catalogue": "Asset managers",
+      "type": "Outlook",
+      "topics": [
+        "Macro",
+        "Energy",
+        "AI"
+      ],
+      "summary": "Explores what wide fiscal deficits, AI and energy costs could mean for economic policy.",
+      "format": "Web",
+      "url": "https://www.wellington.com/en-axj/institutional/insights/global-economic-outlook",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 105
+    },
+    {
+      "publisher": "Capital Economics",
+      "title": "A turning point for the global economy",
+      "catalogue": "Research & ratings",
+      "type": "Brief",
+      "topics": [
+        "Macro",
+        "Asia",
+        "Energy"
+      ],
+      "summary": "Why cheaper energy may support consumption early on and slower AI investment may weigh on growth later.",
+      "format": "Web",
+      "url": "https://www.capitaleconomics.com/publications/global-economic-outlook/turning-point-global-economy",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 108
+    },
+    {
+      "publisher": "Citadel Securities",
+      "title": "From Agentic to Agency Risks",
+      "catalogue": "Research & ratings",
+      "type": "Related",
+      "topics": [
+        "AI",
+        "Macro",
+        "US"
+      ],
+      "summary": "The market maker sees less fiscal support and a bigger hurdle for AI spending to sustain US growth. Citadel Securities is separate from the Citadel hedge fund.",
+      "format": "Web",
+      "url": "https://www.citadelsecurities.com/news-and-insights/macro-thoughts/from-agentic-to-agency-risks/",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 109
+    },
+    {
+      "publisher": "Citadel Securities",
+      "title": "Locking in the Tightening",
+      "catalogue": "Research & ratings",
+      "type": "Related",
+      "topics": [
+        "US",
+        "Rates",
+        "Macro"
+      ],
+      "summary": "Before the December Fed meeting, the market maker assessed how price resets and energy costs could affect early 2027 inflation.",
+      "format": "Web",
+      "url": "https://www.citadelsecurities.com/news-and-insights/global-macro-strategy/locking-in-the-tightening/",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 110
+    },
+    {
+      "publisher": "Fitch Ratings",
+      "title": "Global Economic Outlook, December 2026",
+      "catalogue": "Research & ratings",
+      "type": "Brief",
+      "topics": [
+        "Macro",
+        "US",
+        "Asia"
+      ],
+      "summary": "A public excerpt with revised 2027 forecasts for the US and the spillover from AI investment to Asian exports.",
+      "format": "Web",
+      "url": "https://www.fitchratings.com/global-economic-outlook-excerpt",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 111
+    },
+    {
+      "publisher": "Mercer",
+      "title": "2027 Economics and Market Outlook",
+      "catalogue": "Research & ratings",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "Macro"
+      ],
+      "summary": "A consultant’s assessment of the growth outlook and the implications across asset classes and regions.",
+      "format": "Web",
+      "url": "https://www.mercer.com/insights/investments/market-outlook-and-trends/economic-and-market-outlook/",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 112
+    },
+    {
+      "publisher": "Moody’s Ratings",
+      "title": "Global Macro Outlook 2027–28",
+      "catalogue": "Research & ratings",
+      "type": "Brief",
+      "topics": [
+        "Macro",
+        "Credit"
+      ],
+      "summary": "A public summary of why growth could remain stable even as risks accumulate. Full research may require access.",
+      "format": "Web",
+      "url": "https://www.moodys.com/web/en/us/insights/credit-risk/outlooks/2027-28-global-macro-steady-expansion-in-a-high-risk-environment.html",
+      "label": "Preview",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 113
+    },
+    {
+      "publisher": "Moody’s Ratings",
+      "title": "Global Sovereigns 2027",
+      "catalogue": "Research & ratings",
+      "type": "Brief",
+      "topics": [
+        "Credit",
+        "Rates"
+      ],
+      "summary": "How growth and AI may offset the pressure of higher borrowing costs on government credit ratings.",
+      "format": "Web",
+      "url": "https://www.moodys.com/web/en/us/insights/credit-risk/outlooks/2027-global-sovereigns-outlook-stable-as-steady-growth-and-ai-offset-higher-rates-and-geopolitical-risks.html",
+      "label": "Preview",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 114
+    },
+    {
+      "publisher": "Morningstar",
+      "title": "The Year AI Makes It or Breaks It",
+      "catalogue": "Research & ratings",
+      "type": "Brief",
+      "topics": [
+        "US",
+        "Macro",
+        "Equities"
+      ],
+      "summary": "A podcast with Morningstar’s US economist on the outlook for the economy and stock valuations.",
+      "format": "Podcast",
+      "url": "https://www.morningstar.com/podcasts/the-morning-filter/morningstars-2027-outlook-year-ai-makes-it-or-breaks-it",
+      "label": "Indexed",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 115
+    },
+    {
+      "publisher": "Morningstar Wealth",
+      "title": "Beyond AI Stocks",
+      "catalogue": "Research & ratings",
+      "type": "Brief",
+      "topics": [
+        "Equities",
+        "AI"
+      ],
+      "summary": "An investment team’s perspective on market concentration, leverage and investor behavior.",
+      "format": "Web",
+      "url": "https://global.morningstar.com/en-gb/markets/ai-stocks-2027-whats-outlook-investors",
+      "label": "Indexed",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 116
+    },
+    {
+      "publisher": "MSCI",
+      "title": "Sustainability & Climate in Focus",
+      "catalogue": "Research & ratings",
+      "type": "Thematic",
+      "topics": [
+        "Climate",
+        "Technology"
+      ],
+      "summary": "Research on climate and sustainability issues that could change how investors evaluate companies in 2027.",
+      "format": "Web",
+      "url": "https://www.msci.com/research-and-insights/blog-post/sustainability-and-climate-in-focus-trends-to-watch-for-2027",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 117
+    },
+    {
+      "publisher": "Oxford Economics",
+      "title": "Global Key Themes 2027",
+      "catalogue": "Research & ratings",
+      "type": "Outlook",
+      "topics": [
+        "Macro",
+        "Rates",
+        "AI"
+      ],
+      "summary": "Research by region and theme, with a focus on interactions between inflation, interest rates and AI investment.",
+      "format": "Web",
+      "url": "https://www.oxfordeconomics.com/key-themes-2027/",
+      "label": "Web",
+      "additional": {
+        "label": "Report",
+        "url": "https://www.oxfordeconomics.com/resource/global-key-themes-2027/"
+      },
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 118
+    },
+    {
+      "publisher": "The Conference Board",
+      "title": "Growth Prospects and New Productivity Paradigms",
+      "catalogue": "Research & ratings",
+      "type": "Outlook",
+      "topics": [
+        "Macro",
+        "AI"
+      ],
+      "summary": "Could productivity gains offset slower global growth? Full access may require membership.",
+      "format": "Web",
+      "url": "https://www.conference-board.org/publications/Global-Economic-Outlook-2027-Growth-prospects-and-new-productivity-paradigms",
+      "label": "Preview",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 119
+    },
+    {
+      "publisher": "Asian Development Bank",
+      "title": "Asian Development Outlook, December 2026",
+      "catalogue": "Public forecasts",
+      "type": "Projection",
+      "topics": [
+        "Macro",
+        "Asia",
+        "Emerging markets"
+      ],
+      "summary": "Regional and country-level 2027 projections for developing economies in Asia and the Pacific.",
+      "format": "Web",
+      "url": "https://www.adb.org/outlook/editions/december-2026",
+      "label": "Web",
+      "additional": {
+        "label": "Report",
+        "url": "https://www.adb.org/publications/asian-development-outlook-december-2026"
+      },
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 122
+    },
+    {
+      "publisher": "Bank of England",
+      "title": "Monetary Policy Report, November 2026",
+      "catalogue": "Public forecasts",
+      "type": "Projection",
+      "topics": [
+        "Macro",
+        "Europe",
+        "Rates"
+      ],
+      "summary": "UK inflation and growth projections and the assumed path of interest rates.",
+      "format": "Web",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-report/2026/november-2026",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 123
+    },
+    {
+      "publisher": "European Central Bank",
+      "title": "Euro area staff projections, September 2026",
+      "catalogue": "Public forecasts",
+      "type": "Projection",
+      "topics": [
+        "Macro",
+        "Europe",
+        "Rates"
+      ],
+      "summary": "A dated baseline for euro area inflation and activity. Compare with the European Commission’s later autumn forecast.",
+      "format": "Web",
+      "url": "https://www.ecb.europa.eu/press/projections/html/ecb.projections202609_ecbstaff~8e340fc69d.en.html",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 124
+    },
+    {
+      "publisher": "European Commission",
+      "title": "Autumn 2026 Economic Forecast",
+      "catalogue": "Public forecasts",
+      "type": "Projection",
+      "topics": [
+        "Macro",
+        "Europe"
+      ],
+      "summary": "Growth, employment, inflation and public finances across EU countries, with 2027 and 2028 estimates.",
+      "format": "Web",
+      "url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/economic-forecasts/autumn-2026-economic-forecast-shows-continued-growth-amid-higher-inflation_en",
+      "label": "Web",
+      "additional": {
+        "label": "Tables",
+        "url": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/economic-forecast-eu_en"
+      },
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 125
+    },
+    {
+      "publisher": "IMF",
+      "title": "World Economic Outlook, October 2026",
+      "catalogue": "Public forecasts",
+      "type": "Projection",
+      "topics": [
+        "Macro",
+        "Global growth"
+      ],
+      "summary": "Cross-country baseline for growth and inflation. The forecast predates the December round of central bank meetings.",
+      "format": "Web",
+      "url": "https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 126
+    },
+    {
+      "publisher": "World Bank",
+      "title": "Global Economic Prospects, June 2026",
+      "catalogue": "Public forecasts",
+      "type": "Projection",
+      "topics": [
+        "Macro",
+        "Emerging markets"
+      ],
+      "summary": "An earlier baseline for 2027–28, especially useful for developing economies. The highlights include a compact forecast table.",
+      "format": "PDF",
+      "url": "https://thedocs.worldbank.org/en/doc/2b672b3b0415d6b66c45b66579db4ef5-0050012026/original/GEP-Jun-2026.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Highlights",
+        "url": "https://thedocs.worldbank.org/en/doc/2b672b3b0415d6b66c45b66579db4ef5-0050012026/related/GEP-Jun-2026-Chapter-1-Highlights.pdf"
+      },
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 127
+    },
+    {
+      "publisher": "Colliers",
+      "title": "Global Investor Outlook 2027",
+      "catalogue": "Commodities & property",
+      "type": "Thematic",
+      "topics": [
+        "Real assets",
+        "Private markets"
+      ],
+      "summary": "Global and regional real estate investor survey on where capital is likely to flow as borrowing costs stay high.",
+      "format": "Web",
+      "url": "https://www.colliers.com/en/research/2027-global-investor-outlook",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 128
+    },
+    {
+      "publisher": "International Energy Agency",
+      "title": "Oil Market Report, December 2026",
+      "catalogue": "Commodities & property",
+      "type": "Projection",
+      "topics": [
+        "Energy",
+        "Commodities"
+      ],
+      "summary": "Public highlights of the 2027 global oil supply and demand forecasts. Full report access is restricted.",
+      "format": "Web",
+      "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+      "label": "Preview",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 129
+    },
+    {
+      "publisher": "JLL",
+      "title": "Global real estate outlook 2027",
+      "catalogue": "Commodities & property",
+      "type": "Thematic",
+      "topics": [
+        "Real assets",
+        "Private markets"
+      ],
+      "summary": "What cautious capital deployment and changing occupier demand mean for commercial property.",
+      "format": "PDF",
+      "url": "https://www.jll.com/content/dam/jllcom/en/global/documents/reports/research-reports/26-insights-global-real-estate-2027.pdf",
+      "label": "PDF",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 130
+    },
+    {
+      "publisher": "PwC & Urban Land Institute",
+      "title": "Emerging Trends in Real Estate, Europe 2027",
+      "catalogue": "Commodities & property",
+      "type": "Thematic",
+      "topics": [
+        "Real assets",
+        "Europe"
+      ],
+      "summary": "A joint survey of property investors and industry leaders on the outlook for European cities and sectors.",
+      "format": "PDF",
+      "url": "https://assets.pwc.com/adobe/assets/urn:aaid:aem:839258cd-0c1d-4ac5-a5ff-6ab1c3ea78bc/original/as/emerging-trends-in-real-estate-europe-2027.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Overview",
+        "url": "https://www.pwc.com/gx/en/1/industries/financial-services/emerging-trends-real-estate-europe.html"
+      },
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 131
+    },
+    {
+      "publisher": "US Energy Information Administration",
+      "title": "Short-Term Energy Outlook",
+      "catalogue": "Commodities & property",
+      "type": "Projection",
+      "topics": [
+        "Energy",
+        "Commodities",
+        "US"
+      ],
+      "summary": "The 8 December 2026 release includes 2027 energy prices and supply and demand forecasts. This page updates monthly.",
+      "format": "Web",
+      "url": "https://www.eia.gov/outlooks/steo/outlook.php",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 132
+    },
+    {
+      "publisher": "World Bank",
+      "title": "Commodity Markets Outlook, October 2026",
+      "catalogue": "Commodities & property",
+      "type": "Projection",
+      "topics": [
+        "Commodities",
+        "Energy"
+      ],
+      "summary": "Price forecasts for energy, metals, minerals and agricultural commodities in a single release.",
+      "format": "Web",
+      "url": "https://thedocs.worldbank.org/en/doc/2ac43f46629cf90c2ea5b8929a343593-0050012026/commodity-markets-outlook-october-2026",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 133
+    },
+    {
+      "publisher": "World Gold Council",
+      "title": "Gold Outlook 2027",
+      "catalogue": "Commodities & property",
+      "type": "Thematic",
+      "topics": [
+        "Commodities",
+        "Rates"
+      ],
+      "summary": "Conditional gold scenarios for different paths of economic growth, rates and investor demand.",
+      "format": "Web",
+      "url": "https://www.gold.org/goldhub/research/gold-outlook-2027",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-16",
+      "sequence": 134
+    }
+  ]
+}
