@@ -1,0 +1,171 @@
+'use strict';
+const $=id=>document.getElementById(id);
+const query=new URLSearchParams(location.search);
+const years=Array.from($('year').options, option=>option.value);
+const year=years.includes(query.get('year'))?query.get('year'):years[0];
+$('year').value=year;
+$('year').onchange=()=>location.search='?year='+$('year').value;
+document.title=year+' investment outlooks | Research library';
+$('heading').textContent=year+' investment outlooks';
+document.querySelectorAll('.books em').forEach((el,i)=>el.textContent=year[i]);
+const dateText=(value,month='long')=>new Date(value+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month,year:'numeric',timeZone:'UTC'});
+
+async function loadEdition(){
+ const response=await fetch('data/'+year+'.json');
+ if(!response.ok)throw Error('Missing edition');
+ const {updated,entries,workbook}=await response.json();
+ if(workbook==='downloads/Outlooks-'+year+'.xlsx'){
+  $('sheet').href=workbook;
+  $('sheet').hidden=false;
+ }
+ const all=entries.map((item,i)=>({
+  p:item.publisher, t:item.title, g:item.catalogue, y:item.type, topics:item.topics.join(', '),
+  desc:item.summary, format:item.format, url:item.url, primary:item.label,
+  other:item.additional?.url||'', more:item.additional?.label||'',
+  star:item.shortlist, added:item.added, sequence:item.sequence||i+1
+ }));
+ const latest=[...all].sort((a,b)=>b.added.localeCompare(a.added)||b.sequence-a.sequence).slice(0,12);
+ const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const icon=s=>'<svg aria-hidden="true"><use href="#s-'+s+'"/></svg>';
+function a(url,inner,cl,lab){if(new URL(url).protocol!=="https:")throw Error("Invalid URL");return '<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'" class="'+cl+'" aria-label="'+esc(lab)+'">'+inner+'</a>'}
+$('catalogue').innerHTML=all.map(d=>{
+ const label=d.p+', '+d.t,flag=['Indexed','Sign-up','Preview'].includes(d.primary);
+ const msg=d.primary==='Indexed'?'Indexed link. The search result was available but the page could not be reopened.':(d.primary==='Preview'?'Public preview. Full access may require registration or a subscription.':d.primary);
+ const main=a(d.url,esc(d.primary)+icon('out'),'primary '+(flag?'limited':d.format==='PDF'?'pdf':''),d.primary+' for '+label);
+ const more=d.other?a(d.other,esc(d.more),'secondary',d.more+' for '+label):'';
+ return '<li><div class="publisher"><span class="pub">'+esc(d.p)+'</span><span class="sub">'+esc(d.y)+'</span><small class="dateAdded" hidden>Added '+dateText(d.added,'short')+'</small></div><div class="copy"><h3>'+a(d.url,esc(d.t),'title',label)+'</h3><p class="summary">'+esc(d.desc)+'</p></div><div class="links" title="'+esc(msg)+'">'+main+more+'</div><button class="save" aria-label="Bookmark" aria-pressed="false">'+icon('mark')+'</button></li>';
+}).join('\n');
+const cards=Array.from($('catalogue').children);
+const byEntry=new Map(all.map((entry,i)=>[entry,cards[i]]));
+const groups=['Banks & wealth','Hedge funds','Private markets','Venture & technology','ETF issuers','Asset managers','Research & ratings','Public forecasts','Commodities & property'];
+const scopes=['All publications','Start here','My shelf','Newly added'],nav=[...scopes,...groups];
+const aliases={'Goldman Sachs':'GS Goldman Sachs GSAM','Morgan Stanley':'MS MSIM','J.P. Morgan':'JPM JPMorgan JMP JP Morgan Chase','Andreessen':'a16z Andreessen Horowitz','State Street':'SPDR SSGA','BlackRock':'iShares Blackrock','Bank of America':'BofA BAC','Capital Fund Management':'CFM','Federal Reserve':'Fed FOMC','European Central Bank':'ECB','US Energy Information':'EIA','International Energy Agency':'IEA'};
+$('edition').textContent=all.length+' entries across '+new Set(all.map(d=>d.g)).size+' catalogues. Updated '+dateText(updated)+'.';
+const slugs=['all','start','shelf','new',...groups.map(g=>g.toLowerCase().replace(/[^a-z]+/g,'-'))];
+const descriptions={
+ 'Newly added':'The latest twelve additions, ordered by when they entered the library. These dates can differ from publication dates.',
+ 'Start here':''+all.filter(d=>d.star).length+' selections for comparing views on economic growth, risk, private markets and technology. The full catalogues include additional reports from each investment team.',
+ 'My shelf':'Your bookmarks stay in this browser when local storage is available. Export this selection to keep a copy.',
+ 'Hedge funds':'Man Group and Capital Fund Management offer their own 2027 views. This catalogue also includes forecasts about hedge fund strategies and investor demand. Citadel Securities’ notes are under Research & ratings.',
+ 'Private markets':'Private equity, credit, infrastructure and deal activity. Blackstone’s entry is an interview with Jon Gray. Brookfield and Oaktree share a single annual report.',
+ 'Venture & technology':'Compare venture investors’ predictions with data on financing, exits, enterprise technology and digital assets.',
+ 'ETF issuers':'These outlooks come from firms behind major ETFs, including iShares, SPDR and Vanguard. Their reports cover the wider markets.',
+ 'Public forecasts':'Check the publication date on each release. Growth forecasts can use different country weights, and annual averages differ from fourth-quarter growth.',
+ 'Research & ratings':'This catalogue includes investment consultants, independent researchers and ratings agencies. Citadel Securities publishes the two market notes listed here.',
+ 'Commodities & property':'Industry forecasts and investor surveys cover energy, gold, other commodities and real estate.'
+};
+let selected=Math.max(0,slugs.indexOf(query.get('catalogue'))),live=all,saved=new Set();
+let lastOrder=null;
+const key='research-library-'+year+'/shelf';
+try {saved=new Set(JSON.parse(localStorage.getItem(key)||'[]').filter(i=>all.some(d=>d.url===i)))}catch(e){$('storage').hidden=false}
+for(const t of [...new Set(all.flatMap(d=>d.topics.split(', ')))].sort())$('topic').add(new Option(t,t));
+const normalize=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[.‘’']/g,'').replace(/[^a-z0-9&]+/g,' ').trim();
+const index=all.map(d=>normalize([d.p,d.desc,d.t,d.g,d.y,d.topics,d.format,...Object.entries(aliases).filter(([a])=>d.p.includes(a)).map(pair=>pair[1]),d.topics.includes('Venture')?'VC startups':'',d.g==='Private markets'?'PE private equity':'',d.g==='Hedge funds'?'HF':'',d.g==='Banks & wealth'?'investment banking':''].join(' ')));
+const within=(d,k)=>k===0||k===1&&d.star||k===2&&saved.has(d.url)||k===3&&latest.includes(d)||d.g===nav[k];
+const navs=nav.map((label,k)=>{
+ const el=document.createElement('button'); el.className='navline';
+ const caption=document.createElement('span');
+ if(k<4)caption.innerHTML='<svg><use href="#s-'+['book','list','mark','clock'][k]+'"/></svg>';
+ caption.append(document.createTextNode(label));el.append(caption,document.createElement('small'));
+ $(k<4?'scopes':'collections').append(el);
+ el.onclick=()=>choose(k);$('mobileCat').add(new Option(label,String(k)));return el
+});
+function setSave(i){
+ const el=cards[i].querySelector('.save'),has=saved.has(all[i].url);
+ el.setAttribute('aria-pressed',String(has)); el.title=has?'Remove from my shelf':'Save to my shelf';
+ el.setAttribute('aria-label',el.title+' — '+all[i].p+', '+all[i].t);
+}
+cards.forEach((card,i)=>{
+ setSave(i);card.querySelector('.save').addEventListener('click',()=>{
+ const link=all[i].url;if(saved.has(link))saved.delete(link);else saved.add(link);
+ try{localStorage.setItem(key,JSON.stringify([...saved]))}catch{$('storage').hidden=false}
+ setSave(i);render()
+ })});
+function choose(k){
+ selected=k;$('mobileCat').value=String(k);reset();window.scrollTo(0,0)
+}
+function reset(){
+ $('q').value='';$('pdf').checked=false;$('topic').value='';$('kind').value='';render()
+}
+function updateAddress(){
+ const params=new URLSearchParams({year});
+ if(selected!==0)params.set('catalogue',slugs[selected]);
+ for(const id of ['q','topic','kind'])if($(id).value)params.set(id,$(id).value);
+ if($('pdf').checked)params.set('pdf','1');
+ const target='?'+params;
+ if(location.search!==target)history.replaceState(null,'',target);
+ $('share').hidden=selected===2;
+ $('notice').hidden=true;
+}
+function render(){
+ updateAddress();
+ const newest=selected===3;
+ if(newest!==lastOrder){
+  const first=newest?latest:[];
+  $('catalogue').replaceChildren(...[...new Set([...first,...all])].map(d=>byEntry.get(d)));
+  for(const card of cards)card.querySelector('.dateAdded').hidden=!newest;
+  lastOrder=newest;
+ }
+ const term=normalize($('q').value),tokens=term.split(' ').filter(t=>t&&t!==year),type=$('kind').value,topic=$('topic').value,pdf=$('pdf').checked;
+ const matches=all.map((d,i)=>(!topic||d.topics.split(', ').includes(topic))&&(!type||d.y===type)&&(!pdf||d.format==='PDF')&&tokens.every(t=>t.length<=3?(' '+index[i]+' ').includes(' '+t+' '):index[i].includes(t)));
+ const filtering=Boolean(term||type||topic||pdf);live=[];
+ all.forEach((d,i)=>{const shown=matches[i]&&within(d,selected);cards[i].hidden=!shown;if(shown)live.push(d)});
+ if(newest)live=latest.filter(d=>live.includes(d));
+ navs.forEach((el,k)=>{el.setAttribute('aria-pressed',String(k===selected));const n=all.filter(d=>within(d,k)).length;el.lastChild.textContent=String(n);$('mobileCat').options[k].text=nav[k]+' ('+n+')'});
+ $('title').textContent=nav[selected];$('count').textContent=live.length+(live.length===1?' entry':' entries');
+ $('context').textContent=descriptions[nav[selected]]||'';$('context').hidden=!$('context').textContent||filtering||!live.length;
+ $('reset').hidden=!filtering;$('export').disabled=!live.length;
+ $('empty').hidden=!!live.length;
+ const noShelf=selected===2&&!saved.size;
+ $('empty').querySelector('h2').textContent=noShelf?'Your shelf is empty':'No matches';
+ $('empty').querySelector('p').textContent=noShelf?'Use a bookmark beside any title to save it here.':'Try a different search or clear the filters.';
+}
+function refresh(){render();const t=document.querySelector('.toolbar');if(t.getBoundingClientRect().top<=0)t.scrollIntoView()}
+$('mobileCat').onchange=e=>choose(Number(e.target.value));
+$('q').oninput=refresh;['pdf','kind','topic'].forEach(id=>$(id).onchange=refresh);
+$('reset').onclick=()=>{reset();window.scrollTo(0,0)};$('clear').onclick=()=>choose(0);$('back').onclick=()=>window.scrollTo(0,0);
+function toggleNotes(){
+ const show=$('guide').hidden;$('guide').hidden=!show;
+ for(const id of ['notes','mobileHelp']){$(id).setAttribute('aria-expanded',String(show));$(id).setAttribute('aria-controls','guide')}
+ $('notes').lastElementChild.textContent=show?'−':'+'; window.scrollTo(0,0)
+}
+$('notes').onclick=toggleNotes;$('mobileHelp').onclick=toggleNotes;
+$('export').onclick=()=>{
+ const grid=[['Publisher','Title','Category','Type','Topics','What it covers','Source','URL','Additional link','Additional URL','Shortlist','Bookmarked'],...live.map(d=>[d.p,d.t,d.g,d.y,d.topics,d.desc,d.primary,d.url,d.more,d.other,d.star?'Yes':'No',saved.has(d.url)?'Yes':'No'])];
+ const file=grid.map(row=>row.map(v=>'"'+v.replace(/"/g,'""')+'"').join(',')).join('\r\n');
+ const url=URL.createObjectURL(new Blob(['\ufeff',file],{type:'text/csv;charset=utf-8;'}));
+ const a=document.createElement('a');a.href=url;a.download='Outlooks-'+year+'-'+nav[selected].replace(/[^a-z0-9]+/gi,'-')+'.csv';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000)
+};
+$('share').onclick=async()=>{
+ const url=location.href;
+ const box=$('notice');
+ try{
+  await navigator.clipboard.writeText(url);
+  box.textContent='Link copied. Anyone with the link can open this selection.';
+ }catch{
+  const field=document.createElement('input');
+  field.value=url;
+  field.readOnly=true;
+  field.setAttribute('aria-label','Link to this selection');
+  box.replaceChildren('Copy this link to share your selection.',field);
+ }
+ box.hidden=false;
+ box.querySelector('input')?.select();
+};
+$('mobileCat').value=String(selected);
+for(const id of ['q','topic','kind']){
+ $(id).value=query.get(id)||'';
+ if(!$(id).value)$(id).value='';
+}
+$('pdf').checked=query.get('pdf')==='1';
+render();
+}
+loadEdition().catch(error=>{
+ console.error(error);
+ $('edition').textContent='The catalogue could not load. Reload the page or download the Excel directory.';
+ $('sheet').href='downloads/Outlooks-'+year+'.xlsx';
+ $('sheet').hidden=false;
+ $('export').disabled=true;
+ $('share').hidden=true;
+});
+
