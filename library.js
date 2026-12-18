@@ -10,6 +10,14 @@ $('heading').textContent=year+' investment outlooks';
 document.querySelectorAll('.books em').forEach((el,i)=>el.textContent=year[i]);
 const dateText=(value,month='long')=>new Date(value+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month,year:'numeric',timeZone:'UTC'});
 
+function postedDate(iso){
+ if(!iso||!/^\d{4}-\d{2}(-\d{2})?$/.test(iso))return '<span class="posted undated">Date unverified</span>';
+ const date=new Date(iso.length===7?iso+'-01T00:00:00Z':iso+'T00:00:00Z');
+ if(!Number.isFinite(date.valueOf())||!date.toISOString().startsWith(iso))return '<span class="posted undated">Date unverified</span>';
+ const label=date.toLocaleDateString('en-GB',{day:iso.length===10?'numeric':undefined,month:'short',year:'numeric',timeZone:'UTC'});
+ return '<span class="posted">Posted <time datetime="'+iso+'">'+label+'</time></span>';
+}
+
 async function loadEdition(){
  const response=await fetch('data/'+year+'.json');
  if(!response.ok)throw Error('Missing edition');
@@ -22,7 +30,7 @@ async function loadEdition(){
   p:item.publisher, t:item.title, g:item.catalogue, y:item.type, topics:item.topics.join(', '),
   desc:item.summary, format:item.format, url:item.url, primary:item.label,
   other:item.additional?.url||'', more:item.additional?.label||'',
-  star:item.shortlist, added:item.added, sequence:item.sequence||i+1
+  published:item.published, star:item.shortlist, added:item.added, sequence:item.sequence||i+1
  }));
  const latest=[...all].sort((a,b)=>b.added.localeCompare(a.added)||b.sequence-a.sequence).slice(0,12);
  const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -33,7 +41,7 @@ $('catalogue').innerHTML=all.map(d=>{
  const msg=d.primary==='Indexed'?'Indexed link. The search result was available but the page could not be reopened.':(d.primary==='Preview'?'Public preview. Full access may require registration or a subscription.':d.primary);
  const main=a(d.url,esc(d.primary)+icon('out'),'primary '+(flag?'limited':d.format==='PDF'?'pdf':''),d.primary+' for '+label);
  const more=d.other?a(d.other,esc(d.more),'secondary',d.more+' for '+label):'';
- return '<li><div class="publisher"><span class="pub">'+esc(d.p)+'</span><span class="sub">'+esc(d.y)+'</span><small class="dateAdded" hidden>Added '+dateText(d.added,'short')+'</small></div><div class="copy"><h3>'+a(d.url,esc(d.t),'title',label)+'</h3><p class="summary">'+esc(d.desc)+'</p></div><div class="links" title="'+esc(msg)+'">'+main+more+'</div><button class="save" aria-label="Bookmark" aria-pressed="false">'+icon('mark')+'</button></li>';
+ return '<li><div class="publisher"><span class="pub">'+esc(d.p)+'</span><span class="sub">'+esc(d.y)+'</span>'+postedDate(d.published)+'<small class="dateAdded" hidden>Added to library '+dateText(d.added,'short')+'</small></div><div class="copy"><h3>'+a(d.url,esc(d.t),'title',label)+'</h3><p class="summary">'+esc(d.desc)+'</p></div><div class="links" title="'+esc(msg)+'">'+main+more+'</div><button class="save" aria-label="Bookmark" aria-pressed="false">'+icon('mark')+'</button></li>';
 }).join('\n');
 const cards=Array.from($('catalogue').children);
 const byEntry=new Map(all.map((entry,i)=>[entry,cards[i]]));
@@ -131,7 +139,7 @@ function toggleNotes(){
 }
 $('notes').onclick=toggleNotes;$('mobileHelp').onclick=toggleNotes;
 $('export').onclick=()=>{
- const grid=[['Publisher','Title','Category','Type','Topics','What it covers','Source','URL','Additional link','Additional URL','Shortlist','Bookmarked'],...live.map(d=>[d.p,d.t,d.g,d.y,d.topics,d.desc,d.primary,d.url,d.more,d.other,d.star?'Yes':'No',saved.has(d.url)?'Yes':'No'])];
+ const grid=[['Publisher','Title','Date posted','Category','Type','Topics','What it covers','Source','URL','Additional link','Additional URL','Shortlist','Bookmarked'],...live.map(d=>[d.p,d.t,d.published||'',d.g,d.y,d.topics,d.desc,d.primary,d.url,d.more,d.other,d.star?'Yes':'No',saved.has(d.url)?'Yes':'No'])];
  const file=grid.map(row=>row.map(v=>'"'+v.replace(/"/g,'""')+'"').join(',')).join('\r\n');
  const url=URL.createObjectURL(new Blob(['\ufeff',file],{type:'text/csv;charset=utf-8;'}));
  const a=document.createElement('a');a.href=url;a.download='Outlooks-'+year+'-'+nav[selected].replace(/[^a-z0-9]+/gi,'-')+'.csv';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000)
