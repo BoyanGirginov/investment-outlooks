@@ -1,11 +1,19 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(() => {
+ let mode;
+ try {mode=localStorage.getItem('investment-outlooks/theme')} catch {}
+ if(mode!=='light'&&mode!=='dark') mode=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+ document.documentElement.dataset.theme=mode;
+})();
+</script>
 <title>Investment outlooks | Research library</title>
 <meta name="description" content="Compare investment outlooks from banks, hedge funds, asset managers and economic institutions. Search by theme, build a reading list and download the catalogue.">
 <meta name="theme-color" content="#102e43">
 <meta property="og:title" content="Investment outlooks | Research library">
 <meta property="og:description" content="One searchable catalogue for annual market forecasts, private markets research and economic projections.">
-<link rel="stylesheet" href="library.css"></head>
+<link rel="stylesheet" href="library.css?v=reading-1"></head>
 <body><svg class="iconset" xmlns="http://www.w3.org/2000/svg"><defs>
 <symbol id="s-book" viewBox="0 0 24 24"><path d="M4 4v16M8 4v16M2 7h8M2 17h8M14 4l4-1 4 16-4 1zM15 8l4-1"/></symbol>
 <symbol id="s-mark" viewBox="0 0 24 24"><path d="M5 4c0-1 .6-1.6 1.5-1.6h11c.9 0 1.5.6 1.5 1.6v17.4L12 17l-7 4.4Z"/></symbol>
@@ -30,21 +38,46 @@
 <select id="mobileCat" aria-label="Catalogue"></select>
 <select id="topic" aria-label="Topic"><option value="">All topics</option></select>
 <select id="kind" aria-label="Publication type"><option value="">All types</option><option>Outlook</option><option>Thematic</option><option>Brief</option><option>Projection</option><option>Related</option></select>
-<label class="pdfOnly"><input type="checkbox" id="pdf">PDF only</label></div>
+<select id="period" aria-label="Filter by date posted" title="Filter by date posted">
+ <option value="">All dates</option>
+ <option value="custom">Date range…</option>
+</select>
+<label class="pdfOnly"><input type="checkbox" id="pdf">PDF only</label>
+<div id="dateRange" role="group" aria-label="Publication date range" hidden>
+ <label>From <input type="date" id="from" aria-label="Posted from" aria-describedby="rangeError"></label>
+ <label>To <input type="date" id="to" aria-label="Posted through" aria-describedby="rangeError"></label>
+ <button type="button" class="plain" id="clearDates">Clear dates</button>
+ <span id="rangeError" role="alert" hidden>Choose an end date on or after the start date.</span>
+</div></div>
 <button class="plain" id="mobileHelp">Coverage notes</button>
 <section id="guide" class="info" hidden><p><strong>What’s included</strong> &nbsp; The library groups publications by subject or investment team. A single firm may appear in several catalogues. Start here collects suggested readings across disciplines.</p>
-<p><strong>Publication dates</strong> &nbsp; Posted shows the publisher’s date for the report, article or release. A month alone means the exact day could not be confirmed. For collections, the date refers to the series. Added records when the entry joined this library. “Date unverified” means a reliable publication date was unavailable.</p>
+<p><strong>Publication dates</strong> &nbsp; Posted shows the publisher’s date for the report, article or release. A month alone means the exact day could not be confirmed. For collections, the date refers to the series. Added records when the entry joined this library. “Date unverified” means a reliable publication date was unavailable. Use All dates to pick a month or enter a date range. A range includes a month-only report when it covers the entire month. When sorting by date, month-only reports follow the dated reports in that month. Unverified dates always come last.</p>
 <p><strong>Publication types</strong> &nbsp; Outlook covers a broad annual view or series. Thematic focuses on one market or industry. Brief covers a summary or conversation. Projection includes annual figures from a periodic release. Related identifies narrower notes and interviews outside the annual series.</p>
 <p><strong>Access</strong> &nbsp; PDF links open documents directly. A preview may require registration or a subscription for the full text. Indexed means the publisher’s search excerpt was available, but the page could not be reopened during compilation. Some sites ask for a region or investor type. Links to rolling outlook pages may change.</p>
 <p><strong>Scope</strong> &nbsp; The 2027 catalogue includes an interview with Blackstone’s Jon Gray. Standalone public annual outlooks from Blackstone and Citadel could not be verified. See <a href="https://www.blackstone.com/insights/" target="_blank" rel="noopener noreferrer">Blackstone’s research</a> and <a href="https://www.citadel.com/news/in-the-media/" target="_blank" rel="noopener noreferrer">Citadel’s media page</a>. Citadel Securities is a separate market maker. The hedge fund catalogue also includes research about the industry.</p>
 <p><strong>My shelf</strong> &nbsp; Bookmarks stay in this browser when local storage is available. Export the current results to keep a separate copy.</p></section>
 <div id="storage" hidden>Browser storage is unavailable. Use Export to keep your selections before closing this page.</div>
-<div class="results"><h2 id="title">All publications</h2><div class="actions"><span id="count" aria-live="polite"></span><button id="reset" hidden>Reset filters</button><button id="share">Copy link</button><button id="export"><svg><use href="#s-down"/></svg> Export CSV</button></div></div>
+<div class="results"><div class="resultHeading"><h2 id="title">All publications</h2>
+<label class="sortField">
+ <svg id="sortIcon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h11M3 10h8M3 15h5M17 5v14m-4-4 4 4 4-4"/></svg>
+ <select id="sort" aria-label="Sort by date posted" title="Sort by date posted">
+  <option value="">Sort by date</option>
+  <option value="newest">Newest first</option>
+  <option value="oldest">Oldest first</option>
+ </select>
+</label></div><div class="actions"><span id="count" aria-live="polite"></span><button id="reset" hidden>Reset filters</button><button id="share">Copy link</button><button id="export"><svg><use href="#s-down"/></svg> Export CSV</button></div></div>
 <div id="notice" role="status" hidden></div><div id="context" class="info" hidden></div>
 <noscript>Enable JavaScript to search, or <a href="downloads/Outlooks-2027.xlsx">download the Excel directory</a>.</noscript>
 <ul id="catalogue"></ul>
 <div id="empty" hidden><h2>No matches</h2><p></p><button class="plain" id="clear">Show all publications</button></div>
 <footer><span>Publication links open on the original sites. Some editions require registration.</span><button class="plain" id="back">Back to top</button></footer>
 </main></div>
-<script src="library.js"></script>
+<div class="readingBar">
+ <div role="radiogroup" aria-label="Reading theme" class="themeChoice">
+  <label><input type="radio" name="theme" value="light" id="lightTheme"><span><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>Light</span></label>
+  <label><input type="radio" name="theme" value="dark" id="darkTheme"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 14.5A9 9 0 0 1 9.5 3.5a9 9 0 1 0 11 11Z"/></svg>Dark</span></label>
+ </div>
+ <button type="button" class="plain" id="readingTop">Back to top<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></button>
+</div>
+<script src="library.js?v=reading-1"></script>
 </body></html>
