@@ -1,5 +1,22 @@
 'use strict';
 const $=id=>document.getElementById(id);
+function setTheme(mode){
+ document.documentElement.dataset.theme=mode;
+ $(mode+'Theme').checked=true;
+}
+setTheme(document.documentElement.dataset.theme||'light');
+for(const radio of document.querySelectorAll('input[name="theme"]')){
+ radio.addEventListener('change',()=>{
+  setTheme(radio.value);
+  try{localStorage.setItem('investment-outlooks/theme',radio.value)}catch{}
+ });
+}
+window.addEventListener('storage',event=>{
+ if(event.key==='investment-outlooks/theme'&&['light','dark'].includes(event.newValue))setTheme(event.newValue);
+});
+$('readingTop').onclick=()=>window.scrollTo(0,0);
+
+
 const query=new URLSearchParams(location.search);
 const years=Array.from($('year').options, option=>option.value);
 const year=years.includes(query.get('year'))?query.get('year'):years[0];
@@ -51,7 +68,7 @@ const aliases={'Goldman Sachs':'GS Goldman Sachs GSAM','Morgan Stanley':'MS MSIM
 $('edition').textContent=all.length+' entries across '+new Set(all.map(d=>d.g)).size+' catalogues. Updated '+dateText(updated)+'.';
 const slugs=['all','start','shelf','new',...groups.map(g=>g.toLowerCase().replace(/[^a-z]+/g,'-'))];
 const descriptions={
- 'Newly added':'The latest twelve additions, ordered by when they entered the library. These dates can differ from publication dates.',
+ 'Newly added':'The twelve most recent additions to the library. These dates can differ from publication dates.',
  'Start here':''+all.filter(d=>d.star).length+' selections for comparing views on economic growth, risk, private markets and technology. The full catalogues include additional reports from each investment team.',
  'My shelf':'Your bookmarks stay in this browser when local storage is available. Export this selection to keep a copy.',
  'Hedge funds':'Man Group and Capital Fund Management offer their own 2027 views. This catalogue also includes forecasts about hedge fund strategies and investor demand. Citadel Securities’ notes are under Research & ratings.',
@@ -89,16 +106,78 @@ cards.forEach((card,i)=>{
  try{localStorage.setItem(key,JSON.stringify([...saved]))}catch{$('storage').hidden=false}
  setSave(i);render()
  })});
-function choose(k){
- selected=k;$('mobileCat').value=String(k);reset();window.scrollTo(0,0)
+// The same ordered list drives both the displayed catalogue and the CSV.
+const period=$('period'),sort=$('sort'),fromDate=$('from'),toDate=$('to');
+const monthKeys=new Set(all.filter(d=>d.published).map(d=>d.published.slice(0,7)));
+for(const month of [...monthKeys].sort().reverse()){
+ const label=new Date(month+'-01T00:00:00Z').toLocaleDateString('en-GB',{month:'short',year:'numeric',timeZone:'UTC'});
+ period.add(new Option(label,month));
 }
-function reset(){
+if(all.some(d=>!d.published))period.add(new Option('Unverified','unknown'));
+function byPosted(a,b){
+ const x=a.published,y=b.published;
+ if(!x||!y)return Number(!x)-Number(!y);
+ const direction=sort.value==='oldest'?1:-1;
+ const month=x.slice(0,7).localeCompare(y.slice(0,7));
+ if(month)return month*direction;
+ // Never turn a month-only entry into a fictitious first or last day.
+ if(x.length!==y.length)return y.length-x.length;
+ return x.localeCompare(y)*direction;
+}
+function dateFilter(){
+ const custom=period.value==='custom';
+ const from=custom?fromDate.value:'',to=custom?toDate.value:'';
+ const invalid=Boolean(from&&to&&from>to);
+ $('dateRange').hidden=!custom;
+ $('rangeError').hidden=!invalid;
+ toDate.setAttribute('aria-invalid',String(invalid));
+ sort.parentElement.classList.toggle('is-sorted',!!sort.value);
+ sort.options[0].text=sort.value?'Default order':'Sort by date';
+ $('sortIcon').style.transform=sort.value==='oldest'?'scaleY(-1)':'';
+ return date=>{
+  if(invalid)return false;
+  if(!period.value||custom&&!from&&!to)return true;
+  if(period.value==='unknown')return !date;
+  if(!date)return false;
+  if(!custom)return date.startsWith(period.value);
+  let start=date,end=date;
+  if(date.length===7){
+   const [y,m]=date.split('-').map(Number);
+   start=date+'-01';
+   end=new Date(Date.UTC(y,m,0)).toISOString().slice(0,10);
+  }
+  return (!from||start>=from)&&(!to||end<=to);
+ };
+}
+function clearPeriod(){
+ period.value='';
+ fromDate.value=toDate.value='';
+}
+period.onchange=()=>{
+ if(period.value!=='custom')fromDate.value=toDate.value='';
+ refresh();
+};
+$('clearDates').onclick=()=>{clearPeriod();refresh();period.focus({preventScroll:true})};
+sort.onchange=refresh;
+fromDate.onchange=toDate.onchange=refresh;
+let displayOrder=all;
+
+
+function choose(k){
+ selected=k;$('mobileCat').value=String(k);reset(true);window.scrollTo(0,0)
+}
+function reset(keepSort=false){
+ clearPeriod();if(!keepSort)sort.value='';
  $('q').value='';$('pdf').checked=false;$('topic').value='';$('kind').value='';render()
 }
 function updateAddress(){
  const params=new URLSearchParams({year});
  if(selected!==0)params.set('catalogue',slugs[selected]);
- for(const id of ['q','topic','kind'])if($(id).value)params.set(id,$(id).value);
+ for(const id of ['q','topic','kind','period','sort'])if($(id).value)params.set(id,$(id).value);
+ if(period.value==='custom'){
+  if(fromDate.value)params.set('from',fromDate.value);
+  if(toDate.value)params.set('to',toDate.value);
+ }
  if($('pdf').checked)params.set('pdf','1');
  const target='?'+params;
  if(location.search!==target)history.replaceState(null,'',target);
@@ -107,31 +186,36 @@ function updateAddress(){
 }
 function render(){
  updateAddress();
- const newest=selected===3;
- if(newest!==lastOrder){
-  const first=newest?latest:[];
-  $('catalogue').replaceChildren(...[...new Set([...first,...all])].map(d=>byEntry.get(d)));
-  for(const card of cards)card.querySelector('.dateAdded').hidden=!newest;
-  lastOrder=newest;
+ const matchesDate=dateFilter();
+ const recent=selected===3;
+ const orderKey=sort.value+'|'+recent;
+ if(orderKey!==lastOrder){
+  displayOrder=recent?[...new Set([...latest,...all])]:[...all];
+  if(sort.value)displayOrder.sort(byPosted);
+  $('catalogue').replaceChildren(...displayOrder.map(d=>byEntry.get(d)));
+  for(const card of cards)card.querySelector('.dateAdded').hidden=!recent;
+  lastOrder=orderKey;
  }
  const term=normalize($('q').value),tokens=term.split(' ').filter(t=>t&&t!==year),type=$('kind').value,topic=$('topic').value,pdf=$('pdf').checked;
- const matches=all.map((d,i)=>(!topic||d.topics.split(', ').includes(topic))&&(!type||d.y===type)&&(!pdf||d.format==='PDF')&&tokens.every(t=>t.length<=3?(' '+index[i]+' ').includes(' '+t+' '):index[i].includes(t)));
- const filtering=Boolean(term||type||topic||pdf);live=[];
- all.forEach((d,i)=>{const shown=matches[i]&&within(d,selected);cards[i].hidden=!shown;if(shown)live.push(d)});
- if(newest)live=latest.filter(d=>live.includes(d));
+ const matches=all.map((d,i)=>matchesDate(d.published)&&(!topic||d.topics.split(', ').includes(topic))&&(!type||d.y===type)&&(!pdf||d.format==='PDF')&&tokens.every(t=>t.length<=3?(' '+index[i]+' ').includes(' '+t+' '):index[i].includes(t)));
+ const filtering=Boolean(term||type||topic||pdf||period.value||sort.value);
+ all.forEach((d,i)=>{const shown=matches[i]&&within(d,selected);cards[i].hidden=!shown});
+
+ live=displayOrder.filter(d=>!byEntry.get(d).hidden);
  navs.forEach((el,k)=>{el.setAttribute('aria-pressed',String(k===selected));const n=all.filter(d=>within(d,k)).length;el.lastChild.textContent=String(n);$('mobileCat').options[k].text=nav[k]+' ('+n+')'});
  $('title').textContent=nav[selected];$('count').textContent=live.length+(live.length===1?' entry':' entries');
  $('context').textContent=descriptions[nav[selected]]||'';$('context').hidden=!$('context').textContent||filtering||!live.length;
  $('reset').hidden=!filtering;$('export').disabled=!live.length;
  $('empty').hidden=!!live.length;
  const noShelf=selected===2&&!saved.size;
- $('empty').querySelector('h2').textContent=noShelf?'Your shelf is empty':'No matches';
- $('empty').querySelector('p').textContent=noShelf?'Use a bookmark beside any title to save it here.':'Try a different search or clear the filters.';
+ const invalidRange=!$('rangeError').hidden;
+ $('empty').querySelector('h2').textContent=invalidRange?'Check your dates':noShelf?'Your shelf is empty':'No matches';
+ $('empty').querySelector('p').textContent=invalidRange?'The end date must be on or after the start date.':noShelf?'Use a bookmark beside any title to save it here.':'Try a different search or clear the filters.';
 }
-function refresh(){render();const t=document.querySelector('.toolbar');if(t.getBoundingClientRect().top<=0)t.scrollIntoView()}
+function refresh(){render();const t=document.querySelector('.toolbar');if(t.getBoundingClientRect().top<=0)t.scrollIntoView({block:'start'})}
 $('mobileCat').onchange=e=>choose(Number(e.target.value));
 $('q').oninput=refresh;['pdf','kind','topic'].forEach(id=>$(id).onchange=refresh);
-$('reset').onclick=()=>{reset();window.scrollTo(0,0)};$('clear').onclick=()=>choose(0);$('back').onclick=()=>window.scrollTo(0,0);
+$('reset').onclick=()=>{reset();window.scrollTo(0,0)};$('clear').onclick=()=>{sort.value='';choose(0)};$('back').onclick=()=>window.scrollTo(0,0);
 function toggleNotes(){
  const show=$('guide').hidden;$('guide').hidden=!show;
  for(const id of ['notes','mobileHelp']){$(id).setAttribute('aria-expanded',String(show));$(id).setAttribute('aria-controls','guide')}
@@ -161,9 +245,13 @@ $('share').onclick=async()=>{
  box.querySelector('input')?.select();
 };
 $('mobileCat').value=String(selected);
-for(const id of ['q','topic','kind']){
+for(const id of ['q','topic','kind','period','sort']){
  $(id).value=query.get(id)||'';
  if(!$(id).value)$(id).value='';
+}
+if(period.value==='custom'){
+ fromDate.value=query.get('from')||'';
+ toDate.value=query.get('to')||'';
 }
 $('pdf').checked=query.get('pdf')==='1';
 render();
