@@ -77,3 +77,8 @@ li:first-child{border-top:0}
 @media(max-width:720px){.topline div{gap:15px}.topline .source{display:none}.topline{font-size:13px}.topline label{gap:6px}#year{padding:0 5px}.actions{column-gap:13px;row-gap:7px}.actions button,#mobileHelp{padding:5px 0}}
 @media(max-width:365px){.topline label{font-size:0;gap:0}.topline div{gap:9px}.topline svg{width:13px}}
 @media print{.topline,#notice{display:none}}
+.posted{display:block;color:var(--muted);font-size:13px;line-height:1.45;margin-top:3px;font-variant-numeric:tabular-nums}
+.posted time{white-space:nowrap;color:#20655f;font-weight:600}
+.posted.undated{font-style:italic}
+@media(max-width:720px){.posted{margin-top:4px}}
+@media print{.posted{font-size:9pt}}
