@@ -1,6 +1,6 @@
 {
   "year": 2027,
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "workbook": "downloads/Outlooks-2027.xlsx",
   "entries": [
     {
@@ -22,7 +22,8 @@
       },
       "shortlist": true,
       "added": "2026-12-16",
-      "sequence": 2
+      "sequence": 2,
+      "published": "2026-11-16"
     },
     {
       "publisher": "Morgan Stanley Research",
@@ -43,7 +44,8 @@
       },
       "shortlist": true,
       "added": "2026-12-16",
-      "sequence": 4
+      "sequence": 4,
+      "published": "2026-11-18"
     },
     {
       "publisher": "J.P. Morgan Global Research",
@@ -65,7 +67,8 @@
       },
       "shortlist": true,
       "added": "2026-12-16",
-      "sequence": 3
+      "sequence": 3,
+      "published": "2026-12-07"
     },
     {
       "publisher": "Citi Markets",
@@ -83,7 +86,8 @@
       "label": "Web",
       "shortlist": true,
       "added": "2026-12-16",
-      "sequence": 1
+      "sequence": 1,
+      "published": "2026-12-15"
     },
     {
       "publisher": "Man Group",
@@ -101,7 +105,8 @@
       "label": "Web",
       "shortlist": true,
       "added": "2026-12-16",
-      "sequence": 33
+      "sequence": 33,
+      "published": "2026-12-03"
     },
     {
       "publisher": "Capital Fund Management (CFM)",
@@ -119,7 +124,8 @@
       "label": "Web",
       "shortlist": true,
       "added": "2026-12-16",
-      "sequence": 32
+      "sequence": 32,
+      "published": "2026-11-30"
     },
     {
       "publisher": "KKR",
@@ -141,7 +147,8 @@
       },
       "shortlist": true,
       "added": "2026-12-16",
-      "sequence": 45
+      "sequence": 45,
+      "published": "2026-12-10"
     },
     {
       "publisher": "Apollo",
@@ -163,7 +170,8 @@
       },
       "shortlist": true,
       "added": "2026-12-16",
-      "sequence": 42
+      "sequence": 42,
+      "published": "2026-12-07"
     },
     {
       "publisher": "Brookfield & Oaktree",
@@ -185,7 +193,8 @@
       },
       "shortlist": true,
       "added": "2026-12-16",
-      "sequence": 44
+      "sequence": 44,
+      "published": "2026-12-16"
     },
     {
       "publisher": "Blackstone",
@@ -207,7 +216,8 @@
       },
       "shortlist": true,
       "added": "2026-12-16",
-      "sequence": 43
+      "sequence": 43,
+      "published": "2026-12-09"
     },
     {
       "publisher": "Andreessen Horowitz (a16z)",
@@ -229,7 +239,8 @@
       },
       "shortlist": true,
       "added": "2026-12-16",
-      "sequence": 63
+      "sequence": 63,
+      "published": "2026-12-16"
     },
     {
       "publisher": "PitchBook",
@@ -251,7 +262,8 @@
       },
       "shortlist": true,
       "added": "2026-12-16",
-      "sequence": 64
+      "sequence": 64,
+      "published": "2026-11-30"
     },
     {
       "publisher": "BlackRock Investment Institute",
@@ -273,7 +285,8 @@
       },
       "shortlist": true,
       "added": "2026-12-16",
-      "sequence": 71
+      "sequence": 71,
+      "published": "2026-12-01"
     },
     {
       "publisher": "Vanguard",
@@ -295,7 +308,8 @@
       },
       "shortlist": true,
       "added": "2026-12-16",
-      "sequence": 72
+      "sequence": 72,
+      "published": "2026-12-15"
     },
     {
       "publisher": "Goldman Sachs Asset Management",
@@ -317,7 +331,8 @@
       },
       "shortlist": true,
       "added": "2026-12-16",
-      "sequence": 80
+      "sequence": 80,
+      "published": "2026-12-02"
     },
     {
       "publisher": "PIMCO",
@@ -335,7 +350,8 @@
       "label": "Web",
       "shortlist": true,
       "added": "2026-12-16",
-      "sequence": 81
+      "sequence": 81,
+      "published": "2026-11-17"
     },
     {
       "publisher": "Cambridge Associates",
@@ -357,7 +373,8 @@
       },
       "shortlist": true,
       "added": "2026-12-16",
-      "sequence": 106
+      "sequence": 106,
+      "published": "2026-12-07"
     },
     {
       "publisher": "S&P Global Ratings",
@@ -374,7 +391,8 @@
       "label": "Web",
       "shortlist": true,
       "added": "2026-12-16",
-      "sequence": 107
+      "sequence": 107,
+      "published": "2026-12-01"
     },
     {
       "publisher": "Federal Reserve",
@@ -396,7 +414,8 @@
       },
       "shortlist": true,
       "added": "2026-12-16",
-      "sequence": 120
+      "sequence": 120,
+      "published": "2026-12-09"
     },
     {
       "publisher": "OECD",
@@ -417,7 +436,8 @@
       },
       "shortlist": true,
       "added": "2026-12-16",
-      "sequence": 121
+      "sequence": 121,
+      "published": "2026-12-04"
     },
     {
       "publisher": "Bank of America Global Research",
@@ -434,7 +454,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 5
+      "sequence": 5,
+      "published": "2026-12-01"
     },
     {
       "publisher": "Bank of America Private Bank",
@@ -451,7 +472,8 @@
       "label": "Webcast",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 6
+      "sequence": 6,
+      "published": "2026-11-30"
     },
     {
       "publisher": "Barclays Private Bank",
@@ -468,7 +490,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 7
+      "sequence": 7,
+      "published": "2026-11-16"
     },
     {
       "publisher": "BNP Paribas Global Markets",
@@ -485,7 +508,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 8
+      "sequence": 8,
+      "published": "2026-12-11"
     },
     {
       "publisher": "BNY Wealth",
@@ -503,7 +527,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 9
+      "sequence": 9,
+      "published": "2026-12-14"
     },
     {
       "publisher": "Citi Markets",
@@ -520,7 +545,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 10
+      "sequence": 10,
+      "published": "2026-12-08"
     },
     {
       "publisher": "DBS",
@@ -538,7 +564,8 @@
       "label": "PDF",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 11
+      "sequence": 11,
+      "published": "2026-12-01"
     },
     {
       "publisher": "Deutsche Bank Research",
@@ -555,7 +582,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 12
+      "sequence": 12,
+      "published": "2026-11-30"
     },
     {
       "publisher": "Deutsche Bank Wealth Management",
@@ -572,7 +600,8 @@
       "label": "PDF",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 13
+      "sequence": 13,
+      "published": "2026-12-04"
     },
     {
       "publisher": "Goldman Sachs Investment Banking",
@@ -593,7 +622,8 @@
       },
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 14
+      "sequence": 14,
+      "published": "2026-12-08"
     },
     {
       "publisher": "Goldman Sachs Research",
@@ -614,7 +644,8 @@
       },
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 15
+      "sequence": 15,
+      "published": "2026-11-13"
     },
     {
       "publisher": "Goldman Sachs Research",
@@ -631,7 +662,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 16
+      "sequence": 16,
+      "published": "2026-12-09"
     },
     {
       "publisher": "Goldman Sachs Research",
@@ -648,7 +680,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 17
+      "sequence": 17,
+      "published": "2026-11-16"
     },
     {
       "publisher": "HSBC Private Bank",
@@ -669,7 +702,8 @@
       },
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 18
+      "sequence": 18,
+      "published": "2026-11-12"
     },
     {
       "publisher": "ING Research",
@@ -691,7 +725,8 @@
       },
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 19
+      "sequence": 19,
+      "published": "2026-11-10"
     },
     {
       "publisher": "J.P. Morgan Wealth Management",
@@ -713,7 +748,8 @@
       },
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 20
+      "sequence": 20,
+      "published": "2026-11-16"
     },
     {
       "publisher": "Lombard Odier",
@@ -730,7 +766,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 21
+      "sequence": 21,
+      "published": "2026-11-26"
     },
     {
       "publisher": "Morgan Stanley Research",
@@ -747,7 +784,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 22
+      "sequence": 22,
+      "published": "2026-11-18"
     },
     {
       "publisher": "Nomura",
@@ -765,7 +803,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 23
+      "sequence": 23,
+      "published": "2026-12-15"
     },
     {
       "publisher": "RBC Brewin Dolphin",
@@ -782,7 +821,8 @@
       "label": "PDF",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 24
+      "sequence": 24,
+      "published": "2026-12-09"
     },
     {
       "publisher": "RBC Wealth Management",
@@ -799,7 +839,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 25
+      "sequence": 25,
+      "published": "2026-12-08"
     },
     {
       "publisher": "RBC Wealth Management",
@@ -816,7 +857,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 26
+      "sequence": 26,
+      "published": "2026-12-08"
     },
     {
       "publisher": "Santander Research",
@@ -837,7 +879,8 @@
       },
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 27
+      "sequence": 27,
+      "published": "2026-11"
     },
     {
       "publisher": "Société Générale Private Banking",
@@ -854,7 +897,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 28
+      "sequence": 28,
+      "published": "2026-12-10"
     },
     {
       "publisher": "Standard Chartered",
@@ -871,7 +915,8 @@
       "label": "PDF",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 29
+      "sequence": 29,
+      "published": "2026-12-11"
     },
     {
       "publisher": "UBS Global Wealth Management",
@@ -888,7 +933,8 @@
       "label": "PDF",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 30
+      "sequence": 30,
+      "published": "2026-11-18"
     },
     {
       "publisher": "Wells Fargo Investment Institute",
@@ -906,7 +952,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 31
+      "sequence": 31,
+      "published": "2026-12-09"
     },
     {
       "publisher": "BlackRock",
@@ -923,7 +970,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 34
+      "sequence": 34,
+      "published": "2026-10-27"
     },
     {
       "publisher": "Bridgewater Associates",
@@ -941,7 +989,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 35
+      "sequence": 35,
+      "published": "2026-01-07"
     },
     {
       "publisher": "Hedgeweek",
@@ -957,7 +1006,8 @@
       "label": "PDF",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 36
+      "sequence": 36,
+      "published": "2026-12"
     },
     {
       "publisher": "iConnections",
@@ -973,7 +1023,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 37
+      "sequence": 37,
+      "published": "2026-12-09"
     },
     {
       "publisher": "Man Group",
@@ -990,7 +1041,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 38
+      "sequence": 38,
+      "published": "2026-12-10"
     },
     {
       "publisher": "Man Group",
@@ -1008,7 +1060,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 39
+      "sequence": 39,
+      "published": "2026-12-14"
     },
     {
       "publisher": "Marex Prime Services",
@@ -1028,7 +1081,8 @@
       },
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 40
+      "sequence": 40,
+      "published": "2026-11-24"
     },
     {
       "publisher": "Morgan Stanley Investment Management",
@@ -1044,7 +1098,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 41
+      "sequence": 41,
+      "published": "2026-12-09"
     },
     {
       "publisher": "BlackRock",
@@ -1062,7 +1117,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 46
+      "sequence": 46,
+      "published": "2026-11-17"
     },
     {
       "publisher": "Carlyle",
@@ -1079,7 +1135,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 47
+      "sequence": 47,
+      "published": "2026-12"
     },
     {
       "publisher": "EY-Parthenon",
@@ -1100,7 +1157,8 @@
       },
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 48
+      "sequence": 48,
+      "published": "2026-11-16"
     },
     {
       "publisher": "Hamilton Lane",
@@ -1118,7 +1176,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 49
+      "sequence": 49,
+      "published": "2026-12-15"
     },
     {
       "publisher": "Morgan Stanley Investment Management",
@@ -1135,7 +1194,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 50
+      "sequence": 50,
+      "published": "2026-12-09"
     },
     {
       "publisher": "Morgan Stanley Investment Management",
@@ -1152,7 +1212,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 51
+      "sequence": 51,
+      "published": "2026-12-10"
     },
     {
       "publisher": "Morgan Stanley Investment Management",
@@ -1169,7 +1230,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 52
+      "sequence": 52,
+      "published": "2026-12-09"
     },
     {
       "publisher": "Morgan Stanley Investment Management",
@@ -1186,7 +1248,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 53
+      "sequence": 53,
+      "published": "2026-12-09"
     },
     {
       "publisher": "Partners Group",
@@ -1203,7 +1266,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 54
+      "sequence": 54,
+      "published": "2026-12-09"
     },
     {
       "publisher": "PitchBook",
@@ -1221,7 +1285,8 @@
       "label": "Preview",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 55
+      "sequence": 55,
+      "published": "2026-12-03"
     },
     {
       "publisher": "PitchBook",
@@ -1238,7 +1303,8 @@
       "label": "Preview",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 56
+      "sequence": 56,
+      "published": "2026-11-23"
     },
     {
       "publisher": "PitchBook",
@@ -1256,7 +1322,8 @@
       "label": "Preview",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 57
+      "sequence": 57,
+      "published": "2026-12-08"
     },
     {
       "publisher": "PitchBook",
@@ -1274,7 +1341,8 @@
       "label": "Preview",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 58
+      "sequence": 58,
+      "published": "2026-12-09"
     },
     {
       "publisher": "PitchBook",
@@ -1292,7 +1360,8 @@
       "label": "Preview",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 59
+      "sequence": 59,
+      "published": "2026-12-16"
     },
     {
       "publisher": "PitchBook",
@@ -1310,7 +1379,8 @@
       "label": "Preview",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 60
+      "sequence": 60,
+      "published": "2026-12-03"
     },
     {
       "publisher": "PitchBook",
@@ -1327,7 +1397,8 @@
       "label": "Preview",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 61
+      "sequence": 61,
+      "published": "2026-12-08"
     },
     {
       "publisher": "Preqin",
@@ -1349,7 +1420,8 @@
       },
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 62
+      "sequence": 62,
+      "published": "2026-12-15"
     },
     {
       "publisher": "Deloitte",
@@ -1366,7 +1438,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 65
+      "sequence": 65,
+      "published": "2026-12-03"
     },
     {
       "publisher": "Forrester",
@@ -1383,7 +1456,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 66
+      "sequence": 66,
+      "published": "2026-10-21"
     },
     {
       "publisher": "Gartner",
@@ -1404,7 +1478,8 @@
       },
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 67
+      "sequence": 67,
+      "published": "2026-10-20"
     },
     {
       "publisher": "Grayscale",
@@ -1421,7 +1496,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 68
+      "sequence": 68,
+      "published": "2026-12-10"
     },
     {
       "publisher": "PitchBook",
@@ -1438,7 +1514,8 @@
       "label": "Preview",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 69
+      "sequence": 69,
+      "published": "2026-12-11"
     },
     {
       "publisher": "Rothschild & Co",
@@ -1456,7 +1533,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 70
+      "sequence": 70,
+      "published": "2026-12-11"
     },
     {
       "publisher": "Amundi Investment Institute",
@@ -1474,7 +1552,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 73
+      "sequence": 73,
+      "published": "2026-11-19"
     },
     {
       "publisher": "Charles Schwab",
@@ -1491,7 +1570,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 74
+      "sequence": 74,
+      "published": "2026-12-11"
     },
     {
       "publisher": "Fidelity Investments",
@@ -1509,7 +1589,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 75
+      "sequence": 75,
+      "published": "2026-12-02"
     },
     {
       "publisher": "Franklin Templeton",
@@ -1527,7 +1608,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 76
+      "sequence": 76,
+      "published": "2026-11-24"
     },
     {
       "publisher": "Global X ETFs",
@@ -1545,7 +1627,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 77
+      "sequence": 77,
+      "published": "2026-12-02"
     },
     {
       "publisher": "Invesco",
@@ -1563,7 +1646,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 78
+      "sequence": 78,
+      "published": "2026-12-03"
     },
     {
       "publisher": "State Street Investment Management",
@@ -1580,7 +1664,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 79
+      "sequence": 79,
+      "published": "2026-11-30"
     },
     {
       "publisher": "Aberdeen Investments",
@@ -1597,7 +1682,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 82
+      "sequence": 82,
+      "published": "2026-11-23"
     },
     {
       "publisher": "Allianz Global Investors",
@@ -1615,7 +1701,8 @@
       "label": "PDF",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 83
+      "sequence": 83,
+      "published": "2026-11"
     },
     {
       "publisher": "Aviva Investors",
@@ -1632,7 +1719,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 84
+      "sequence": 84,
+      "published": "2026-12-10"
     },
     {
       "publisher": "BNP Paribas Asset Management",
@@ -1654,7 +1742,8 @@
       },
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 85
+      "sequence": 85,
+      "published": "2026-11-23"
     },
     {
       "publisher": "BNY Investments",
@@ -1671,7 +1760,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 86
+      "sequence": 86,
+      "published": "2026-12-03"
     },
     {
       "publisher": "Capital Group",
@@ -1688,7 +1778,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 87
+      "sequence": 87,
+      "published": "2026-12-11"
     },
     {
       "publisher": "Capital Group",
@@ -1705,7 +1796,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 88
+      "sequence": 88,
+      "published": "2026-12-03"
     },
     {
       "publisher": "Columbia Threadneedle",
@@ -1723,7 +1815,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 89
+      "sequence": 89,
+      "published": "2026-11"
     },
     {
       "publisher": "Fidelity International",
@@ -1741,7 +1834,8 @@
       "label": "PDF",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 90
+      "sequence": 90,
+      "published": "2026-11"
     },
     {
       "publisher": "HSBC Asset Management",
@@ -1758,7 +1852,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 91
+      "sequence": 91,
+      "published": "2026-12"
     },
     {
       "publisher": "J.P. Morgan Asset Management",
@@ -1780,7 +1875,8 @@
       },
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 92
+      "sequence": 92,
+      "published": "2026-11-16"
     },
     {
       "publisher": "J.P. Morgan Asset Management",
@@ -1802,7 +1898,8 @@
       },
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 93
+      "sequence": 93,
+      "published": "2026-11"
     },
     {
       "publisher": "Janus Henderson",
@@ -1818,7 +1915,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 94
+      "sequence": 94,
+      "published": "2026-11-30"
     },
     {
       "publisher": "Lazard Asset Management",
@@ -1839,7 +1937,8 @@
       },
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 95
+      "sequence": 95,
+      "published": "2026-12-07"
     },
     {
       "publisher": "Macquarie Asset Management",
@@ -1860,7 +1959,8 @@
       },
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 96
+      "sequence": 96,
+      "published": "2026-12-03"
     },
     {
       "publisher": "MFS Investment Management",
@@ -1878,7 +1978,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 97
+      "sequence": 97,
+      "published": "2026-12-09"
     },
     {
       "publisher": "Neuberger Berman",
@@ -1895,7 +1996,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 98
+      "sequence": 98,
+      "published": "2026-11"
     },
     {
       "publisher": "PGIM",
@@ -1912,7 +2014,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 99
+      "sequence": 99,
+      "published": "2026-11"
     },
     {
       "publisher": "Pictet Asset Management",
@@ -1929,7 +2032,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 100
+      "sequence": 100,
+      "published": "2026-12-01"
     },
     {
       "publisher": "Robeco",
@@ -1947,7 +2051,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 101
+      "sequence": 101,
+      "published": "2026-11-27"
     },
     {
       "publisher": "Russell Investments",
@@ -1965,7 +2070,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 102
+      "sequence": 102,
+      "published": "2026-12"
     },
     {
       "publisher": "Schroders",
@@ -1982,7 +2088,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 103
+      "sequence": 103,
+      "published": null
     },
     {
       "publisher": "T. Rowe Price",
@@ -2003,7 +2110,8 @@
       },
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 104
+      "sequence": 104,
+      "published": "2026-11-17"
     },
     {
       "publisher": "Wellington Management",
@@ -2021,7 +2129,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 105
+      "sequence": 105,
+      "published": "2026-12-08"
     },
     {
       "publisher": "Capital Economics",
@@ -2039,7 +2148,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 108
+      "sequence": 108,
+      "published": "2026-12-14"
     },
     {
       "publisher": "Citadel Securities",
@@ -2057,7 +2167,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 109
+      "sequence": 109,
+      "published": "2026-11-21"
     },
     {
       "publisher": "Citadel Securities",
@@ -2075,7 +2186,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 110
+      "sequence": 110,
+      "published": "2026-12-08"
     },
     {
       "publisher": "Fitch Ratings",
@@ -2093,7 +2205,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 111
+      "sequence": 111,
+      "published": "2026-12-10"
     },
     {
       "publisher": "Mercer",
@@ -2110,7 +2223,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 112
+      "sequence": 112,
+      "published": null
     },
     {
       "publisher": "Moody’s Ratings",
@@ -2127,7 +2241,8 @@
       "label": "Preview",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 113
+      "sequence": 113,
+      "published": "2026-11-16"
     },
     {
       "publisher": "Moody’s Ratings",
@@ -2144,7 +2259,8 @@
       "label": "Preview",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 114
+      "sequence": 114,
+      "published": "2026-11-16"
     },
     {
       "publisher": "Morningstar",
@@ -2162,7 +2278,8 @@
       "label": "Indexed",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 115
+      "sequence": 115,
+      "published": "2026-12-11"
     },
     {
       "publisher": "Morningstar Wealth",
@@ -2179,7 +2296,8 @@
       "label": "Indexed",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 116
+      "sequence": 116,
+      "published": "2026-12-02"
     },
     {
       "publisher": "MSCI",
@@ -2196,7 +2314,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 117
+      "sequence": 117,
+      "published": "2026-12-03"
     },
     {
       "publisher": "Oxford Economics",
@@ -2218,7 +2337,8 @@
       },
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 118
+      "sequence": 118,
+      "published": "2026-12-01"
     },
     {
       "publisher": "The Conference Board",
@@ -2235,7 +2355,8 @@
       "label": "Preview",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 119
+      "sequence": 119,
+      "published": "2026-12-08"
     },
     {
       "publisher": "Asian Development Bank",
@@ -2257,7 +2378,8 @@
       },
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 122
+      "sequence": 122,
+      "published": "2026-12-09"
     },
     {
       "publisher": "Bank of England",
@@ -2275,7 +2397,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 123
+      "sequence": 123,
+      "published": "2026-11-05"
     },
     {
       "publisher": "European Central Bank",
@@ -2293,7 +2416,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 124
+      "sequence": 124,
+      "published": "2026-09-10"
     },
     {
       "publisher": "European Commission",
@@ -2314,7 +2438,8 @@
       },
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 125
+      "sequence": 125,
+      "published": "2026-11-17"
     },
     {
       "publisher": "IMF",
@@ -2331,7 +2456,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 126
+      "sequence": 126,
+      "published": "2026-10-13"
     },
     {
       "publisher": "World Bank",
@@ -2352,7 +2478,8 @@
       },
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 127
+      "sequence": 127,
+      "published": "2026-06-11"
     },
     {
       "publisher": "Colliers",
@@ -2369,7 +2496,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 128
+      "sequence": 128,
+      "published": "2026-11-23"
     },
     {
       "publisher": "International Energy Agency",
@@ -2386,7 +2514,8 @@
       "label": "Preview",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 129
+      "sequence": 129,
+      "published": "2026-12-11"
     },
     {
       "publisher": "JLL",
@@ -2403,7 +2532,8 @@
       "label": "PDF",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 130
+      "sequence": 130,
+      "published": "2026-12-08"
     },
     {
       "publisher": "PwC & Urban Land Institute",
@@ -2424,7 +2554,8 @@
       },
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 131
+      "sequence": 131,
+      "published": "2026-11-10"
     },
     {
       "publisher": "US Energy Information Administration",
@@ -2442,7 +2573,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 132
+      "sequence": 132,
+      "published": "2026-12-08"
     },
     {
       "publisher": "World Bank",
@@ -2459,7 +2591,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 133
+      "sequence": 133,
+      "published": "2026-10-27"
     },
     {
       "publisher": "World Gold Council",
@@ -2476,7 +2609,8 @@
       "label": "Web",
       "shortlist": false,
       "added": "2026-12-16",
-      "sequence": 134
+      "sequence": 134,
+      "published": "2026-12-10"
     }
   ]
 }
