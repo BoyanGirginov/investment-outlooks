@@ -49,7 +49,8 @@ async function loadEdition(){
   other:item.additional?.url||'', more:item.additional?.label||'',
   published:item.published, star:item.shortlist, added:item.added, sequence:item.sequence||i+1
  }));
- const latest=[...all].sort((a,b)=>b.added.localeCompare(a.added)||b.sequence-a.sequence).slice(0,12);
+ const latest=[...all].sort((a,b)=>b.added.localeCompare(a.added)||b.sequence-a.sequence)
+  .filter((entry,i,sorted)=>i<12||entry.added===sorted[0].added);
  const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const icon=s=>'<svg aria-hidden="true"><use href="#s-'+s+'"/></svg>';
 function a(url,inner,cl,lab){if(new URL(url).protocol!=="https:")throw Error("Invalid URL");return '<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'" class="'+cl+'" aria-label="'+esc(lab)+'">'+inner+'</a>'}
@@ -62,18 +63,19 @@ $('catalogue').innerHTML=all.map(d=>{
 }).join('\n');
 const cards=Array.from($('catalogue').children);
 const byEntry=new Map(all.map((entry,i)=>[entry,cards[i]]));
-const groups=['Banks & wealth','Hedge funds','Private markets','Venture & technology','ETF issuers','Asset managers','Research & ratings','Public forecasts','Commodities & property'];
+const groups=['Banks & wealth','Hedge funds','Private markets','Venture & technology','AI & industry','ETF issuers','Asset managers','Research & ratings','Public forecasts','Commodities & property'];
 const scopes=['All publications','Start here','My shelf','Newly added'],nav=[...scopes,...groups];
-const aliases={'Goldman Sachs':'GS Goldman Sachs GSAM','Morgan Stanley':'MS MSIM','J.P. Morgan':'JPM JPMorgan JMP JP Morgan Chase','Andreessen':'a16z Andreessen Horowitz','State Street':'SPDR SSGA','BlackRock':'iShares Blackrock','Bank of America':'BofA BAC','Capital Fund Management':'CFM','Federal Reserve':'Fed FOMC','European Central Bank':'ECB','US Energy Information':'EIA','International Energy Agency':'IEA'};
+const aliases={'McKinsey':'MGI McKinsey Global Institute','Stanford':'Stanford HAI AI Index','PwC':'PricewaterhouseCoopers','Goldman Sachs':'GS Goldman Sachs GSAM','Morgan Stanley':'MS MSIM','J.P. Morgan':'JPM JPMorgan JMP JP Morgan Chase','Andreessen':'a16z Andreessen Horowitz','State Street':'SPDR SSGA','BlackRock':'iShares Blackrock','Bank of America':'BofA BAC','Capital Fund Management':'CFM','Federal Reserve':'Fed FOMC','European Central Bank':'ECB','US Energy Information':'EIA','International Energy Agency':'IEA'};
 $('edition').textContent=all.length+' entries across '+new Set(all.map(d=>d.g)).size+' catalogues. Updated '+dateText(updated)+'.';
 const slugs=['all','start','shelf','new',...groups.map(g=>g.toLowerCase().replace(/[^a-z]+/g,'-'))];
 const descriptions={
- 'Newly added':'The twelve most recent additions to the library. These dates can differ from publication dates.',
+ 'Newly added':'This list includes the entire latest update. Posted shows when the publisher released each item. Added shows when it joined the library.',
  'Start here':''+all.filter(d=>d.star).length+' selections for comparing views on economic growth, risk, private markets and technology. The full catalogues include additional reports from each investment team.',
  'My shelf':'Your bookmarks stay in this browser when local storage is available. Export this selection to keep a copy.',
  'Hedge funds':'Man Group and Capital Fund Management offer their own 2027 views. This catalogue also includes forecasts about hedge fund strategies and investor demand. Citadel Securities’ notes are under Research & ratings.',
  'Private markets':'Private equity, credit, infrastructure and deal activity. Blackstone’s entry is an interview with Jon Gray. Brookfield and Oaktree share a single annual report.',
  'Venture & technology':'Compare venture investors’ predictions with data on financing, exits, enterprise technology and digital assets.',
+ 'AI & industry':'Compare what businesses report today with estimates for 2027 and beyond. McKinsey’s chart shows how much value AI could create or shift by 2035, including benefits that go to customers.',
  'ETF issuers':'These outlooks come from firms behind major ETFs, including iShares, SPDR and Vanguard. Their reports cover the wider markets.',
  'Public forecasts':'Check the publication date on each release. Growth forecasts can use different country weights, and annual averages differ from fourth-quarter growth.',
  'Research & ratings':'This catalogue includes investment consultants, independent researchers and ratings agencies. Citadel Securities publishes the two market notes listed here.',

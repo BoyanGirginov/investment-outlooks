@@ -1,6 +1,6 @@
 {
   "year": 2027,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "workbook": "downloads/Outlooks-2027.xlsx",
   "entries": [
     {
@@ -2611,6 +2611,495 @@
       "added": "2026-12-16",
       "sequence": 134,
       "published": "2026-12-10"
+    },
+    {
+      "publisher": "McKinsey Global Institute",
+      "title": "Business value and disruption from AI",
+      "catalogue": "AI & industry",
+      "type": "Thematic",
+      "topics": [
+        "AI",
+        "Productivity",
+        "US"
+      ],
+      "summary": "Across 85 US industries, McKinsey estimates how much value AI could create or shift by 2035. Relative to 2025 value added, estimates range from under 20% in commodity industries to about 115% in software.",
+      "format": "Web",
+      "url": "https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai",
+      "label": "Web",
+      "additional": {
+        "label": "Chart",
+        "url": "https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai#:~:text=AI%20value%20at%20stake%20varies%20widely%20by%20industry"
+      },
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-12-10",
+      "sequence": 158
+    },
+    {
+      "publisher": "The Budget Lab at Yale",
+      "title": "The rapid adoption of AI by firms",
+      "catalogue": "AI & industry",
+      "type": "Thematic",
+      "topics": [
+        "AI",
+        "US",
+        "Technology"
+      ],
+      "summary": "US Census Bureau survey data show a wide gap in AI use. In September 2026, 52.5% of information firms reported using AI, compared with 9.5% of agricultural firms.",
+      "format": "Web",
+      "url": "https://budgetlab.yale.edu/research/rapid-adoption-ai-firms",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-12-01",
+      "sequence": 143
+    },
+    {
+      "publisher": "Anthropic",
+      "title": "Economic Index report, December 2026",
+      "catalogue": "AI & industry",
+      "type": "Thematic",
+      "topics": [
+        "AI",
+        "Productivity",
+        "US"
+      ],
+      "summary": "Undercurrents compares output per hour, pay and unemployment across industries. Productivity grew faster where more tasks involved AI, though other factors could explain part of the gap.",
+      "format": "Web",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-12-15",
+      "sequence": 149
+    },
+    {
+      "publisher": "PwC",
+      "title": "2027 AI Benchmarking Report",
+      "catalogue": "AI & industry",
+      "type": "Thematic",
+      "topics": [
+        "AI",
+        "Productivity",
+        "US"
+      ],
+      "summary": "PwC compares investment with revenue per employee across five industries and 15 subsectors. It combines S&P 500 company data with a survey of 180 business and technology leaders.",
+      "format": "Web",
+      "url": "https://www.pwc.com/us/en/services/ai/ai-predictions/ai-benchmarking-2027.html",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-12-03",
+      "sequence": 144
+    },
+    {
+      "publisher": "Morgan Stanley Research",
+      "title": "Mapping AI adoption across 3,600 stocks",
+      "catalogue": "AI & industry",
+      "type": "Thematic",
+      "topics": [
+        "AI",
+        "Equities",
+        "Technology"
+      ],
+      "summary": "Which companies stand to gain as AI spreads beyond chipmakers and cloud providers? Morgan Stanley compares likely benefits for adopters with the gains analysts already include in earnings estimates.",
+      "format": "Web",
+      "url": "https://www.morganstanley.com/insights/articles/3600-stocks-map-out-ai-investing-opportunties-across-sectors",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-10-21",
+      "sequence": 140
+    },
+    {
+      "publisher": "Battery Ventures",
+      "title": "The State of AI 2026",
+      "catalogue": "AI & industry",
+      "type": "Thematic",
+      "topics": [
+        "AI",
+        "Venture",
+        "Technology"
+      ],
+      "summary": "Battery expects AI applications to take centre stage in 2027. Its charts compare software spending with the much larger cost of knowledge work and examine how start-ups could capture part of that market.",
+      "format": "PDF",
+      "url": "https://www.battery.com/wp-content/uploads/2026/12/Battery-Ventures_2026-State-of-AI-Report.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Overview",
+        "url": "https://www.battery.com/blog/state-of-ai-2026/"
+      },
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-12-14",
+      "sequence": 147
+    },
+    {
+      "publisher": "Boston Consulting Group (BCG)",
+      "title": "The 2026 Applied AI Index",
+      "catalogue": "AI & industry",
+      "type": "Thematic",
+      "topics": [
+        "AI",
+        "Productivity",
+        "Technology"
+      ],
+      "summary": "BCG compares AI adoption across 20 sectors. It estimates that agents accounted for 22% of the value companies derived from AI in its 2026 sample and could account for 39% by 2030.",
+      "format": "Web",
+      "url": "https://www.bcg.com/publications/2026/the-formula-for-agentic-ai-value",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-09-30",
+      "sequence": 139
+    },
+    {
+      "publisher": "Morgan Stanley Research",
+      "title": "Corporate America is doubling down on AI",
+      "catalogue": "AI & industry",
+      "type": "Brief",
+      "topics": [
+        "AI",
+        "Technology",
+        "US"
+      ],
+      "summary": "A survey of large US companies explores the cost of running AI models. Morgan Stanley puts a doubling of spending on tokens in 2027 at the upper end of its scenarios.",
+      "format": "Web",
+      "url": "https://www.morganstanley.com/insights/articles/enterprise-ai-adoption-increase-survey-2027",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-12-09",
+      "sequence": 146
+    },
+    {
+      "publisher": "Goldman Sachs Research",
+      "title": "Is the AI investment cycle durable?",
+      "catalogue": "AI & industry",
+      "type": "Thematic",
+      "topics": [
+        "AI",
+        "Equities",
+        "Credit"
+      ],
+      "summary": "Goldman asks how much revenue large cloud providers need to justify their infrastructure budgets and how a slowdown could affect stocks and credit. The linked report is dated 10 November.",
+      "format": "Web",
+      "url": "https://www.goldmansachs.com/insights/top-of-mind/is-the-ai-investment-cycle-durable",
+      "label": "Web",
+      "additional": {
+        "label": "PDF",
+        "url": "https://www.goldmansachs.com/pdfs/insights/goldman-sachs-research/is-the-ai-investment-cycle-durable/TOM-AI-investment-sustainability-redacted.pdf"
+      },
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-11-24",
+      "sequence": 142
+    },
+    {
+      "publisher": "Bank of England & FCA",
+      "title": "Artificial intelligence in UK financial services",
+      "catalogue": "AI & industry",
+      "type": "Thematic",
+      "topics": [
+        "AI",
+        "Europe",
+        "Technology"
+      ],
+      "summary": "In the regulators’ 2026 survey, 86% of respondents used AI, up from 75% in 2024. The report breaks down use by business function and examines how much firms rely on outside providers.",
+      "format": "Web",
+      "url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026/",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-10-26",
+      "sequence": 141
+    },
+    {
+      "publisher": "OECD",
+      "title": "Adopting artificial intelligence",
+      "catalogue": "AI & industry",
+      "type": "Thematic",
+      "topics": [
+        "AI",
+        "Productivity",
+        "Global growth"
+      ],
+      "summary": "This chapter of the December Economic Outlook uses survey data to estimate how much productivity could rise as firms adopt AI. It also examines risks for people entering the workforce.",
+      "format": "Web",
+      "url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html",
+      "label": "Chapter",
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-12-04",
+      "sequence": 145
+    },
+    {
+      "publisher": "McKinsey Global Institute",
+      "title": "The AI economy",
+      "catalogue": "AI & industry",
+      "type": "Thematic",
+      "topics": [
+        "AI",
+        "Macro",
+        "Energy"
+      ],
+      "summary": "McKinsey traces how data centre investment, electricity supply, company adoption and changes in work interact. It estimates $7 trillion in global data centre investment over 2025–30.",
+      "format": "Web",
+      "url": "https://www.mckinsey.com/mgi/our-research/The-AI-economy-Interconnected-forces-feedback-loops-and-speeds-of-change",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-09-10",
+      "sequence": 138
+    },
+    {
+      "publisher": "Federal Reserve Bank of St. Louis",
+      "title": "Does generative AI save time at work?",
+      "catalogue": "AI & industry",
+      "type": "Brief",
+      "topics": [
+        "AI",
+        "Productivity",
+        "US"
+      ],
+      "summary": "US workers reported saving 2.2% of their working hours by mid-2026, up from 1.6% in 2024. The chart separates time saved from time spent using AI.",
+      "format": "Web",
+      "url": "https://fred.stlouisfed.org/blog/2026/08/does-generative-ai-save-time-at-work",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-08-27",
+      "sequence": 137
+    },
+    {
+      "publisher": "EY Australia",
+      "title": "The economic upside of AI for Australia",
+      "catalogue": "AI & industry",
+      "type": "Thematic",
+      "topics": [
+        "AI",
+        "Macro",
+        "Productivity"
+      ],
+      "summary": "EY models a potential 2.6% to 3.2% increase in Australian real GDP over a decade and compares the effects on jobs in construction, retail, agriculture and other industries.",
+      "format": "Web",
+      "url": "https://www.ey.com/en_au/insights/economics/the-economic-upside-of-ai-for-australia",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-08-05",
+      "sequence": 136
+    },
+    {
+      "publisher": "Stanford HAI",
+      "title": "AI Index 2026, Chapter 4 – Economy",
+      "catalogue": "AI & industry",
+      "type": "Thematic",
+      "topics": [
+        "AI",
+        "Technology",
+        "Productivity"
+      ],
+      "summary": "The economy chapter compares private investment, business adoption and labour market evidence across countries. It also examines why the productivity gains measured in individual tasks vary.",
+      "format": "PDF",
+      "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_4_economy.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Overview",
+        "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy"
+      },
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-04-13",
+      "sequence": 135
+    },
+    {
+      "publisher": "McKinsey Global Institute",
+      "title": "2026 in charts",
+      "catalogue": "AI & industry",
+      "type": "Brief",
+      "topics": [
+        "AI",
+        "Global growth",
+        "Productivity"
+      ],
+      "summary": "A visual review of AI, automation, trade and investment. McKinsey estimates that efficiency accounts for 39% of the US value at stake from AI by 2035. The rest comes from customer benefits and changes in markets.",
+      "format": "Web",
+      "url": "https://www.mckinsey.com/mgi/our-research/mckinsey-global-institute-2026-in-charts",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-12-15",
+      "sequence": 148
+    },
+    {
+      "publisher": "Man Group",
+      "title": "2027 systematic equities outlook",
+      "catalogue": "Hedge funds",
+      "type": "Outlook",
+      "topics": [
+        "Hedge funds",
+        "Equities",
+        "AI"
+      ],
+      "summary": "Man Numeric compares technology and healthcare valuations as investors look for returns on cloud companies’ AI spending. The publisher limits the intended audience to investment professionals.",
+      "format": "Web",
+      "url": "https://www.man.com/insights/systematic-equities-outlook-2027",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-12-18",
+      "sequence": 157
+    },
+    {
+      "publisher": "Desjardins Economic Studies",
+      "title": "2027 outlook – Reading the reset",
+      "catalogue": "Banks & wealth",
+      "type": "Outlook",
+      "topics": [
+        "Macro",
+        "Rates",
+        "AI"
+      ],
+      "summary": "Desjardins examines how an AI slowdown could affect household wealth, equity volatility and the path of interest rates in Canada and the United States.",
+      "format": "PDF",
+      "url": "https://www.desjardins.com/content/dam/pdf/en/personal/savings-investment/economic-studies/investment-strategy-interest-rate-analysis-december-2026.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Overview",
+        "url": "https://www.desjardins.com/en/savings-investment/economic-studies/investment-strategy-interest-rate-analysis-december-2026.html"
+      },
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-12-18",
+      "sequence": 156
+    },
+    {
+      "publisher": "WisdomTree",
+      "title": "India in 2027 – From AI laggard to portfolio hedge",
+      "catalogue": "ETF issuers",
+      "type": "Thematic",
+      "topics": [
+        "Equities",
+        "Emerging markets",
+        "Asia",
+        "AI"
+      ],
+      "summary": "WisdomTree looks at India’s banks, consumer demand and company earnings to assess how Indian stocks might behave during a sell-off in AI infrastructure shares.",
+      "format": "Web",
+      "url": "https://www.wisdomtree.com/lu/insights/blog/india-2027-from-ai-laggard-to-portfolio-hedge",
+      "label": "Indexed",
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-12-18",
+      "sequence": 155
+    },
+    {
+      "publisher": "Apollo",
+      "title": "What could shape private markets in 2027?",
+      "catalogue": "Private markets",
+      "type": "Related",
+      "topics": [
+        "Private markets",
+        "Macro",
+        "Rates"
+      ],
+      "summary": "In The Allocation, Torsten Sløk discusses the Fed’s December decision and why inflation could keep borrowing costs high even as US growth slows. Includes a transcript.",
+      "format": "Podcast",
+      "url": "https://www.apollo.com/insights-news/insights/podcast/the-allocation/2026/12/viewpoint-2027-torsten-sloks-macro-outlook",
+      "label": "Podcast",
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-12-17",
+      "sequence": 154
+    },
+    {
+      "publisher": "European Central Bank",
+      "title": "Eurosystem staff projections, December 2026",
+      "catalogue": "Public forecasts",
+      "type": "Projection",
+      "topics": [
+        "Macro",
+        "Europe",
+        "Rates"
+      ],
+      "summary": "The December baseline keeps euro area growth at 1.4% for 2027. Staff expect headline inflation to fall from 3.9% in the first quarter to 2.4% in the fourth. Tables show changes since September.",
+      "format": "PDF",
+      "url": "https://www.ecb.europa.eu/pub/pdf/other/ecb.projections202612_eurosystemstaff~871a29237f.en.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Web",
+        "url": "https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html"
+      },
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-12-17",
+      "sequence": 153
+    },
+    {
+      "publisher": "Bank of England",
+      "title": "December 2026 monetary policy minutes",
+      "catalogue": "Public forecasts",
+      "type": "Related",
+      "topics": [
+        "Macro",
+        "Europe",
+        "Rates"
+      ],
+      "summary": "The committee voted 5–4 to keep Bank Rate at 4%. The minutes update the November report’s assumptions about energy prices and how they could affect UK inflation in 2027.",
+      "format": "Web",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-12-17",
+      "sequence": 152
+    },
+    {
+      "publisher": "RBC Wealth Management",
+      "title": "Global Insight 2027 – Executive summary",
+      "catalogue": "Banks & wealth",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "Equities",
+        "AI"
+      ],
+      "summary": "RBC weighs the outlook for global earnings against the risk of a slowdown in AI spending. The full report includes regional views, commodities and currencies.",
+      "format": "Web",
+      "url": "https://www.rbcwealthmanagement.com/en-us/insights/executive-summary-global-insight-2027-outlook",
+      "label": "Web",
+      "additional": {
+        "label": "PDF",
+        "url": "https://www.rbcwealthmanagement.com/assets/wp-content/uploads/documents/insights/Global-Insight-Outlook-2027-EN.pdf"
+      },
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-12-17",
+      "sequence": 151
+    },
+    {
+      "publisher": "Confluence Investment Management",
+      "title": "The promise and peril of the AI investment boom",
+      "catalogue": "Asset managers",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "AI",
+        "Equities"
+      ],
+      "summary": "Confluence compares two paths for 2027. Continued investment supports US stocks, while a reversal could shift market leadership toward value stocks and markets outside the US.",
+      "format": "PDF",
+      "url": "https://www.confluenceinvestment.com/wp-content/uploads/2027_Outlook_Promise_and_Peril_of_AI_Investment_Boom.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Overview",
+        "url": "https://www.confluenceinvestment.com/2027-outlook-promise-and-peril-ai-investment-boom-december-17-2026/"
+      },
+      "shortlist": false,
+      "added": "2026-12-19",
+      "published": "2026-12-17",
+      "sequence": 150
     }
   ]
 }

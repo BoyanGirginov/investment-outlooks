@@ -2,9 +2,11 @@
 
 [Browse the library](https://boyangirginov.github.io/investment-outlooks/) · [Start with 20 readings](https://boyangirginov.github.io/investment-outlooks/?year=2027&catalogue=start) · [Download Excel](downloads/Outlooks-2027.xlsx)
 
-An annual reading list for comparing market forecasts from investment banks, hedge funds, private market investors, ETF issuers, independent researchers and economic institutions. The 2027 edition opened on 16 December 2026 with 134 entries.
+An annual reading list for comparing market forecasts from investment banks, hedge funds, private market investors, ETF issuers, independent researchers and economic institutions. The 2027 edition has 158 entries across 10 catalogues as of 19 December 2026.
 
 ## Browse the 2027 catalogues
+
+[AI and industry](https://boyangirginov.github.io/investment-outlooks/?year=2027&catalogue=ai-industry) brings together 16 studies of AI adoption, productivity, business value and investment. The [McKinsey chart](https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai#:~:text=AI%20value%20at%20stake%20varies%20widely%20by%20industry) compares potential value in 2035 with US industry value added in 2025.
 
 | Investment teams | Markets and research | Other collections |
 | --- | --- | --- |
@@ -22,7 +24,7 @@ Some entries cover individual topics or interviews. For example, the Blackstone 
 
 - Pick a catalogue or search for a publisher, topic or title. Select **PDF only** for direct document links.
 - Use **Copy link** to share a filtered view. Bookmarks on **My shelf** stay in your browser. Export them as CSV to keep a copy.
-- **Newly added** shows recent additions to the library. Those dates record when items entered the catalogue.
+- **Newly added** shows recent additions to the library. It includes the full latest update. **Posted** records the publisher’s date. **Added** records when an item entered the catalogue.
 - [Suggest a report or flag a broken link](https://github.com/BoyanGirginov/investment-outlooks/issues/new). Include the publisher, edition, title and original URL.
 
 Reports stay on the publishers’ sites. Some publishers limit access or replace their outlook at the same address each year. Publication names may be shortened. The directory distinguishes broad outlooks, thematic reports, short summaries, economic projections and related commentary. Forecasts reflect their authors’ views at publication.

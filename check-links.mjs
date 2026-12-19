@@ -6,7 +6,7 @@ const jobs = new Map();
 const years = readdirSync('data').filter(s => /^\d{4}\.json$/.test(s));
 assert(years.length, 'No editions');
 const dateOK = s => /^\d{4}-\d\d-\d\d$/.test(s) && new Date(s).toISOString().startsWith(s);
-const categories = ['Banks & wealth', 'Hedge funds', 'Private markets', 'Venture & technology',
+const categories = ['Banks & wealth', 'Hedge funds', 'Private markets', 'Venture & technology', 'AI & industry',
   'ETF issuers', 'Asset managers', 'Research & ratings', 'Public forecasts', 'Commodities & property'];
 for (const name of years) {
   const d = JSON.parse(readFileSync('data/' + name, 'utf8'));
