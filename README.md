@@ -2,7 +2,7 @@
 
 [Browse the library](https://boyangirginov.github.io/investment-outlooks/) · [Start with 20 readings](https://boyangirginov.github.io/investment-outlooks/?year=2027&catalogue=start) · [Download Excel](downloads/Outlooks-2027.xlsx)
 
-An annual reading list for comparing market forecasts from investment banks, hedge funds, private market investors, ETF issuers, independent researchers and economic institutions. The 2027 edition has 158 entries across 10 catalogues as of 19 December 2026.
+An annual reading list for comparing market forecasts from investment banks, hedge funds, private market investors, ETF issuers, independent researchers and economic institutions. The 2027 edition has 177 entries across 10 catalogues as of 20 December 2026.
 
 ## Browse the 2027 catalogues
 
@@ -17,6 +17,8 @@ An annual reading list for comparing market forecasts from investment banks, hed
 [Latest additions](https://boyangirginov.github.io/investment-outlooks/?year=2027&catalogue=new) · [Direct PDFs](https://boyangirginov.github.io/investment-outlooks/?year=2027&pdf=1) · [Weekly link checks](https://github.com/BoyanGirginov/investment-outlooks/actions/workflows/check-links.yml)
 
 ### Coverage notes
+
+The [ETF issuers catalogue](https://boyangirginov.github.io/investment-outlooks/?year=2027&catalogue=etf-issuers) includes 29 publications. Broad market outlooks, thematic studies, surveys and interviews have separate entries. For example, Global X’s market outlook, its *Charting Disruption* series and the Canadian team’s *Shifting Gears* are distinct publications. Some publishers limit access to professional investors or require registration.
 
 Some entries cover individual topics or interviews. For example, the Blackstone entry is a conversation with Jon Gray. Citadel Securities contributes two market notes and is distinct from the Citadel hedge fund. The directory does not attribute a standalone public 2027 outlook to either Blackstone or Citadel.
 

@@ -65,7 +65,7 @@ const cards=Array.from($('catalogue').children);
 const byEntry=new Map(all.map((entry,i)=>[entry,cards[i]]));
 const groups=['Banks & wealth','Hedge funds','Private markets','Venture & technology','AI & industry','ETF issuers','Asset managers','Research & ratings','Public forecasts','Commodities & property'];
 const scopes=['All publications','Start here','My shelf','Newly added'],nav=[...scopes,...groups];
-const aliases={'McKinsey':'MGI McKinsey Global Institute','Stanford':'Stanford HAI AI Index','PwC':'PricewaterhouseCoopers','Goldman Sachs':'GS Goldman Sachs GSAM','Morgan Stanley':'MS MSIM','J.P. Morgan':'JPM JPMorgan JMP JP Morgan Chase','Andreessen':'a16z Andreessen Horowitz','State Street':'SPDR SSGA','BlackRock':'iShares Blackrock','Bank of America':'BofA BAC','Capital Fund Management':'CFM','Federal Reserve':'Fed FOMC','European Central Bank':'ECB','US Energy Information':'EIA','International Energy Agency':'IEA'};
+const aliases={'DWS':'Xtrackers Deutsche Asset Management','Legal & General':'LGIM L&G Legal and General','Amova':'Nikko Asset Management Nikko AM','Manulife':'John Hancock','Global X Investments Canada':'Global X Canada Horizons ETFs','McKinsey':'MGI McKinsey Global Institute','Stanford':'Stanford HAI AI Index','PwC':'PricewaterhouseCoopers','Goldman Sachs':'GS Goldman Sachs GSAM','Morgan Stanley':'MS MSIM','J.P. Morgan':'JPM JPMorgan JMP JP Morgan Chase','Andreessen':'a16z Andreessen Horowitz','State Street':'SPDR SSGA','BlackRock':'iShares Blackrock','Bank of America':'BofA BAC','Capital Fund Management':'CFM','Federal Reserve':'Fed FOMC','European Central Bank':'ECB','US Energy Information':'EIA','International Energy Agency':'IEA'};
 $('edition').textContent=all.length+' entries across '+new Set(all.map(d=>d.g)).size+' catalogues. Updated '+dateText(updated)+'.';
 const slugs=['all','start','shelf','new',...groups.map(g=>g.toLowerCase().replace(/[^a-z]+/g,'-'))];
 const descriptions={
@@ -76,7 +76,7 @@ const descriptions={
  'Private markets':'Private equity, credit, infrastructure and deal activity. Blackstone’s entry is an interview with Jon Gray. Brookfield and Oaktree share a single annual report.',
  'Venture & technology':'Compare venture investors’ predictions with data on financing, exits, enterprise technology and digital assets.',
  'AI & industry':'Compare what businesses report today with estimates for 2027 and beyond. McKinsey’s chart shows how much value AI could create or shift by 2035, including benefits that go to customers.',
- 'ETF issuers':'These outlooks come from firms behind major ETFs, including iShares, SPDR and Vanguard. Their reports cover the wider markets.',
+ 'ETF issuers':'Compare annual market outlooks from ETF issuers. Thematic entries cover specific sectors and investor surveys. Briefs include interviews and recorded discussions.',
  'Public forecasts':'Check the publication date on each release. Growth forecasts can use different country weights, and annual averages differ from fourth-quarter growth.',
  'Research & ratings':'This catalogue includes investment consultants, independent researchers and ratings agencies. Citadel Securities publishes the two market notes listed here.',
  'Commodities & property':'Industry forecasts and investor surveys cover energy, gold, other commodities and real estate.'

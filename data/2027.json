@@ -1,6 +1,6 @@
 {
   "year": 2027,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "workbook": "downloads/Outlooks-2027.xlsx",
   "entries": [
     {
@@ -3100,6 +3100,406 @@
       "added": "2026-12-19",
       "published": "2026-12-17",
       "sequence": 150
+    },
+    {
+      "publisher": "Global X ETFs",
+      "title": "Charting Disruption – Outlook for 2027 and Beyond",
+      "catalogue": "ETF issuers",
+      "type": "Thematic",
+      "topics": [
+        "AI",
+        "Technology",
+        "Energy",
+        "Commodities"
+      ],
+      "summary": "Global X traces demand for energy and critical minerals through five investment themes, including AI, automation, defence and space technology.",
+      "format": "Web",
+      "url": "https://www.globalxetfs.com/articles/thought-leadership/introducing-charting-disruption-outlook-for-2027-and-beyond",
+      "label": "Overview",
+      "shortlist": false,
+      "added": "2026-12-20",
+      "published": "2026-11-02",
+      "sequence": 159
+    },
+    {
+      "publisher": "Legal & General Asset Management",
+      "title": "2027 Global Outlook – AI’s next chapter",
+      "catalogue": "ETF issuers",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "AI",
+        "Global growth"
+      ],
+      "summary": "L&G examines how technology companies will pay for new data centres and what could put global growth at risk. The report is for professional and qualified investors.",
+      "format": "PDF",
+      "url": "https://am.landg.com/asset/4ac78d/globalassets/lgim/_document-library/insights/market-insights/2027-global-outlook.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Overview",
+        "url": "https://am.landg.com/en-uk/institutional/insights/market-insights/2027-global-outlook-AI-next-chapter/"
+      },
+      "shortlist": false,
+      "added": "2026-12-20",
+      "published": "2026-11-18",
+      "sequence": 160
+    },
+    {
+      "publisher": "Natixis Investment Managers",
+      "title": "2027 Institutional Outlook Survey",
+      "catalogue": "ETF issuers",
+      "type": "Thematic",
+      "topics": [
+        "Multi-asset",
+        "AI",
+        "Rates"
+      ],
+      "summary": "Natixis asked 515 institutional investors in 29 countries how they plan to allocate capital and which risks they see in AI spending and interest rates.",
+      "format": "Web",
+      "url": "https://www.im.natixis.com/en-gb/about/newsroom/press-releases/2026/institutional-investors-are-taking-a-selective-approach-to-risk-taking-in-2027",
+      "label": "Overview",
+      "shortlist": false,
+      "added": "2026-12-20",
+      "published": "2026-11-18",
+      "sequence": 161
+    },
+    {
+      "publisher": "21Shares",
+      "title": "2027 Investment Outlook – Ten predictions for the year ahead",
+      "catalogue": "ETF issuers",
+      "type": "Thematic",
+      "topics": [
+        "Digital assets",
+        "AI"
+      ],
+      "summary": "Ten predictions cover institutional demand for bitcoin, the growth of tokenised assets and the use of blockchain in AI applications.",
+      "format": "PDF",
+      "url": "https://cdn.21shares.com/uploads/current-documents/State-of-Crypto-Report/21shares_InvestmentOutlook2027_EN_Digital.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Overview",
+        "url": "https://www.21shares.com/en-eu/insights/crypto-outlook-2027"
+      },
+      "shortlist": false,
+      "added": "2026-12-20",
+      "published": "2026-11-19",
+      "sequence": 162
+    },
+    {
+      "publisher": "Schroders",
+      "title": "Investment Outlook 2027 – Be deliberate about risk",
+      "catalogue": "ETF issuers",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "Rates",
+        "AI",
+        "Private markets"
+      ],
+      "summary": "Schroders’ investment teams examine how government borrowing affects the cost of financing AI and where concentrated portfolios face common risks.",
+      "format": "Web",
+      "url": "https://www.schroders.com/en/global/individual/investment-outlook/",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-20",
+      "published": "2026-11-30",
+      "sequence": 163
+    },
+    {
+      "publisher": "CoinShares",
+      "title": "Outlook 2027 – From adoption to returns",
+      "catalogue": "ETF issuers",
+      "type": "Thematic",
+      "topics": [
+        "Digital assets",
+        "Technology"
+      ],
+      "summary": "CoinShares asks who earns fees as banks and investors adopt tokenised deposits, funds and shares, and how much of that income reaches investors.",
+      "format": "Web",
+      "url": "https://etp.coinshares.com/insights/research-data/2027-outlook/",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-20",
+      "published": "2026-12-02",
+      "sequence": 164
+    },
+    {
+      "publisher": "VanEck Australia",
+      "title": "Five investment themes to shape your 2027 portfolio",
+      "catalogue": "ETF issuers",
+      "type": "Brief",
+      "topics": [
+        "Multi-asset",
+        "Energy",
+        "Rates",
+        "AI"
+      ],
+      "summary": "A recorded discussion of how oil prices, Australian interest rates and changing expectations for AI affect spending plans and portfolios. Registration required.",
+      "format": "Webcast",
+      "url": "https://www.vaneck.com.au/webinar-registration/?id=98428044042",
+      "label": "Sign-up",
+      "shortlist": false,
+      "added": "2026-12-20",
+      "published": "2026-12-02",
+      "sequence": 165
+    },
+    {
+      "publisher": "Manulife Investment Management",
+      "title": "Prepare for the climb, with an eye on risk",
+      "catalogue": "ETF issuers",
+      "type": "Outlook",
+      "topics": [
+        "Global growth",
+        "Equities",
+        "Multi-asset"
+      ],
+      "summary": "Manulife looks at the outlook for company profits as global growth slows and explains how to diversify beyond the stocks that led the rally.",
+      "format": "Web",
+      "url": "https://www.manulifeim.com/retail/ca/en/viewpoints/capital-markets-strategy/prepare-for-the-climb-with-an-eye-on-risk",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-20",
+      "published": "2026-12-03",
+      "sequence": 166
+    },
+    {
+      "publisher": "AllianceBernstein",
+      "title": "A Fragment of an Infinite Discourse – An Outlook for 2027",
+      "catalogue": "ETF issuers",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "AI",
+        "Equities",
+        "Commodities"
+      ],
+      "summary": "The authors weigh AI financing needs against potential productivity gains and compare bonds, gold and commodities as sources of diversification.",
+      "format": "Web",
+      "url": "https://www.alliancebernstein.com/us/en-us/defined-contribution/insights/investment-insights/a-fragment-of-an-infinite-discourse-an-outlook-for-2027.html",
+      "label": "Overview",
+      "shortlist": false,
+      "added": "2026-12-20",
+      "published": "2026-12-04",
+      "sequence": 167
+    },
+    {
+      "publisher": "DWS",
+      "title": "A year of norm-AI-lisation",
+      "catalogue": "ETF issuers",
+      "type": "Outlook",
+      "topics": [
+        "Global growth",
+        "AI",
+        "Rates",
+        "Equities"
+      ],
+      "summary": "DWS tests how much its outlook for corporate earnings and economic growth depends on AI delivering productivity gains. It also examines bond yields and inflation.",
+      "format": "PDF",
+      "url": "https://download.dws.com/download/asset/19597bd7-2d83-4f5a-be90-fdab732f76d4",
+      "label": "PDF",
+      "shortlist": false,
+      "added": "2026-12-20",
+      "published": "2026-12-04",
+      "sequence": 168
+    },
+    {
+      "publisher": "Principal Asset Management",
+      "title": "2027 Perspectives – The price of risk",
+      "catalogue": "ETF issuers",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "Equities",
+        "Credit",
+        "Rates"
+      ],
+      "summary": "Principal compares the potential rewards for taking risk in stocks, bonds and private markets as valuations rise and financing stays expensive.",
+      "format": "PDF",
+      "url": "https://brandassets.principal.com/asset/9f6c4502-81b0-4348-bfc5-833bfa0ff99d/2027-Perspectives.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Overview",
+        "url": "https://www.principalam.com/eu/insights/macro-views/2027-perspectives"
+      },
+      "shortlist": false,
+      "added": "2026-12-20",
+      "published": "2026-12-07",
+      "sequence": 169
+    },
+    {
+      "publisher": "First Trust",
+      "title": "What’s the Economic Outlook Heading into 2027?",
+      "catalogue": "ETF issuers",
+      "type": "Brief",
+      "topics": [
+        "US",
+        "Macro",
+        "AI",
+        "Equities"
+      ],
+      "summary": "In this podcast, economist Brian Wesbury discusses US reliance on data centre spending, permitting reform and his team’s outlook for the S&P 500.",
+      "format": "Podcast",
+      "url": "https://www.ftportfolios.com/Commentary/Insights/2026/12/8/brian-wesbury---whats-the-economic-outlook-heading-into-2027",
+      "label": "Podcast",
+      "shortlist": false,
+      "added": "2026-12-20",
+      "published": "2026-12-08",
+      "sequence": 170
+    },
+    {
+      "publisher": "Global X Investments Canada",
+      "title": "2027 Outlook – Shifting Gears",
+      "catalogue": "ETF issuers",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "Asia",
+        "AI",
+        "Geopolitics"
+      ],
+      "summary": "The Canadian team compares US and Canadian policy, shorter-term bonds, Asian AI suppliers, defence spending and uranium demand.",
+      "format": "PDF",
+      "url": "https://www.globalx.ca/wp-content/uploads/2026/12/GlobalX_2027-outlook-shifting-gears_EN.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Overview",
+        "url": "https://www.globalx.ca/insights/articles/2027-outlook-shifting-gears"
+      },
+      "shortlist": false,
+      "added": "2026-12-20",
+      "published": "2026-12-08",
+      "sequence": 171
+    },
+    {
+      "publisher": "Natixis Investment Managers",
+      "title": "2027 Market Outlook – The second-derivative market",
+      "catalogue": "ETF issuers",
+      "type": "Outlook",
+      "topics": [
+        "Macro",
+        "US",
+        "AI",
+        "Multi-asset"
+      ],
+      "summary": "Natixis strategists weigh US consumer spending and data centre investment against weak housing activity and slower business investment outside AI.",
+      "format": "Web",
+      "url": "https://www.im.natixis.com/en-us/insights/macro-views/2026/2027-market-outlook-the-second-derivative-market",
+      "label": "Web",
+      "additional": {
+        "label": "All outlooks",
+        "url": "https://www.im.natixis.com/en-us/insights/2027-market-outlook"
+      },
+      "shortlist": false,
+      "added": "2026-12-20",
+      "published": "2026-12-09",
+      "sequence": 172
+    },
+    {
+      "publisher": "Betashares",
+      "title": "2027 economic outlook – Three themes that matter",
+      "catalogue": "ETF issuers",
+      "type": "Outlook",
+      "topics": [
+        "Global growth",
+        "Rates",
+        "AI",
+        "Macro"
+      ],
+      "summary": "Can inflation ease while AI investment sustains global growth? Betashares also examines how higher rates and falling house prices affect Australian households.",
+      "format": "Web",
+      "url": "https://www.betashares.com.au/insights/2027-economic-outlook-three-themes/",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-20",
+      "published": "2026-12-16",
+      "sequence": 173
+    },
+    {
+      "publisher": "Capital Group",
+      "title": "2027 Investment Outlook",
+      "catalogue": "ETF issuers",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "Equities",
+        "Rates",
+        "Geopolitics"
+      ],
+      "summary": "The full report compares earnings forecasts across regions and looks at how bonds could cushion a portfolio during technology or geopolitical shocks.",
+      "format": "PDF",
+      "url": "https://www.capitalgroup.com/us/pdf/shareholder/ITCPBR-018-1092913.pdf",
+      "label": "PDF",
+      "additional": {
+        "label": "Overview",
+        "url": "https://www.capitalgroup.com/institutional/insights/categories/outlook.html"
+      },
+      "shortlist": false,
+      "added": "2026-12-20",
+      "published": "2026-12-16",
+      "sequence": 174
+    },
+    {
+      "publisher": "Franklin Templeton Institute",
+      "title": "Quick Thoughts – Franklin Templeton’s 2027 Investment Survey",
+      "catalogue": "ETF issuers",
+      "type": "Thematic",
+      "topics": [
+        "Macro",
+        "US",
+        "Rates",
+        "Equities"
+      ],
+      "summary": "Stephen Dover compares the investment teams’ forecasts for US growth, inflation, Treasury yields and corporate earnings with market expectations.",
+      "format": "Web",
+      "url": "https://www.franklintempleton.com/institutional/articles/en/2026/12/quick-thoughts-franklin-templetons-2027-investment-survey",
+      "label": "Preview",
+      "shortlist": false,
+      "added": "2026-12-20",
+      "published": "2026-12-16",
+      "sequence": 175
+    },
+    {
+      "publisher": "ProShares",
+      "title": "2027 Market Outlook – Resilient foundations, evolving opportunities",
+      "catalogue": "ETF issuers",
+      "type": "Outlook",
+      "topics": [
+        "Equities",
+        "Rates",
+        "Credit"
+      ],
+      "summary": "ProShares compares companies that raise dividends or buy back shares and examines how bond strategies respond to rising interest rates.",
+      "format": "PDF",
+      "url": "https://www.proshares.com/globalassets/proshares/pdfs/market-commentary/ProShares-Market-Commentary-2027-Market-Outlook.pdf",
+      "label": "PDF",
+      "shortlist": false,
+      "added": "2026-12-20",
+      "published": "2026-12-16",
+      "sequence": 176
+    },
+    {
+      "publisher": "Amova Asset Management",
+      "title": "Markets outlook – Navigating 2027",
+      "catalogue": "ETF issuers",
+      "type": "Outlook",
+      "topics": [
+        "Multi-asset",
+        "Asia",
+        "Equities",
+        "Rates"
+      ],
+      "summary": "Amova examines diverging central bank policies, Japanese and other Asian equities, and the role of gold in volatile markets. The report is for sophisticated investors.",
+      "format": "PDF",
+      "url": "https://sg.amova-am.com/docs/default-source/default-document-library/pdf/insights/2026/2612-markets-outlook-navigating-2027.pdf?sfvrsn=7619f47c_1",
+      "label": "PDF",
+      "additional": {
+        "label": "Overview",
+        "url": "https://sg.amova-am.com/institutional/insights/detail/2612-markets-outlook-navigating-2027"
+      },
+      "shortlist": false,
+      "added": "2026-12-20",
+      "published": "2026-12-18",
+      "sequence": 177
     }
   ]
 }
