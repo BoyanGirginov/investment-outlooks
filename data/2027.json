@@ -1,6 +1,6 @@
 {
   "year": 2027,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "workbook": "downloads/Outlooks-2027.xlsx",
   "entries": [
     {
@@ -3500,6 +3500,175 @@
       "added": "2026-12-20",
       "published": "2026-12-18",
       "sequence": 177
+    },
+    {
+      "publisher": "Invesco",
+      "title": "2027 Global Policy Outlook",
+      "catalogue": "ETF issuers",
+      "type": "Thematic",
+      "topics": [
+        "Geopolitics",
+        "US",
+        "Europe"
+      ],
+      "summary": "Invesco examines the new US Congress, European budget negotiations and the policy choices that could affect business investment and financial regulation.",
+      "format": "Web",
+      "url": "https://www.invesco.com/us/en/insights/2027-global-policy-outlook.html",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-21",
+      "published": "2026-12-18",
+      "sequence": 186
+    },
+    {
+      "publisher": "Wellington Management",
+      "title": "CLO market outlook for 2027",
+      "catalogue": "Asset managers",
+      "type": "Thematic",
+      "topics": [
+        "Credit",
+        "Technology",
+        "AI"
+      ],
+      "summary": "Wellington looks at how refinancing pressures on software borrowers and investor demand for senior debt could affect collateralised loan obligations. For professional and institutional investors.",
+      "format": "Web",
+      "url": "https://www.wellington.com/en-us/institutional/insights/clo-market-outlook-2027",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-21",
+      "published": "2026-12-14",
+      "sequence": 185
+    },
+    {
+      "publisher": "Robeco",
+      "title": "Fixed income outlook 2027",
+      "catalogue": "Asset managers",
+      "type": "Outlook",
+      "topics": [
+        "Rates",
+        "Credit",
+        "AI"
+      ],
+      "summary": "Robeco compares government bonds with investment-grade credit after the autumn sell-off and examines the cost of financing AI projects.",
+      "format": "Web",
+      "url": "https://www.robeco.com/en-int/insights/2026/12/fixed-income-outlook-2027",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-21",
+      "published": "2026-12-14",
+      "sequence": 184
+    },
+    {
+      "publisher": "Morgan Stanley Institute",
+      "title": "The signals shaping 2027",
+      "catalogue": "Banks & wealth",
+      "type": "Brief",
+      "topics": [
+        "Multi-asset",
+        "AI",
+        "Equities"
+      ],
+      "summary": "Ten Morgan Stanley leaders discuss which signals they are watching, from returns on AI spending to a broader mix of companies driving earnings growth.",
+      "format": "Web",
+      "url": "https://www.morganstanley.com/insights/articles/signals-shaping-2027-market-outlook-institute",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-21",
+      "published": "2026-12-14",
+      "sequence": 183
+    },
+    {
+      "publisher": "Oxford Economics",
+      "title": "2027 AI outlook – Playing for keeps",
+      "catalogue": "Research & ratings",
+      "type": "Thematic",
+      "topics": [
+        "AI",
+        "Technology",
+        "Energy"
+      ],
+      "summary": "Alpine Macro examines how falling token prices, competition among AI developers and electricity supply could affect returns on infrastructure spending. Oxford Economics hosts the research.",
+      "format": "Web",
+      "url": "https://www.oxfordeconomics.com/resource/2027-ai-outlook-playing-for-keeps/",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-21",
+      "published": "2026-12-10",
+      "sequence": 182
+    },
+    {
+      "publisher": "ING Research",
+      "title": "Commodities outlook 2027 – A fragile return to normality",
+      "catalogue": "Banks & wealth",
+      "type": "Outlook",
+      "topics": [
+        "Commodities",
+        "Energy",
+        "Geopolitics"
+      ],
+      "summary": "ING expects recovering oil supply to weigh on energy prices. Its analysts also compare the prospects for gold, industrial metals and agricultural markets.",
+      "format": "Web",
+      "url": "https://think.ing.com/reports/commodities-outlook-2027-a-fragile-return-to-normality/",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-21",
+      "published": "2026-12-09",
+      "sequence": 181
+    },
+    {
+      "publisher": "RBC Wealth Management",
+      "title": "Global Insight – Key themes for 2027",
+      "catalogue": "Banks & wealth",
+      "type": "Thematic",
+      "topics": [
+        "Technology",
+        "AI",
+        "Commodities"
+      ],
+      "summary": "RBC explores robotics, commercial activity in space, demand for critical minerals and signs that could reveal where AI investment is paying off.",
+      "format": "Web",
+      "url": "https://www.rbcwealthmanagement.com/en-us/insights/global-insight-outlook-key-themes-for-2027",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-21",
+      "published": "2026-12-08",
+      "sequence": 180
+    },
+    {
+      "publisher": "JLL",
+      "title": "Global offices outlook, 2027",
+      "catalogue": "Commodities & property",
+      "type": "Thematic",
+      "topics": [
+        "Real assets",
+        "AI"
+      ],
+      "summary": "The office chapter of JLL’s global outlook compares leasing demand from AI companies with the uncertainty other tenants face when planning how much space to rent.",
+      "format": "Web",
+      "url": "https://www.jll.com/en-us/insights/market-outlook/2027-global-real-estate/office",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-21",
+      "published": "2026-12-08",
+      "sequence": 179
+    },
+    {
+      "publisher": "JLL",
+      "title": "Global real estate investment outlook, 2027",
+      "catalogue": "Commodities & property",
+      "type": "Thematic",
+      "topics": [
+        "Real assets",
+        "Rates"
+      ],
+      "summary": "The investment chapter of JLL’s global outlook examines how rental income, property yields and financing costs could affect returns in 2027.",
+      "format": "Web",
+      "url": "https://www.jll.com/en-us/insights/market-outlook/2027-global-real-estate/investment",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-21",
+      "published": "2026-12-08",
+      "sequence": 178
     }
   ]
 }

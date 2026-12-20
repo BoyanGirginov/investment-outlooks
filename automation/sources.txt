@@ -1,0 +1,85 @@
+# Each line gives an institution, its official host and the paths to check.
+# Use a public sitemap or research page. Candidate articles must stay on that host.
+[Banks & wealth]
+Goldman Sachs Research | www.goldmansachs.com | /sitemap-1.xml /insights/outlooks/2027-outlooks
+Morgan Stanley Research | www.morganstanley.com | /sitemap.xml /Themes/outlooks
+J.P. Morgan Global Research | www.jpmorgan.com | /US/en/sitemap.xml /insights/markets-and-economy/outlook/predictions-and-forecasts
+Citi Markets | www.citigroup.com | /global/sitemap.xml /global/insights
+Barclays Private Bank | privatebank.barclays.com | /sitemap.xml
+RBC Wealth Management | www.rbcwealthmanagement.com | /en-us/insights
+ING Research | think.ing.com | /sitemap/index.html
+UBS Global Wealth Management | www.ubs.com | /global/en.sitemap.xml
+Wells Fargo Investment Institute | www.wellsfargoadvisors.com | /sitemap.xml
+
+[Hedge funds]
+Man Group | www.man.com | /sitemap.xml /insights
+Capital Fund Management (CFM) | www.cfm.com | /post-sitemap.xml
+Bridgewater Associates | www.bridgewater.com | /sitemap-latest.xml
+Citadel | www.citadel.com | /news/in-the-media/
+AQR Capital Management | www.aqr.com | /sitemap.xml
+
+[Private markets]
+KKR | www.kkr.com | /global/en/sitemap.xml /insights
+Apollo | www.apollo.com | /sitemap.xml /insights-news/insights
+Blackstone | www.blackstone.com | /insight-sitemap.xml /insights/
+Brookfield | www.brookfield.com | /sitemap.xml
+Carlyle | www.carlyle.com | /global-insights
+Hamilton Lane | www.hamiltonlane.com | /sitemap.xml
+Partners Group | www.partnersgroup.com | /sitemap.xml
+
+[Venture & technology]
+Andreessen Horowitz (a16z) | a16z.com | /newsletter-sitemap.xml /post-sitemap3.xml
+Battery Ventures | www.battery.com | /post-sitemap.xml
+Bessemer Venture Partners | www.bvp.com | /sitemap.xml
+PitchBook | pitchbook.com | /news/reports/outlooks
+
+[ETF issuers]
+BlackRock Investment Institute | www.blackrock.com | /us/individual/sitemap.xml /us/individual/insights/blackrock-investment-institute/outlook
+Vanguard | corporate.vanguard.com | /content/corporatesite/us/en.sitemap.xml
+State Street Investment Management | www.ssga.com | /us/en/sitemap.xml
+Charles Schwab | www.schwab.com | /learn/market-commentary
+Global X ETFs | www.globalxetfs.com | /outlook /articles
+Global X Investments Canada | www.globalx.ca | /sitemap.xml
+WisdomTree | www.wisdomtree.com | /investments/blog
+VanEck | www.vaneck.com | /us/en/blogs/
+Invesco | www.invesco.com | /us/en/sitemap.xml
+Franklin Templeton | www.franklintempleton.com | /binaries/content/assets/global/sitemaps/google/en-us_dynamic-pages.xml
+Fidelity Investments | www.fidelity.com | /sitemap1.xml /sitemap2.xml
+ProShares | www.proshares.com | /sitemap.xml
+Betashares | www.betashares.com.au | /post-sitemap2.xml
+
+[Asset managers]
+PIMCO | www.pimco.com | /us/en/insights
+Capital Group | www.capitalgroup.com | /advisor/sitemap.xml
+Schroders | www.schroders.com | /en-us/us/institutional/sitemap.xml
+Wellington Management | www.wellington.com | /en-us/institutional/sitemap.xml
+Janus Henderson | www.janushenderson.com | /en-us/advisor/jh_article-sitemap.xml /en-us/advisor/jh_insights-sitemap.xml
+Robeco | www.robeco.com | /en-int/insights
+T. Rowe Price | www.troweprice.com | /en/us/sitemap.institutional.xml
+Lazard Asset Management | www.lazardassetmanagement.com | /us/en_us/sitemap.xml
+PGIM | www.pgim.com | /sitemap-us.xml
+
+[Research & ratings]
+Cambridge Associates | www.cambridgeassociates.com | /post-sitemap2.xml
+Oxford Economics | www.oxfordeconomics.com | /post-sitemap5.xml
+Citadel Securities | www.citadelsecurities.com | /news-and-insights/
+MSCI | www.msci.com | /research-and-insights
+The Conference Board | www.conference-board.org | /sitemap.xml
+
+[AI & industry]
+McKinsey Global Institute | www.mckinsey.com | /mgi/our-research
+Boston Consulting Group (BCG) | www.bcg.com | /google_sitemap-content.xml
+PwC | www.pwc.com | /us/en/sitemaps/sitemap1.xml /gx/en/sitemaps/sitemap1.xml
+
+[Public forecasts]
+OECD | www.oecd.org | /en/publications.html
+IMF | www.imf.org | /en/publications/weo
+World Bank | www.worldbank.org | /content/vdam/sitemap/www-worldbank-org/en-publication-sitemap-1.xml
+European Central Bank | www.ecb.europa.eu | /press/projections/html/index.en.html
+Bank of England | www.bankofengland.co.uk | /_api/sitemap/getsitemap
+
+[Commodities & property]
+International Energy Agency | www.iea.org | /sitemap-reports.xml
+World Gold Council | www.gold.org | /sitemap.xml?page=1 /sitemap.xml?page=2
+JLL | www.jll.com | /en-us/sitemap.xml
+Colliers | www.colliers.com | /en/research

@@ -73,12 +73,12 @@ const descriptions={
  'Start here':''+all.filter(d=>d.star).length+' selections for comparing views on economic growth, risk, private markets and technology. The full catalogues include additional reports from each investment team.',
  'My shelf':'Your bookmarks stay in this browser when local storage is available. Export this selection to keep a copy.',
  'Hedge funds':'Man Group and Capital Fund Management offer their own 2027 views. This catalogue also includes forecasts about hedge fund strategies and investor demand. Citadel Securities’ notes are under Research & ratings.',
- 'Private markets':'Private equity, credit, infrastructure and deal activity. Blackstone’s entry is an interview with Jon Gray. Brookfield and Oaktree share a single annual report.',
+ 'Private markets':'Private equity, credit, infrastructure and deal activity. The collection includes Blackstone’s interview with Jon Gray and the joint outlook from Brookfield and Oaktree.',
  'Venture & technology':'Compare venture investors’ predictions with data on financing, exits, enterprise technology and digital assets.',
  'AI & industry':'Compare what businesses report today with estimates for 2027 and beyond. McKinsey’s chart shows how much value AI could create or shift by 2035, including benefits that go to customers.',
  'ETF issuers':'Compare annual market outlooks from ETF issuers. Thematic entries cover specific sectors and investor surveys. Briefs include interviews and recorded discussions.',
  'Public forecasts':'Check the publication date on each release. Growth forecasts can use different country weights, and annual averages differ from fourth-quarter growth.',
- 'Research & ratings':'This catalogue includes investment consultants, independent researchers and ratings agencies. Citadel Securities publishes the two market notes listed here.',
+ 'Research & ratings':'This catalogue includes investment consultants, independent researchers, ratings agencies and market notes from Citadel Securities.',
  'Commodities & property':'Industry forecasts and investor surveys cover energy, gold, other commodities and real estate.'
 };
 let selected=Math.max(0,slugs.indexOf(query.get('catalogue'))),live=all,saved=new Set();

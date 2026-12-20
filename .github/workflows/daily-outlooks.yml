@@ -1,0 +1,98 @@
+name: Daily outlooks
+
+on:
+  schedule:
+    - cron: '17 8 * * *'
+      timezone: Europe/Sofia
+  workflow_dispatch:
+    inputs:
+      preview:
+        description: Preview without publishing
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths:
+      - 'automation/**'
+      - '.github/workflows/daily-outlooks.yml'
+
+concurrency:
+  group: daily-outlooks
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    if: github.repository == 'BoyanGirginov/investment-outlooks' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    permissions:
+      contents: write
+      pages: write
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Check the catalogue and test a sample import
+        run: |
+          node check-links.mjs --validate
+          python3 automation/test_daily.py -v
+
+      - name: Read public indexes and verify publication dates
+        id: scan
+        env:
+          PREVIEW: ${{ inputs.preview || false }}
+        run: |
+          if [ "$PREVIEW" = true ]; then
+            python3 automation/refresh.py
+          else
+            python3 automation/refresh.py --write
+          fi
+          node check-links.mjs --validate
+          git diff --check
+
+      - name: Commit only new entries and the matching downloads
+        if: steps.scan.outputs.count != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COUNT: ${{ steps.scan.outputs.count }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
+          git add -- data/2027.json downloads/Outlooks-2027.xlsx README.md
+          git diff --cached --stat
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add $COUNT verified outlook entries and refresh the Excel directory"
+          git -c credential.helper='!gh auth git-credential' push origin HEAD:main
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$(git rev-parse HEAD)"
+          echo "[Published commit]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/commit/$(git rev-parse HEAD))" >> "$GITHUB_STEP_SUMMARY"
+
+      # GITHUB_TOKEN pushes alone do not trigger branch-based GitHub Pages.
+      - name: Rebuild Pages if stale and verify both public files
+        if: inputs.preview != true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          verify_public_files() {
+            for file in data/2027.json downloads/Outlooks-2027.xlsx; do
+              curl --max-time 18 -fsSL "https://boyangirginov.github.io/investment-outlooks/$file?run=$GITHUB_RUN_ID-$1" -o "$RUNNER_TEMP/public-copy" || return 1
+              cmp -s "$file" "$RUNNER_TEMP/public-copy" || return 1
+            done
+          }
+          if ! verify_public_files initial; then
+            test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$(git rev-parse HEAD)"
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+            for attempt in {1..15}; do
+              sleep 12
+              if verify_public_files "$attempt"; then break; fi
+              if [ "$attempt" -eq 15 ]; then echo "::error::Pages did not serve the expected edition"; exit 1; fi
+            done
+          fi
+          echo "Published catalogue and workbook match main." >> "$GITHUB_STEP_SUMMARY"
