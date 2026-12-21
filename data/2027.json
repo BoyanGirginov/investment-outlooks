@@ -3669,6 +3669,42 @@
       "added": "2026-12-21",
       "published": "2026-12-08",
       "sequence": 178
+    },
+    {
+      "publisher": "Global X Investments Canada",
+      "title": "2027 Investment Outlook: The Big Questions Shaping the Year Ahead",
+      "catalogue": "ETF issuers",
+      "type": "Outlook",
+      "topics": [
+        "Rates",
+        "AI"
+      ],
+      "summary": "This December 2026 publication examines the outlook for interest rates and bonds and AI in 2027.",
+      "format": "Web",
+      "url": "https://www.globalx.ca/insights/webinars/2027-investment-outlook-the-big-questions-shaping-the-year-ahead",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-21",
+      "published": "2026-12-21",
+      "sequence": 188
+    },
+    {
+      "publisher": "Morgan Stanley Research",
+      "title": "2027 U.S. Policy Outlook and Market Implications",
+      "catalogue": "Banks & wealth",
+      "type": "Outlook",
+      "topics": [
+        "US",
+        "Asia"
+      ],
+      "summary": "This December 2026 publication examines the outlook for the US and Asia in 2027.",
+      "format": "Web",
+      "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/2027-us-policy-outlook-china-trade-markets-ariana-salvatore",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-21",
+      "published": "2026-12-18",
+      "sequence": 187
     }
   ]
 }

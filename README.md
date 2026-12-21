@@ -2,7 +2,7 @@
 
 [Browse the library](https://boyangirginov.github.io/investment-outlooks/) · [Start with 20 readings](https://boyangirginov.github.io/investment-outlooks/?year=2027&catalogue=start) · [Download Excel](downloads/Outlooks-2027.xlsx)
 
-An annual reading list for comparing market forecasts from investment banks, hedge funds, private market investors, ETF issuers, independent researchers and economic institutions. The 2027 edition has 186 entries across 10 catalogues as of 21 December 2026.
+An annual reading list for comparing market forecasts from investment banks, hedge funds, private market investors, ETF issuers, independent researchers and economic institutions. The 2027 edition has 188 entries across 10 catalogues as of 21 December 2026.
 
 ## Browse the 2027 catalogues
 
@@ -28,7 +28,7 @@ Use **Run workflow** on the Actions page with **Preview without publishing** sel
 
 ### Coverage notes
 
-The [ETF issuers catalogue](https://boyangirginov.github.io/investment-outlooks/?year=2027&catalogue=etf-issuers) includes 30 publications. Broad market outlooks, thematic studies, surveys and interviews have separate entries. For example, Global X’s market outlook, its *Charting Disruption* series and the Canadian team’s *Shifting Gears* are distinct publications. Some publishers limit access to professional investors or require registration.
+The [ETF issuers catalogue](https://boyangirginov.github.io/investment-outlooks/?year=2027&catalogue=etf-issuers) includes 31 publications. Broad market outlooks, thematic studies, surveys and interviews have separate entries. For example, Global X’s market outlook, its *Charting Disruption* series and the Canadian team’s *Shifting Gears* are distinct publications. Some publishers limit access to professional investors or require registration.
 
 Some entries cover individual topics or interviews. For example, Blackstone’s conversation with Jon Gray is listed as related commentary. Citadel Securities publishes market notes and is distinct from the Citadel hedge fund.
 
