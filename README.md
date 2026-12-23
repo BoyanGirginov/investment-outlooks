@@ -2,7 +2,7 @@
 
 [Browse the library](https://boyangirginov.github.io/investment-outlooks/) · [Start with 20 readings](https://boyangirginov.github.io/investment-outlooks/?year=2027&catalogue=start) · [Download Excel](downloads/Outlooks-2027.xlsx)
 
-An annual reading list for comparing market forecasts from investment banks, hedge funds, private market investors, ETF issuers, independent researchers and economic institutions. The 2027 edition has 188 entries across 10 catalogues as of 21 December 2026.
+An annual reading list for comparing market forecasts from investment banks, hedge funds, private market investors, ETF issuers, independent researchers and economic institutions. The 2027 edition has 190 entries across 10 catalogues as of 23 December 2026.
 
 ## Browse the 2027 catalogues
 
