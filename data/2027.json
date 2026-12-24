@@ -1,6 +1,6 @@
 {
   "year": 2027,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "workbook": "downloads/Outlooks-2027.xlsx",
   "entries": [
     {
@@ -3742,6 +3742,42 @@
       "added": "2026-12-23",
       "published": "2026-12-14",
       "sequence": 189
+    },
+    {
+      "publisher": "Morgan Stanley Research",
+      "title": "U.S. Housing Market Outlook 2027: Mortgage Rates",
+      "catalogue": "Banks & wealth",
+      "type": "Outlook",
+      "topics": [
+        "Rates",
+        "US"
+      ],
+      "summary": "This December 2026 publication examines the outlook for interest rates and bonds and the US in 2027.",
+      "format": "Web",
+      "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/us-housing-market-outlook-2027-mortgage-rates-jay-bacow-jim-egan",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-24",
+      "published": "2026-12-23",
+      "sequence": 192
+    },
+    {
+      "publisher": "Morgan Stanley Research",
+      "title": "2027 Market Outlook: 5 Reasons for Optimism",
+      "catalogue": "Banks & wealth",
+      "type": "Outlook",
+      "topics": [
+        "Equities",
+        "Rates"
+      ],
+      "summary": "This December 2026 publication examines the outlook for equities and interest rates and bonds in 2027. The publisher may restrict access to professional investors.",
+      "format": "Web",
+      "url": "https://www.morganstanley.com/insights/articles/2027-market-outlook-reasons-for-optimism",
+      "label": "Web",
+      "shortlist": false,
+      "added": "2026-12-24",
+      "published": "2026-12-22",
+      "sequence": 191
     }
   ]
 }
